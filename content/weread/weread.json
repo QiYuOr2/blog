@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-11-28T02:55:04.688Z",
+  "updatedAt": "2026-11-28T21:12:53.434Z",
   "modes": {
     "weekly": {},
     "monthly": {},
     "annually": {},
     "overall": {
-      "totalReadTime": 1729639
+      "totalReadTime": 1729642
     }
   },
   "shelf": {
@@ -2297,7 +2297,7 @@
     },
     "35523640": {
       "progress": 98,
-      "readingTime": 55664,
+      "readingTime": 55667,
       "recordReadingTime": 0,
       "finishTime": 1795824620
     },
@@ -3119,7 +3119,7 @@
     "1795536000": 6722,
     "1795622400": 3306,
     "1795708800": 5275,
-    "1795795200": 3336
+    "1795795200": 3339
   },
   "highlights": [
     {
