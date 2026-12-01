@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T21:27:25.970Z",
+  "updatedAt": "2026-12-01T04:19:06.974Z",
   "username": "qiyuor2",
   "subjectType": 2,
   "types": {
@@ -130,7 +130,7 @@
             "id": 563041,
             "name": "最終楽章 響け！ユーフォニアム 後編",
             "name_cn": "最终乐章 吹响吧！上低音号 后篇",
-            "score": 7.6,
+            "score": 7.5,
             "images": {
               "small": "https://lain.bgm.tv/r/200/pic/cover/l/86/a6/563041_dLFAU.jpg"
             }
@@ -208,7 +208,7 @@
             "id": 638133,
             "name": "葬送のフリーレン 第3期【黄金郷編】",
             "name_cn": "葬送的芙莉莲 第三季 黄金乡篇",
-            "score": 7.5,
+            "score": 7.7,
             "images": {
               "small": "https://lain.bgm.tv/r/200/pic/cover/l/bc/31/638133_zIb02.jpg"
             }
@@ -837,7 +837,7 @@
             "id": 545917,
             "name": "これ描いて死ね",
             "name_cn": "画完这个再去死",
-            "score": 8.1,
+            "score": 8,
             "images": {
               "small": "https://lain.bgm.tv/r/200/pic/cover/l/8b/c0/545917_GoNvI.jpg"
             }
@@ -1372,7 +1372,7 @@
             "name_cn": "鬼灭之刃 柱训练篇",
             "score": 6.7,
             "images": {
-              "small": "https://lain.bgm.tv/r/200/pic/cover/l/0a/ee/441939_6l6VR.jpg"
+              "small": "https://lain.bgm.tv/r/200/pic/cover/l/0a/ee/441939_LvDdz.jpg"
             }
           }
         },
@@ -1528,7 +1528,7 @@
             "name_cn": "更衣人偶坠入爱河 第二季",
             "score": 7.6,
             "images": {
-              "small": "https://lain.bgm.tv/r/200/pic/cover/l/38/44/398951_973Z3.jpg"
+              "small": "https://lain.bgm.tv/r/200/pic/cover/l/38/44/398951_M97dM.jpg"
             }
           }
         },
@@ -2113,7 +2113,7 @@
             "name_cn": "",
             "score": 6.7,
             "images": {
-              "small": "https://lain.bgm.tv/r/200/pic/cover/l/6f/6e/123281_YKUqt.jpg"
+              "small": "https://lain.bgm.tv/r/200/pic/cover/l/6f/6e/123281_m25XD.jpg"
             }
           }
         },
@@ -4307,6 +4307,19 @@
       "total": 33,
       "items": [
         {
+          "updated_at": "2026-11-29T12:13:25+08:00",
+          "type": 3,
+          "subject": {
+            "id": 486347,
+            "name": "薬屋のひとりごと 第2期",
+            "name_cn": "药屋少女的呢喃 第二季",
+            "score": 7.5,
+            "images": {
+              "small": "https://lain.bgm.tv/r/200/pic/cover/l/9e/b3/486347_jKVqi.jpg"
+            }
+          }
+        },
+        {
           "updated_at": "2026-11-23T09:03:31+08:00",
           "type": 3,
           "subject": {
@@ -4628,19 +4641,6 @@
             "score": 7.5,
             "images": {
               "small": "https://lain.bgm.tv/r/200/pic/cover/l/16/29/47889_gZy58.jpg"
-            }
-          }
-        },
-        {
-          "updated_at": "2025-03-09T21:51:05+08:00",
-          "type": 3,
-          "subject": {
-            "id": 486347,
-            "name": "薬屋のひとりごと 第2期",
-            "name_cn": "药屋少女的呢喃 第二季",
-            "score": 7.5,
-            "images": {
-              "small": "https://lain.bgm.tv/r/200/pic/cover/l/9e/b3/486347_jKVqi.jpg"
             }
           }
         },
