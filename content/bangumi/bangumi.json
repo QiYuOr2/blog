@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T12:02:38.760Z",
+  "updatedAt": "2026-12-03T16:09:30.988Z",
   "username": "qiyuor2",
   "subjectType": 2,
   "types": {
@@ -13,7 +13,7 @@
             "id": 661692,
             "name": "フールナイト",
             "name_cn": "愚者之夜",
-            "score": 7.2,
+            "score": 7.1,
             "images": {
               "small": "https://lain.bgm.tv/r/200/pic/cover/l/98/2b/661692_pb2g9.jpg"
             }
@@ -54,7 +54,7 @@
             "name_cn": "航海王",
             "score": 7.7,
             "images": {
-              "small": "https://lain.bgm.tv/r/200/pic/cover/l/77/40/470667_Z8KqT.jpg"
+              "small": "https://lain.bgm.tv/r/200/pic/cover/l/77/40/470667_8gq0J.jpg"
             }
           }
         },
@@ -208,7 +208,7 @@
             "id": 638133,
             "name": "葬送のフリーレン 第3期【黄金郷編】",
             "name_cn": "葬送的芙莉莲 第三季 黄金乡篇",
-            "score": 7.7,
+            "score": 7.5,
             "images": {
               "small": "https://lain.bgm.tv/r/200/pic/cover/l/bc/31/638133_zIb02.jpg"
             }
@@ -776,8 +776,21 @@
       ]
     },
     "2": {
-      "total": 271,
+      "total": 272,
       "items": [
+        {
+          "updated_at": "2026-12-03T18:28:49+08:00",
+          "type": 2,
+          "subject": {
+            "id": 486347,
+            "name": "薬屋のひとりごと 第2期",
+            "name_cn": "药屋少女的呢喃 第二季",
+            "score": 7.5,
+            "images": {
+              "small": "https://lain.bgm.tv/r/200/pic/cover/l/9e/b3/486347_jKVqi.jpg"
+            }
+          }
+        },
         {
           "updated_at": "2026-11-23T16:59:46+08:00",
           "type": 2,
@@ -1528,7 +1541,7 @@
             "name_cn": "更衣人偶坠入爱河 第二季",
             "score": 7.6,
             "images": {
-              "small": "https://lain.bgm.tv/r/200/pic/cover/l/38/44/398951_973Z3.jpg"
+              "small": "https://lain.bgm.tv/r/200/pic/cover/l/38/44/398951_M97dM.jpg"
             }
           }
         },
@@ -3008,7 +3021,7 @@
             "id": 10380,
             "name": "STEINS;GATE",
             "name_cn": "命运石之门",
-            "score": 8.9,
+            "score": 8.8,
             "images": {
               "small": "https://lain.bgm.tv/r/200/pic/cover/l/a9/79/10380_YwP4R.jpg"
             }
@@ -4307,15 +4320,15 @@
       "total": 33,
       "items": [
         {
-          "updated_at": "2026-12-02T19:31:58+08:00",
+          "updated_at": "2026-12-03T18:30:40+08:00",
           "type": 3,
           "subject": {
-            "id": 486347,
-            "name": "薬屋のひとりごと 第2期",
-            "name_cn": "药屋少女的呢喃 第二季",
-            "score": 7.5,
+            "id": 568244,
+            "name": "薬屋のひとりごと 第3期",
+            "name_cn": "药屋少女的呢喃 第三季",
+            "score": 7.3,
             "images": {
-              "small": "https://lain.bgm.tv/r/200/pic/cover/l/9e/b3/486347_jKVqi.jpg"
+              "small": "https://lain.bgm.tv/r/200/pic/cover/l/55/e2/568244_e64dA.jpg"
             }
           }
         },
