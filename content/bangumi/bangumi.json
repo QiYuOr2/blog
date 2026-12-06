@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T21:43:17.891Z",
+  "updatedAt": "2026-12-06T21:33:23.841Z",
   "username": "qiyuor2",
   "subjectType": 2,
   "types": {
@@ -28,7 +28,7 @@
             "name_cn": "风之继承者",
             "score": 7,
             "images": {
-              "small": "https://lain.bgm.tv/r/200/pic/cover/l/2c/c7/584910_3zifp.jpg"
+              "small": "https://lain.bgm.tv/r/200/pic/cover/l/2c/c7/584910_u1g1u.jpg"
             }
           }
         },
@@ -52,7 +52,7 @@
             "id": 470667,
             "name": "THE ONE PIECE",
             "name_cn": "航海王",
-            "score": 7.7,
+            "score": 7.9,
             "images": {
               "small": "https://lain.bgm.tv/r/200/pic/cover/l/77/40/470667_8gq0J.jpg"
             }
@@ -117,7 +117,7 @@
             "id": 415482,
             "name": "メイドインアビス 目覚める神秘",
             "name_cn": "来自深渊 觉醒的神秘",
-            "score": 7.5,
+            "score": 7.4,
             "images": {
               "small": "https://lain.bgm.tv/r/200/pic/cover/l/cf/80/415482_g8Xsr.jpg"
             }
@@ -1359,7 +1359,7 @@
             "name_cn": "剧场版 鬼灭之刃 无限城篇 第一章 猗窝座再袭",
             "score": 7.4,
             "images": {
-              "small": "https://lain.bgm.tv/r/200/pic/cover/l/f6/0b/501958_VZs4W.jpg"
+              "small": "https://lain.bgm.tv/r/200/pic/cover/l/f6/0b/501958_2a194.jpg"
             }
           }
         },
@@ -1541,7 +1541,7 @@
             "name_cn": "更衣人偶坠入爱河 第二季",
             "score": 7.6,
             "images": {
-              "small": "https://lain.bgm.tv/r/200/pic/cover/l/38/44/398951_973Z3.jpg"
+              "small": "https://lain.bgm.tv/r/200/pic/cover/l/38/44/398951_M97dM.jpg"
             }
           }
         },
@@ -4320,6 +4320,19 @@
       "total": 33,
       "items": [
         {
+          "updated_at": "2026-12-06T20:55:43+08:00",
+          "type": 3,
+          "subject": {
+            "id": 554779,
+            "name": "生徒会にも穴はある！",
+            "name_cn": "学生会也有洞！",
+            "score": 7.8,
+            "images": {
+              "small": "https://lain.bgm.tv/r/200/pic/cover/l/17/c7/554779_oPitO.jpg"
+            }
+          }
+        },
+        {
           "updated_at": "2026-12-03T18:30:40+08:00",
           "type": 3,
           "subject": {
@@ -4339,22 +4352,9 @@
             "id": 537738,
             "name": "とある暗部の少女共棲",
             "name_cn": "某暗部的少女共栖",
-            "score": 7,
+            "score": 6.9,
             "images": {
               "small": "https://lain.bgm.tv/r/200/pic/cover/l/1c/9b/537738_6rr67.jpg"
-            }
-          }
-        },
-        {
-          "updated_at": "2026-11-23T08:33:59+08:00",
-          "type": 3,
-          "subject": {
-            "id": 554779,
-            "name": "生徒会にも穴はある！",
-            "name_cn": "学生会也有洞！",
-            "score": 7.8,
-            "images": {
-              "small": "https://lain.bgm.tv/r/200/pic/cover/l/17/c7/554779_oPitO.jpg"
             }
           }
         },
@@ -4443,7 +4443,7 @@
             "id": 688838,
             "name": "Fate/Grand Order 藤丸立香はわからない Season4",
             "name_cn": "Fate/Grand Order 藤丸立香想不明白 第4季",
-            "score": 6.2,
+            "score": 6.1,
             "images": {
               "small": "https://lain.bgm.tv/r/200/pic/cover/l/c7/ab/688838_jAPXY.jpg"
             }
@@ -4729,7 +4729,7 @@
             "id": 332649,
             "name": "Sonny Boy",
             "name_cn": "漂流少年",
-            "score": 7.9,
+            "score": 7.8,
             "images": {
               "small": "https://lain.bgm.tv/r/200/pic/cover/l/30/fb/332649_32TAQ.jpg"
             }
