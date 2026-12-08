@@ -6,7 +6,7 @@ import { parseArgs } from "../lib/args.mjs";
 import { mapLimit, sleep } from "../lib/async.mjs";
 import { loadRepoEnv } from "../lib/env.mjs";
 import { info, task } from "../lib/log.mjs";
-import { writeJsonIfChanged } from "../lib/json.mjs";
+import { readJson, writeJsonIfChanged } from "../lib/json.mjs";
 import {
   applyCategoryOverrides,
   applyTitleOverrides,
@@ -25,11 +25,40 @@ const SHANGHAI_TZ = "Asia/Shanghai";
 /** 热力图的日级数据窗口（月）。 */
 const DAILY_WINDOW_MONTHS = 6;
 const REQUEST_TIMEOUT_MS = 30_000;
-const MAX_RETRIES = 2;
+const MAX_RETRIES = 4;
 const RETRY_DELAY_MS = 500;
-const CONCURRENCY = 4;
+/** 微信读书网关的频率限制返回 HTTP 499（非标准的限流码），需用更长的退避等待窗口重置。 */
+const RATE_LIMIT_RETRY_DELAY_MS = 3_000;
+/**
+ * 并发过高会在短时间内打满网关的频率窗口：全量同步约 400+ 次请求
+ * （书架 207 本 × info + getprogress，再加划线），并发 4 时曾稳定在
+ * 进度拉取约 3/4 处触发 499。故降为 2，配合 499 的指数退避重试。
+ * 日常同步已改为增量拉取（见 run），全量只发生在首次/--full 时。
+ */
+const CONCURRENCY = 2;
 
-/** 仅保留页面消费所需的书架书籍字段，剔除 intro/price 等大段冗余属性。 */
+function isRateLimitStatus(status) {
+  return status === 429 || status === 499;
+}
+
+function isRateLimitBody(json) {
+  return (
+    typeof json?.errmsg === "string" && json.errmsg.includes("频率超限")
+  );
+}
+
+function retryDelayMs(attempt, rateLimited) {
+  return rateLimited
+    ? RATE_LIMIT_RETRY_DELAY_MS * 2 ** attempt
+    : RETRY_DELAY_MS * (attempt + 1);
+}
+
+/**
+ * 仅保留页面消费所需的书架书籍字段，剔除 intro/price 等大段冗余属性。
+ * 例外保留 updateTime / readUpdateTime 两个时间戳：它们是下次增量同步的
+ * 变更指纹（书籍更新时间 / 最近阅读时间，来自 /shelf/sync 回包），
+ * 页面不消费这两个字段。
+ */
 export function slimShelfBook(book) {
   return {
     ...(book.bookId ? { bookId: book.bookId } : {}),
@@ -39,6 +68,10 @@ export function slimShelfBook(book) {
     ...(book.cover ? { cover: book.cover } : {}),
     ...(book.deepLink ? { deepLink: book.deepLink } : {}),
     ...(book.finishReading != null ? { finishReading: book.finishReading } : {}),
+    ...(book.updateTime != null ? { updateTime: book.updateTime } : {}),
+    ...(book.readUpdateTime != null
+      ? { readUpdateTime: book.readUpdateTime }
+      : {}),
   };
 }
 
@@ -83,8 +116,9 @@ async function postApi(body) {
         try {
           json = JSON.parse(rawText);
         } catch {
-          if ((res.status === 429 || res.status >= 500) && attempt < MAX_RETRIES) {
-            await sleep(RETRY_DELAY_MS * (attempt + 1));
+          const rateLimited = isRateLimitStatus(res.status);
+          if ((rateLimited || res.status >= 500) && attempt < MAX_RETRIES) {
+            await sleep(retryDelayMs(attempt, rateLimited));
             continue;
           }
           throw new Error(
@@ -95,8 +129,10 @@ async function postApi(body) {
         json = await res.json();
       }
 
-      if ((res.status === 429 || res.status >= 500) && attempt < MAX_RETRIES) {
-        await sleep(RETRY_DELAY_MS * (attempt + 1));
+      const rateLimited =
+        isRateLimitStatus(res.status) || isRateLimitBody(json);
+      if ((rateLimited || res.status >= 500) && attempt < MAX_RETRIES) {
+        await sleep(retryDelayMs(attempt, rateLimited));
         continue;
       }
 
@@ -223,7 +259,11 @@ async function fetchNotebooks() {
  * 顺序为笔记本顺序（最近有笔记的书在前）× 接口返回顺序，构建期不再加工。
  * 书名以书架条目为准（与页面其他区域口径一致），并套用 title 覆盖表。
  */
-async function fetchHighlights(shelfBooks, titleOverrides) {
+async function fetchHighlights(
+  shelfBooks,
+  titleOverrides,
+  { previousHighlightsByBook = new Map(), previousBookById = new Map() } = {},
+) {
   const shelfById = new Map(shelfBooks.map((book) => [book.bookId, book]));
   const notebooks = await fetchNotebooks();
 
@@ -235,6 +275,22 @@ async function fetchHighlights(shelfBooks, titleOverrides) {
 
   const perBookHighlights = await mapLimit(targets, CONCURRENCY, async (notebook) => {
     const bookId = notebook.bookId;
+    // 增量判断：notebooks 概览的 noteCount 即该书划线数（官方文档口径）。
+    // 划线数与上次落盘条数一致、且该书最近阅读时间未变时，划线不可能变化，
+    // 直接复用上次的划线，省去一次 /book/bookmarklist 请求。
+    const previousItems = previousHighlightsByBook.get(bookId);
+    const previousBook = previousBookById.get(bookId);
+    const currentBook = shelfById.get(bookId);
+    if (
+      previousItems &&
+      previousItems.length === notebook.noteCount &&
+      previousBook?.readUpdateTime != null &&
+      previousBook.readUpdateTime === currentBook?.readUpdateTime
+    ) {
+      const done = task(`Reusing highlights for bookId=${bookId}`);
+      done(`${previousItems.length} highlights`);
+      return previousItems;
+    }
     const done = task(`Fetching highlights for bookId=${bookId}`);
     const data = await postApi({
       api_name: "/book/bookmarklist",
@@ -281,9 +337,10 @@ async function fetchHighlights(shelfBooks, titleOverrides) {
 async function run(argv) {
   loadRepoEnv();
 
-  const { options } = parseArgs(argv);
+  const { flags, options } = parseArgs(argv);
   const out = options.get("out");
   const outputFile = out ? path.resolve(process.cwd(), out) : wereadDataFile;
+  const fullSync = flags.has("full");
 
   const categoryOverrides = await loadOverrideTable(
     overrideTableFile("weread", "category-overrides.json"),
@@ -291,6 +348,26 @@ async function run(argv) {
   const titleOverrides = await loadOverrideTable(
     overrideTableFile("weread", "title-overrides.json"),
   );
+
+  // 上次同步的产物：增量拉取的对照基准（变更指纹、旧进度、旧划线）。
+  // 网关没有提供批量/增量进度接口（/book/getprogress 只有 bookId 一个参数），
+  // 但 /shelf/sync 回包带每本书的 updateTime（书籍更新时间）与
+  // readUpdateTime（最近阅读时间）：进度只会因阅读而变化，详情只会因
+  // 书籍信息更新而变化，指纹未变的书可直接复用上次数据，不再逐本请求。
+  // --full 时忽略指纹，强制全量拉取。
+  const previousData = fullSync
+    ? null
+    : await readJson(outputFile, { fallback: null });
+  const previousBookById = new Map(
+    (previousData?.shelf?.books ?? []).map((book) => [book.bookId, book]),
+  );
+  const previousProgressMap = previousData?.progressMap ?? {};
+  const previousHighlightsByBook = new Map();
+  for (const item of previousData?.highlights ?? []) {
+    const list = previousHighlightsByBook.get(item.bookId) ?? [];
+    list.push(item);
+    previousHighlightsByBook.set(item.bookId, list);
+  }
 
   const doneOverall = task("Fetching WeRead overall summary");
   const overallMode = await fetchOverallMode();
@@ -303,7 +380,20 @@ async function run(argv) {
   const rawBooks = (Array.isArray(shelfData.books) ? shelfData.books : []).filter(
     (book) => Boolean(book?.bookId),
   );
+  let reusedInfoCount = 0;
   const enrichedBooks = await mapLimit(rawBooks, CONCURRENCY, async (book) => {
+    const previousBook = previousBookById.get(book.bookId);
+    // 书籍更新时间未变且上次产物里有这本书时，详情不可能变化，复用上次条目。
+    if (
+      previousBook &&
+      book.updateTime != null &&
+      previousBook.updateTime === book.updateTime
+    ) {
+      reusedInfoCount += 1;
+      const done = task(`Reusing book info for bookId=${book.bookId}`);
+      done();
+      return previousBook;
+    }
     const done = task(`Fetching book info for bookId=${book.bookId}`);
     const bookInfo = await fetchBookInfo(book.bookId);
     const bookDetail = bookInfo.book ?? bookInfo;
@@ -314,13 +404,30 @@ async function run(argv) {
   applyCategoryOverrides(enrichedBooks, categoryOverrides);
   const slimBooks = enrichedBooks.map(slimShelfBook);
 
+  let reusedProgressCount = 0;
   const progressEntries = await mapLimit(slimBooks, CONCURRENCY, async (book) => {
+    const previousBook = previousBookById.get(book.bookId);
+    // 最近阅读时间未变且已有旧进度时，进度不可能变化，复用旧进度。
+    if (
+      previousBook &&
+      book.readUpdateTime != null &&
+      previousBook.readUpdateTime === book.readUpdateTime &&
+      previousProgressMap[book.bookId]
+    ) {
+      reusedProgressCount += 1;
+      const done = task(`Reusing progress for bookId=${book.bookId}`);
+      done();
+      return [book.bookId, slimProgressEntry(previousProgressMap[book.bookId])];
+    }
     const done = task(`Fetching progress for bookId=${book.bookId}`);
     const bookProgress = await fetchBookProgress(book.bookId);
     done();
     return [book.bookId, slimProgressEntry(bookProgress.book ?? bookProgress)];
   });
   const progressMap = Object.fromEntries(progressEntries);
+  info(
+    `Incremental sync: reused ${reusedInfoCount} book info, ${reusedProgressCount} progress entries`,
+  );
 
   info(`Fetching daily read times for the past ${DAILY_WINDOW_MONTHS} months`);
   const readTimesByDay = await fetchDailyReadTimes();
@@ -346,7 +453,10 @@ async function run(argv) {
   // 划线在覆盖表生效后再拉：fetchHighlights 内部按 bookId 手工套用 title 覆盖，
   // 避免把 highlights 放进 result 后被递归覆盖在条目顶层多写一个 title 字段。
   info("Fetching highlights (bookmarks) for all noted books");
-  result.highlights = await fetchHighlights(result.shelf.books, titleOverrides);
+  result.highlights = await fetchHighlights(result.shelf.books, titleOverrides, {
+    previousHighlightsByBook,
+    previousBookById,
+  });
   info(`Fetched ${result.highlights.length} highlights`);
 
   const { written } = await writeJsonIfChanged(outputFile, result);
@@ -360,6 +470,6 @@ async function run(argv) {
 export default {
   name: "fetch-weread",
   describe: "拉取微信读书数据（阅读统计 / 书架 / 进度 / 热力图 / 划线书摘）并写入 content/weread",
-  usage: "[--out <file>]",
+  usage: "[--out <file>] [--full]",
   run,
 };
