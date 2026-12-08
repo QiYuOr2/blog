@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-11-29T21:25:43.511Z",
+  "updatedAt": "2026-12-08T19:51:23.305Z",
   "modes": {
     "weekly": {},
     "monthly": {},
     "annually": {},
     "overall": {
-      "totalReadTime": 1729766
+      "totalReadTime": 1735474
     }
   },
   "shelf": {
@@ -1224,7 +1224,7 @@
       {
         "bookId": "33820335",
         "title": "喧哗与骚动（人文社外国文学名著经典·网格本）",
-        "author": "威廉·福克纳",
+        "author": "[美]威廉·福克纳",
         "category": "文学",
         "cover": "https://cdn.weread.qq.com/weread/cover/87/YueWen_33820335/t6_YueWen_33820335.jpg",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=66f3293072040eaf66fa576",
@@ -1506,7 +1506,7 @@
         "category": "文学-外国文学",
         "cover": "https://cdn.weread.qq.com/weread/cover/72/cpplatform_nrwvhdtjvixfzjf2lgp8q5/t6_cpplatform_nrwvhdtjvixfzjf2lgp8q51674010247.jpg",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=e8732d70813ab78bcg013ecf",
-        "finishReading": 0
+        "finishReading": 1
       },
       {
         "bookId": "3300024284",
@@ -1564,7 +1564,7 @@
       {
         "bookId": "23303612",
         "title": "瓦尔登湖",
-        "author": "梭罗",
+        "author": "[美]梭罗",
         "category": "文学-散文杂著",
         "cover": "https://wfqqreader-1252317822.image.myqcloud.com/cover/612/23303612/t6_23303612.jpg",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=f4632a00716395bcf46ca37",
@@ -1991,7 +1991,7 @@
     },
     "912828": {
       "progress": 0,
-      "readingTime": 37,
+      "readingTime": 103,
       "recordReadingTime": 0
     },
     "912831": {
@@ -2019,7 +2019,7 @@
     },
     "927220": {
       "progress": 0,
-      "readingTime": 1129,
+      "readingTime": 1138,
       "recordReadingTime": 0
     },
     "935536": {
@@ -2062,7 +2062,7 @@
     },
     "23303654": {
       "progress": 1,
-      "readingTime": 573,
+      "readingTime": 2445,
       "recordReadingTime": 0
     },
     "23364876": {
@@ -2115,7 +2115,7 @@
     },
     "26001269": {
       "progress": 0,
-      "readingTime": 0,
+      "readingTime": 1,
       "recordReadingTime": 0
     },
     "26014469": {
@@ -2152,7 +2152,7 @@
     },
     "29108643": {
       "progress": 0,
-      "readingTime": 73,
+      "readingTime": 89,
       "recordReadingTime": 0
     },
     "31284764": {
@@ -2249,7 +2249,7 @@
     },
     "34109111": {
       "progress": 0,
-      "readingTime": 30,
+      "readingTime": 37,
       "recordReadingTime": 0
     },
     "34354648": {
@@ -2325,7 +2325,7 @@
     },
     "40401040": {
       "progress": 0,
-      "readingTime": 153,
+      "readingTime": 157,
       "recordReadingTime": 0
     },
     "40504328": {
@@ -2414,9 +2414,10 @@
       "recordReadingTime": 0
     },
     "3300046683": {
-      "progress": 0,
-      "readingTime": 4,
-      "recordReadingTime": 0
+      "progress": 100,
+      "readingTime": 2573,
+      "recordReadingTime": 0,
+      "finishTime": 1796434529
     },
     "3300053214": {
       "progress": 94,
@@ -2812,8 +2813,8 @@
       "recordReadingTime": 0
     },
     "CB_Cyb3S93PmAEO76K75j8PoA6d": {
-      "progress": 20,
-      "readingTime": 1705,
+      "progress": 33,
+      "readingTime": 2869,
       "recordReadingTime": 0
     },
     "CB_CqNAJTAJX9Aa6uC6t80uCG1s": {
@@ -2967,21 +2968,6 @@
     }
   },
   "readTimesByDay": {
-    "1780934400": 2,
-    "1781625600": 6158,
-    "1781712000": 11311,
-    "1781798400": 2909,
-    "1781884800": 276,
-    "1781971200": 735,
-    "1782057600": 1641,
-    "1782144000": 19309,
-    "1782230400": 5640,
-    "1782316800": 1120,
-    "1782403200": 659,
-    "1782489600": 9212,
-    "1782576000": 2014,
-    "1782662400": 901,
-    "1782748800": 95,
     "1782835200": 145,
     "1782921600": 1975,
     "1783008000": 2652,
@@ -3120,9 +3106,84 @@
     "1795622400": 3306,
     "1795708800": 5275,
     "1795795200": 3339,
-    "1795881600": 124
+    "1795881600": 124,
+    "1795968000": 800,
+    "1796054400": 209,
+    "1796140800": 147,
+    "1796227200": 62,
+    "1796313600": 496,
+    "1796400000": 2606,
+    "1796486400": 210,
+    "1796572800": 196,
+    "1796659200": 836,
+    "1796745600": 146
   },
   "highlights": [
+    {
+      "bookmarkId": "23303654_57_7526-7591",
+      "bookId": "23303654",
+      "chapterTitle": "第一部",
+      "markText": "每位前来请安的人，为了顾全礼貌，都不露出匆忙的样子，但却怀着履行了沉重的义务之后的轻松之感离开老太婆，整个晚上再也不到她跟前去了。",
+      "createTime": 1796528255,
+      "book": {
+        "bookId": "23303654",
+        "title": "战争与和平（全集）",
+        "author": "[俄]列夫·托尔斯泰",
+        "cover": "https://cdn.weread.qq.com/weread/cover/44/yuewen_23303654/t6_yuewen_233036541679900838.jpg"
+      }
+    },
+    {
+      "bookmarkId": "23303654_55_2835-2871",
+      "bookId": "23303654",
+      "chapterTitle": "前言",
+      "markText": "他理解战争的胜利是靠人民群众的力量，却认为群众是盲目的、“蜂群式”的力量",
+      "createTime": 1773457360,
+      "book": {
+        "bookId": "23303654",
+        "title": "战争与和平（全集）",
+        "author": "[俄]列夫·托尔斯泰",
+        "cover": "https://cdn.weread.qq.com/weread/cover/44/yuewen_23303654/t6_yuewen_233036541679900838.jpg"
+      }
+    },
+    {
+      "bookmarkId": "23303654_55_1934-2066",
+      "bookId": "23303654",
+      "chapterTitle": "前言",
+      "markText": "“人同河一样。天下的水都是一样的，可是每条河有时窄，流得急；有时宽，流得平稳；有时混浊，有时澄清；有时凉，有时暖。人也是一样，人人身上都有人类品性的根苗。不过，有时这种品性流露出来，有时那种品性流露出来罢了。人往往变得不像他自己了，其实，他仍然是他原来的那个人。”",
+      "createTime": 1773457280,
+      "book": {
+        "bookId": "23303654",
+        "title": "战争与和平（全集）",
+        "author": "[俄]列夫·托尔斯泰",
+        "cover": "https://cdn.weread.qq.com/weread/cover/44/yuewen_23303654/t6_yuewen_233036541679900838.jpg"
+      }
+    },
+    {
+      "bookmarkId": "3300046683_9_2522-2551",
+      "bookId": "3300046683",
+      "chapterTitle": "第七章",
+      "markText": "船舱的煤油灯灭了。堆积在船上的生鱼和潮水的海腥味愈加浓重。",
+      "createTime": 1796434513,
+      "book": {
+        "bookId": "3300046683",
+        "title": "伊豆的舞女",
+        "author": "川端康成",
+        "cover": "https://cdn.weread.qq.com/weread/cover/72/cpplatform_nrwvhdtjvixfzjf2lgp8q5/t6_cpplatform_nrwvhdtjvixfzjf2lgp8q51674010247.jpg"
+      }
+    },
+    {
+      "bookmarkId": "3300046683_4_4081-4097",
+      "bookId": "3300046683",
+      "chapterTitle": "第二章",
+      "markText": "被雨水冲洗过的秋夜，清澈而明亮。",
+      "createTime": 1796122902,
+      "book": {
+        "bookId": "3300046683",
+        "title": "伊豆的舞女",
+        "author": "川端康成",
+        "cover": "https://cdn.weread.qq.com/weread/cover/72/cpplatform_nrwvhdtjvixfzjf2lgp8q5/t6_cpplatform_nrwvhdtjvixfzjf2lgp8q51674010247.jpg"
+      }
+    },
     {
       "bookmarkId": "35523640_32_8851-8933",
       "bookId": "35523640",
@@ -10115,32 +10176,6 @@
         "title": "空之境界（套装共4册，全集+未来福音）",
         "author": "奈须蘑菇",
         "cover": "https://cdn.weread.qq.com/weread/cover/44/YueWen_33515555/t6_YueWen_33515555.jpg"
-      }
-    },
-    {
-      "bookmarkId": "23303654_55_2835-2871",
-      "bookId": "23303654",
-      "chapterTitle": "前言",
-      "markText": "他理解战争的胜利是靠人民群众的力量，却认为群众是盲目的、“蜂群式”的力量",
-      "createTime": 1773457360,
-      "book": {
-        "bookId": "23303654",
-        "title": "战争与和平（全集）",
-        "author": "[俄]列夫·托尔斯泰",
-        "cover": "https://cdn.weread.qq.com/weread/cover/44/yuewen_23303654/t6_yuewen_233036541679900838.jpg"
-      }
-    },
-    {
-      "bookmarkId": "23303654_55_1934-2066",
-      "bookId": "23303654",
-      "chapterTitle": "前言",
-      "markText": "“人同河一样。天下的水都是一样的，可是每条河有时窄，流得急；有时宽，流得平稳；有时混浊，有时澄清；有时凉，有时暖。人也是一样，人人身上都有人类品性的根苗。不过，有时这种品性流露出来，有时那种品性流露出来罢了。人往往变得不像他自己了，其实，他仍然是他原来的那个人。”",
-      "createTime": 1773457280,
-      "book": {
-        "bookId": "23303654",
-        "title": "战争与和平（全集）",
-        "author": "[俄]列夫·托尔斯泰",
-        "cover": "https://cdn.weread.qq.com/weread/cover/44/yuewen_23303654/t6_yuewen_233036541679900838.jpg"
       }
     },
     {
