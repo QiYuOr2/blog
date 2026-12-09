@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-11-29T21:25:43.511Z",
+  "updatedAt": "2026-12-08T20:04:27.501Z",
   "modes": {
     "weekly": {},
     "monthly": {},
     "annually": {},
     "overall": {
-      "totalReadTime": 1729766
+      "totalReadTime": 1735474
     }
   },
   "shelf": {
@@ -17,7 +17,9 @@
         "category": "精品小说-青春文学",
         "cover": "https://cdn.weread.qq.com/weread/cover/94/YueWen_34054440/t6_YueWen_34054440.jpg",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=a2532ce07207a128a250d4c",
-        "finishReading": 0
+        "finishReading": 0,
+        "updateTime": 1760177914,
+        "readUpdateTime": 1790972401
       },
       {
         "bookId": "34054442",
@@ -26,7 +28,9 @@
         "category": "精品小说-青春文学",
         "cover": "https://cdn.weread.qq.com/weread/cover/96/YueWen_34054442/t6_YueWen_34054442.jpg",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=4a532ec07207a12a4a5dc3a",
-        "finishReading": 0
+        "finishReading": 0,
+        "updateTime": 1760177915,
+        "readUpdateTime": 1790972401
       },
       {
         "bookId": "34054436",
@@ -35,7 +39,9 @@
         "category": "精品小说-青春文学",
         "cover": "https://cdn.weread.qq.com/weread/cover/69/YueWen_34054436/t6_YueWen_34054436.jpg",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=9b0325107207a1249b06a64",
-        "finishReading": 0
+        "finishReading": 0,
+        "updateTime": 1760177913,
+        "readUpdateTime": 1790972398
       },
       {
         "bookId": "34054438",
@@ -44,7 +50,9 @@
         "category": "精品小说-青春文学",
         "cover": "https://wfqqreader-1252317822.image.myqcloud.com/cover/438/34054438/t6_34054438.jpg",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=b50321407207a126b5023b8",
-        "finishReading": 0
+        "finishReading": 0,
+        "updateTime": 1760177914,
+        "readUpdateTime": 1790972399
       },
       {
         "bookId": "34054431",
@@ -53,7 +61,9 @@
         "category": "轻小说",
         "cover": "https://cdn.weread.qq.com/weread/cover/64/YueWen_34054431/t6_YueWen_34054431.jpg",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=f8e326d07207a11ff8ec5e4",
-        "finishReading": 0
+        "finishReading": 0,
+        "updateTime": 1760177978,
+        "readUpdateTime": 1790972346
       },
       {
         "bookId": "34054433",
@@ -62,7 +72,9 @@
         "category": "精品小说-青春文学",
         "cover": "https://cdn.weread.qq.com/weread/cover/66/YueWen_34054433/t6_YueWen_34054433.jpg",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=903321a07207a1219032615",
-        "finishReading": 0
+        "finishReading": 0,
+        "updateTime": 1760177912,
+        "readUpdateTime": 1790972397
       },
       {
         "bookId": "CB_DJAG6aG5IG2H72r71YBUd0Lr",
@@ -71,7 +83,9 @@
         "category": "轻小说",
         "cover": "https://res.weread.qq.com/wrepub/CB_2R4GQAGQ60z272m71W9sHDGE_parsecover",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=e0142273643425f444a41473661473549473248373272373159425564304c72cf2",
-        "finishReading": 0
+        "finishReading": 0,
+        "updateTime": 1775104472,
+        "readUpdateTime": 1775104611
       },
       {
         "bookId": "CB_GuIG6kG5IG2H72r71YGtNGMK",
@@ -80,7 +94,9 @@
         "category": "轻小说",
         "cover": "https://res.weread.qq.com/wrepub/CB_0vr3Od3P8GZG72o71N7MY1Pm_parsecover",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=8c842fb3643425f47754947366b47354947324837327237315947744e474d4bdf0",
-        "finishReading": 0
+        "finishReading": 0,
+        "updateTime": 1775104482,
+        "readUpdateTime": 1775104482
       },
       {
         "bookId": "CB_GVcG6qG5IG2H72r71Y1CNBXF",
@@ -89,7 +105,9 @@
         "category": "轻小说",
         "cover": "https://res.weread.qq.com/wrepub/CB_DojGTtGUF0z272m71W0dpDlI_parsecover",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=a67428c3643425f47566347367147354947324837327237315931434e425846b6f",
-        "finishReading": 0
+        "finishReading": 0,
+        "updateTime": 1775104488,
+        "readUpdateTime": 1775104488
       },
       {
         "bookId": "CB_GFAG6uG5IG2H72r71YAMi9ko",
@@ -98,7 +116,9 @@
         "category": "轻小说",
         "cover": "https://res.weread.qq.com/wrepub/CB_1J3GUTGUF0z272m71WFuDF9L_parsecover",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=98c423d3643425f474641473675473549473248373272373159414d69396b6f48e",
-        "finishReading": 0
+        "finishReading": 0,
+        "updateTime": 1775104492,
+        "readUpdateTime": 1775104492
       },
       {
         "bookId": "CB_2997jz7jB5QC71I71YErWGmf",
@@ -107,7 +127,9 @@
         "category": "轻小说",
         "cover": "https://res.weread.qq.com/wrepub/CB_2997jz7jB5QC71I71YErWGmf_parsecover",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=94442953643425f323939376a7a376a42355143373149373159457257476d664af",
-        "finishReading": 0
+        "finishReading": 0,
+        "updateTime": 1768715331,
+        "readUpdateTime": 1770842558
       },
       {
         "bookId": "CB_7cT31Z31A65O71C71YDPzAJk",
@@ -115,7 +137,9 @@
         "category": "轻小说",
         "cover": "https://res.weread.qq.com/wrepub/CB_44Q30M31A65O71C71YBh0CPV_parsecover",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=cb442843643425f37635433315a33314136354f37314337315944507a414a6b673",
-        "finishReading": 0
+        "finishReading": 0,
+        "updateTime": 1768303981,
+        "readUpdateTime": 1768303991
       },
       {
         "bookId": "CB_30c30c31A65O71C71Y3i5A0t",
@@ -123,7 +147,9 @@
         "category": "轻小说",
         "cover": "https://res.weread.qq.com/wrepub/CB_30c30c31A65O71C71Y3i5A0t_parsecover",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=b87422b3643425f33306333306333314136354f373143373159336935413074962",
-        "finishReading": 0
+        "finishReading": 0,
+        "updateTime": 1768303927,
+        "readUpdateTime": 1768303932
       },
       {
         "bookId": "CB_3XW30U31A65O71C71Y7LR7mE",
@@ -131,7 +157,9 @@
         "category": "轻小说",
         "cover": "https://res.weread.qq.com/wrepub/CB_3XW30U31A65O71C71Y7LR7mE_parsecover",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=45342683643425f33585733305533314136354f373143373159374c52376d45d74",
-        "finishReading": 0
+        "finishReading": 0,
+        "updateTime": 1768303920,
+        "readUpdateTime": 1778678059
       },
       {
         "bookId": "CB_Fa2G74G5IG2H72r71Y2hm1Bd",
@@ -140,7 +168,9 @@
         "category": "轻小说",
         "cover": "https://res.weread.qq.com/wrepub/CB_CadGWFGYW0z272m71WBFAEJK_parsecover",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=cac42e03643425f46613247373447354947324837327237315932686d314264c0f",
-        "finishReading": 0
+        "finishReading": 0,
+        "updateTime": 1775104502,
+        "readUpdateTime": 1775104502
       },
       {
         "bookId": "CB_5XwC0SC2X5x671A71Y3e403A",
@@ -148,7 +178,9 @@
         "category": "轻小说",
         "cover": "https://weread-1258476243.file.myqcloud.com/app/assets/bookcover/book_cover_default_imported_02.png",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=83442773643425f355877433053433258357836373141373159336534303341662",
-        "finishReading": 1
+        "finishReading": 1,
+        "updateTime": 1768207438,
+        "readUpdateTime": 1770842806
       },
       {
         "bookId": "CB_FqUG70G5IG2H72r71Y7Dg5kr",
@@ -157,7 +189,9 @@
         "category": "轻小说",
         "cover": "https://res.weread.qq.com/wrepub/CB_5eYGVaGUF0z272m71W5pTAIb_parsecover",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=1c7428c3643425f467155473730473549473248373272373159374467356b721c3",
-        "finishReading": 0
+        "finishReading": 0,
+        "updateTime": 1775104498,
+        "readUpdateTime": 1775104498
       },
       {
         "bookId": "CB_1X6G7MG9TG2H72r71YEnQ0xC",
@@ -166,7 +200,9 @@
         "category": "轻小说",
         "cover": "https://res.weread.qq.com/wrepub/CB_CteC66C3m4NC72M7126N67CO_parsecover",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=07542aa3643425f31583647374d473954473248373272373159456e51307843aa3",
-        "finishReading": 0
+        "finishReading": 0,
+        "updateTime": 1775104520,
+        "readUpdateTime": 1775104520
       },
       {
         "bookId": "CB_18QG7SG9TG2H72r71Y5kW36Y",
@@ -175,7 +211,9 @@
         "category": "轻小说",
         "cover": "https://res.weread.qq.com/wrepub/CB_7Wx5nb5q9DdZ72n71a8fZ2E8_parsecover",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=29142153643425f313851473753473954473248373272373159356b5733365959c",
-        "finishReading": 0
+        "finishReading": 0,
+        "updateTime": 1775104526,
+        "readUpdateTime": 1775104526
       },
       {
         "bookId": "CB_10C30431A65O71C71Y7hr0Hf",
@@ -183,7 +221,9 @@
         "category": "轻小说",
         "cover": "https://res.weread.qq.com/wrepub/CB_10C30431A65O71C71Y7hr0Hf_parsecover",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=ea642423643425f31304333303433314136354f373143373159376872304866a16",
-        "finishReading": 0
+        "finishReading": 0,
+        "updateTime": 1768303894,
+        "readUpdateTime": 1768303897
       },
       {
         "bookId": "33515555",
@@ -192,7 +232,9 @@
         "category": "轻小说",
         "cover": "https://cdn.weread.qq.com/weread/cover/44/YueWen_33515555/t6_YueWen_33515555.jpg",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=586326e071ff68235861c4a",
-        "finishReading": 1
+        "finishReading": 1,
+        "updateTime": 1724163710,
+        "readUpdateTime": 1795406952
       },
       {
         "bookId": "CB_FyiG6yG5IG2H72r71YGHR6fO",
@@ -201,7 +243,9 @@
         "category": "轻小说",
         "cover": "https://res.weread.qq.com/wrepub/CB_82kGV8GUF0z272m71WBmkGia_parsecover",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=06242493643425f46796947367947354947324837327237315947485236664f7ac",
-        "finishReading": 0
+        "finishReading": 0,
+        "updateTime": 1775104496,
+        "readUpdateTime": 1775104496
       },
       {
         "bookId": "CB_2HN7jx7jB5QC71I71YFAsDpT",
@@ -210,7 +254,9 @@
         "category": "轻小说",
         "cover": "https://res.weread.qq.com/wrepub/CB_AoC3oe3qjBsd6kh6l2EyV751_parsecover",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=1cf42f43643425f32484e376a78376a42355143373149373159464173447054f9f",
-        "finishReading": 0
+        "finishReading": 0,
+        "updateTime": 1768715325,
+        "readUpdateTime": 1773086653
       },
       {
         "bookId": "CB_4wvFbZFcZBp671o71Y5zo09e",
@@ -219,7 +265,9 @@
         "category": "轻小说",
         "cover": "https://res.weread.qq.com/wrepub/CB_4wvFbZFcZBp671o71Y5zo09e_parsecover",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=2c942163643425f34777646625a46635a42703637316f373159357a6f303965ea4",
-        "finishReading": 1
+        "finishReading": 1,
+        "updateTime": 1770842713,
+        "readUpdateTime": 1774908881
       },
       {
         "bookId": "CB_1X6CK0CMy9xw72G71YBkL3xv",
@@ -227,7 +275,9 @@
         "category": "轻小说",
         "cover": "https://weread-1258476243.file.myqcloud.com/app/assets/bookcover/book_cover_default_imported_06.png",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=4e142a23643425f315836434b30434d79397877373247373159426b4c33787644f",
-        "finishReading": 0
+        "finishReading": 0,
+        "updateTime": 1772665096,
+        "readUpdateTime": 1774049648
       },
       {
         "bookId": "CB_H2WG6iG5IG2H72r71Y3b08z4",
@@ -236,7 +286,9 @@
         "category": "轻小说",
         "cover": "https://res.weread.qq.com/wrepub/CB_BauGSKGUF0z272m71WExkGLX_parsecover",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=5fd42bc3643425f483257473669473549473248373272373159336230387a34a07",
-        "finishReading": 0
+        "finishReading": 0,
+        "updateTime": 1775104480,
+        "readUpdateTime": 1775104480
       },
       {
         "bookId": "CB_1nYG7IG9TG2H72r71YAEM09h",
@@ -245,7 +297,9 @@
         "category": "轻小说",
         "cover": "https://res.weread.qq.com/wrepub/CB_8kL7sf7uj8u372R71C0Lv21n_parsecover",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=f7742773643425f316e5947374947395447324837327237315941454d303968ad7",
-        "finishReading": 0
+        "finishReading": 0,
+        "updateTime": 1775104516,
+        "readUpdateTime": 1775104516
       },
       {
         "bookId": "CB_7Dn2xX2x365O71C71YFi90d1",
@@ -253,7 +307,9 @@
         "category": "轻小说",
         "cover": "https://res.weread.qq.com/wrepub/CB_7Dn2xX2x365O71C71YFi90d1_parsecover",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=a6b42ed3643425f37446e32785832783336354f373143373159466939306431b15",
-        "finishReading": 0
+        "finishReading": 0,
+        "updateTime": 1768303737,
+        "readUpdateTime": 1768303949
       },
       {
         "bookId": "CB_D2iG6eG5IG2H72r71YBclDEe",
@@ -262,7 +318,9 @@
         "category": "轻小说",
         "cover": "https://res.weread.qq.com/wrepub/CB_4zYGRkGQ60z272m71W15H0KJ_parsecover",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=09d421c3643425f44326947366547354947324837327237315942636c444565dc8",
-        "finishReading": 0
+        "finishReading": 0,
+        "updateTime": 1775104476,
+        "readUpdateTime": 1775104476
       },
       {
         "bookId": "CB_F38G7CG5IG2H72r71Y3K39Kt",
@@ -271,7 +329,9 @@
         "category": "轻小说",
         "cover": "https://res.weread.qq.com/wrepub/CB_6Cx7sB7tcDhg72m71aAcW8Ub_parsecover",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=ed942983643425f463338473743473549473248373272373159334b33394b745f1",
-        "finishReading": 0
+        "finishReading": 0,
+        "updateTime": 1775104510,
+        "readUpdateTime": 1775104510
       },
       {
         "bookId": "CB_0Cq30G31A65O71C71Y3KK7md",
@@ -279,7 +339,9 @@
         "category": "轻小说",
         "cover": "https://res.weread.qq.com/wrepub/CB_0Cq30G31A65O71C71Y3KK7md_parsecover",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=88342e73643425f30437133304733314136354f373143373159334b4b376d6434e",
-        "finishReading": 0
+        "finishReading": 0,
+        "updateTime": 1768303907,
+        "readUpdateTime": 1768303962
       },
       {
         "bookId": "37161541",
@@ -288,7 +350,9 @@
         "category": "轻小说",
         "cover": "https://wfqqreader-1252317822.image.myqcloud.com/cover/541/37161541/t6_37161541.jpg",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=3f932cb072370a453f94e0e",
-        "finishReading": 0
+        "finishReading": 0,
+        "updateTime": 1760177917,
+        "readUpdateTime": 1773782957
       },
       {
         "bookId": "CB_FRoG76G5IG2H72r71Y0AnGAe",
@@ -297,7 +361,9 @@
         "category": "轻小说",
         "cover": "https://res.weread.qq.com/wrepub/CB_Dr8DacDceF2K72q71N1039Ra_parsecover",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=65442f43643425f46526f47373647354947324837327237315930416e4741652d4",
-        "finishReading": 0
+        "finishReading": 0,
+        "updateTime": 1775104504,
+        "readUpdateTime": 1775104504
       },
       {
         "bookId": "CB_0ryG7WG9TG2H72r71Y36F4E0",
@@ -306,7 +372,9 @@
         "category": "轻小说",
         "cover": "https://res.weread.qq.com/wrepub/CB_4ie6eO6eV1aC72m71D4blFlU_parsecover",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=6a742393643425f307279473757473954473248373272373159333646344530ef9",
-        "finishReading": 0
+        "finishReading": 0,
+        "updateTime": 1775104530,
+        "readUpdateTime": 1775104530
       },
       {
         "bookId": "3300003470",
@@ -315,7 +383,9 @@
         "category": "日本文学",
         "cover": "https://cdn.weread.qq.com/weread/cover/5/cpPlatform_3300003470/t6_cpPlatform_3300003470.jpg",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=ed432bc0813ab67dbg0102a7",
-        "finishReading": 1
+        "finishReading": 1,
+        "updateTime": 1795766514,
+        "readUpdateTime": 1737947621
       },
       {
         "bookId": "35523636",
@@ -324,7 +394,9 @@
         "category": "日本文学",
         "cover": "https://cdn.weread.qq.com/weread/cover/9/YueWen_35523636/t6_YueWen_35523636.jpg",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=ffa32310721e0c34ffaa68b",
-        "finishReading": 1
+        "finishReading": 1,
+        "updateTime": 1795766573,
+        "readUpdateTime": 1784791403
       },
       {
         "bookId": "35523638",
@@ -333,7 +405,9 @@
         "category": "日本文学",
         "cover": "https://cdn.weread.qq.com/weread/cover/11/YueWen_35523638/t6_YueWen_35523638.jpg",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=66f32750721e0c3666f670f",
-        "finishReading": 1
+        "finishReading": 1,
+        "updateTime": 1795766532,
+        "readUpdateTime": 1786303673
       },
       {
         "bookId": "35523642",
@@ -342,7 +416,9 @@
         "category": "日本文学",
         "cover": "https://wfqqreader-1252317822.image.myqcloud.com/cover/642/35523642/t6_35523642.jpg",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=c3b32bb0721e0c3ac3bc5f6",
-        "finishReading": 1
+        "finishReading": 1,
+        "updateTime": 1795766533,
+        "readUpdateTime": 1766688734
       },
       {
         "bookId": "35458105",
@@ -351,7 +427,9 @@
         "category": "日本文学",
         "cover": "https://cdn.weread.qq.com/weread/cover/41/YueWen_35458105/t6_YueWen_35458105.jpg",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=1f132ba0721d0c391f151ce",
-        "finishReading": 1
+        "finishReading": 1,
+        "updateTime": 1795766527,
+        "readUpdateTime": 1720456936
       },
       {
         "bookId": "35523640",
@@ -360,7 +438,9 @@
         "category": "日本文学",
         "cover": "https://wfqqreader-1252317822.image.myqcloud.com/cover/640/35523640/t6_35523640.jpg",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=a28326e0721e0c38a2890b6",
-        "finishReading": 1
+        "finishReading": 1,
+        "updateTime": 1795766574,
+        "readUpdateTime": 1795868604
       },
       {
         "bookId": "35523626",
@@ -369,7 +449,9 @@
         "category": "日本文学",
         "cover": "https://wfqqreader-1252317822.image.myqcloud.com/cover/626/35523626/t6_35523626.jpg",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=032320e0721e0c2a0328a27",
-        "finishReading": 0
+        "finishReading": 0,
+        "updateTime": 1795766570,
+        "readUpdateTime": 1766690001
       },
       {
         "bookId": "CB_2HNE05E1r5kp6x96xR0ST8b3",
@@ -378,7 +460,9 @@
         "category": "轻小说",
         "cover": "https://weread-1258476243.file.myqcloud.com/app/assets/bookcover/book_cover_default_imported_03.png",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=e2742403643425f32484e453035453172356b7036783936785230535438623363f",
-        "finishReading": 0
+        "finishReading": 0,
+        "updateTime": 1751896641,
+        "readUpdateTime": 1751917264
       },
       {
         "bookId": "CB_GdqGuMGsmBQU71y71YCMX1VQ",
@@ -387,7 +471,9 @@
         "category": "轻小说",
         "cover": "https://res.weread.qq.com/wrepub/CB_AxaCtKCrQ5AM71y71S9yfFJb_parsecover",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=82142ab3643425f47647147754d47736d425155373179373159434d58315651545",
-        "finishReading": 0
+        "finishReading": 0,
+        "updateTime": 1771503078,
+        "readUpdateTime": 1771503091
       },
       {
         "bookId": "CB_0jk6Wy6X5DFb6zT6xRCgk4IR",
@@ -396,7 +482,9 @@
         "category": "轻小说",
         "cover": "https://weread-1258476243.file.myqcloud.com/app/assets/bookcover/book_cover_default_imported_02.png",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=1bd42ac3643425f306a6b365779365835444662367a5436785243676b344952f94",
-        "finishReading": 0
+        "finishReading": 0,
+        "updateTime": 1761305113,
+        "readUpdateTime": 1761305247
       },
       {
         "bookId": "CB_04cEn8EpL9Mv6u96t82Uj1zZ",
@@ -405,7 +493,9 @@
         "category": "轻小说",
         "cover": "https://weread-1258476243.file.myqcloud.com/app/assets/bookcover/book_cover_default_imported_03.png",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=7f942d23643425f303463456e3845704c394d7636753936743832556a317a5afa9",
-        "finishReading": 0
+        "finishReading": 0,
+        "updateTime": 1739709986,
+        "readUpdateTime": 1740633518
       },
       {
         "bookId": "CB_89N1tF1tFBgw6te6t88Wn4gU",
@@ -414,7 +504,9 @@
         "category": "轻小说",
         "cover": "https://weread-1258476243.file.myqcloud.com/app/assets/bookcover/book_cover_default_imported_04.png",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=52742bb3643425f38394e31744631744642677736746536743838576e346755ad5",
-        "finishReading": 0
+        "finishReading": 0,
+        "updateTime": 1737628776,
+        "readUpdateTime": 1739645246
       },
       {
         "bookId": "CB_9IK6IW6GlDFb6zT6xR3adEM1",
@@ -423,7 +515,9 @@
         "category": "轻小说",
         "cover": "https://res.weread.qq.com/wrepub/CB_00L64567bE4K6wW6ww6OiGQt_parsecover",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=43942bb3643425f39494b36495736476c444662367a54367852336164454d31daf",
-        "finishReading": 0
+        "finishReading": 0,
+        "updateTime": 1761304220,
+        "readUpdateTime": 1761305371
       },
       {
         "bookId": "CB_5LbAwRAyjFJ26qe6p1AF7CI9",
@@ -432,7 +526,9 @@
         "category": "轻小说",
         "cover": "https://res.weread.qq.com/wrepub/CB_Gwx5tX5tNEAX6qL6om6aV9Hw_parsecover",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=c6942ee3643425f354c6241775241796a464a32367165367031414637434939a6c",
-        "finishReading": 1
+        "finishReading": 1,
+        "updateTime": 1749572942,
+        "readUpdateTime": 1750920017
       },
       {
         "bookId": "CB_BMrGtZGsmBQU71y71Y2rCAwN",
@@ -441,7 +537,9 @@
         "category": "轻小说",
         "cover": "https://res.weread.qq.com/wrepub/CB_6Z40lq0ldFQE71y714CPE9Uc_parsecover",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=61c42893643425f424d7247745a47736d42515537317937315932724341774e497",
-        "finishReading": 0
+        "finishReading": 0,
+        "updateTime": 1771503030,
+        "readUpdateTime": 1771503068
       },
       {
         "bookId": "CB_2bw5wO5w05ge6oq6p10FO5j4",
@@ -449,7 +547,9 @@
         "category": "轻小说",
         "cover": "https://res.weread.qq.com/wrepub/CB_0lnGcVGcd2z26iG6gkDgz6e1_parsecover",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=483423b3643425f32627735774f357730356765366f7136703130464f356a34aa2",
-        "finishReading": 1
+        "finishReading": 1,
+        "updateTime": 1718114616,
+        "readUpdateTime": 1718278043
       },
       {
         "bookId": "CB_A5g5xg5w05ge6oq6p10z9C4o",
@@ -457,7 +557,9 @@
         "category": "轻小说",
         "cover": "https://res.weread.qq.com/wrepub/CB_F0zGgDGgi2z26iG6gkAMh1zv_parsecover",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=87142e63643425f413567357867357730356765366f71367031307a3943346f02a",
-        "finishReading": 1
+        "finishReading": 1,
+        "updateTime": 1718114696,
+        "readUpdateTime": 1718295095
       },
       {
         "bookId": "3300064912",
@@ -466,7 +568,9 @@
         "category": "轻小说",
         "cover": "https://cdn.weread.qq.com/weread/cover/35/cpplatform_1h5zdyujk9xuc3lf783pof/t6_cpplatform_1h5zdyujk9xuc3lf783pof1689929515.jpg",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=2ca321e0813ab7fdbg012f62",
-        "finishReading": 0
+        "finishReading": 0,
+        "updateTime": 1724165111,
+        "readUpdateTime": 1719155291
       },
       {
         "bookId": "CB_95z5xv5w05ge6oq6p1BP2GMi",
@@ -474,7 +578,9 @@
         "category": "轻小说",
         "cover": "https://res.weread.qq.com/wrepub/CB_6FBGhRGgi2z26iG6gkGdV72c_parsecover",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=bc442643643425f39357a357876357730356765366f71367031425032474d6973d",
-        "finishReading": 1
+        "finishReading": 1,
+        "updateTime": 1718114711,
+        "readUpdateTime": 1718299583
       },
       {
         "bookId": "CB_BEd72V6zo1fo6XE6YZ",
@@ -483,7 +589,9 @@
         "category": "轻小说",
         "cover": "https://res.weread.qq.com/wrepub/CB_4RTDANDAS7ho6VU6UO_parsecover",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=b1942db2a43425f424564373256367a6f31666f36584536595a5a7",
-        "finishReading": 0
+        "finishReading": 0,
+        "updateTime": 1646553553,
+        "readUpdateTime": 1718305599
       },
       {
         "bookId": "40504328",
@@ -492,7 +600,9 @@
         "category": "轻小说",
         "cover": "https://wfqqreader-1252317822.image.myqcloud.com/cover/328/40504328/t6_40504328.jpg",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=bbc324a0726a0c08bbc94ea",
-        "finishReading": 0
+        "finishReading": 0,
+        "updateTime": 1630910859,
+        "readUpdateTime": 1754881658
       },
       {
         "bookId": "CB_7Dn1QZ1QSCDq6pO6p10guCQ6",
@@ -501,7 +611,9 @@
         "category": "轻小说",
         "cover": "https://weread-1258476243.file.myqcloud.com/app/assets/bookcover/book_cover_default_imported_03.png",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=59a42213643425f37446e31515a31515343447136704f367031306775435136565",
-        "finishReading": 1
+        "finishReading": 1,
+        "updateTime": 1744521176,
+        "readUpdateTime": 1785305482
       },
       {
         "bookId": "CB_CQf5y95w05ge6oq6p16WME18",
@@ -510,7 +622,9 @@
         "category": "轻小说",
         "cover": "https://res.weread.qq.com/wrepub/CB_CYo9EM9Cd6Ll6of6on1im38s_parsecover",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=69f42083643425f435166357939357730356765366f7136703136574d4531383a3",
-        "finishReading": 1
+        "finishReading": 1,
+        "updateTime": 1718114729,
+        "readUpdateTime": 1718305824
       },
       {
         "bookId": "35278585",
@@ -519,7 +633,9 @@
         "category": "心理-心理学研究",
         "cover": "https://cdn.weread.qq.com/weread/cover/1/YueWen_35278585/t6_YueWen_35278585.jpg",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=217324b0721a4ef9217cfee",
-        "finishReading": 0
+        "finishReading": 0,
+        "updateTime": 1708525816,
+        "readUpdateTime": 1757297204
       },
       {
         "bookId": "31418044",
@@ -528,7 +644,9 @@
         "category": "文学-语言文字",
         "cover": "https://cdn.weread.qq.com/weread/cover/67/YueWen_31418044/t6_YueWen_31418044.jpg",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=7fe32cf071df66bc7fe293f",
-        "finishReading": 0
+        "finishReading": 0,
+        "updateTime": 1760166860,
+        "readUpdateTime": 1783888308
       },
       {
         "bookId": "33628204",
@@ -537,7 +655,9 @@
         "category": "心理-认知与行为",
         "cover": "https://cdn.weread.qq.com/weread/cover/86/YueWen_33628204/t6_YueWen_33628204.jpg",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=6a732ce07201202c6a7b30a",
-        "finishReading": 0
+        "finishReading": 0,
+        "updateTime": 1760170439,
+        "readUpdateTime": 1629349815
       },
       {
         "bookId": "915288",
@@ -546,7 +666,9 @@
         "category": "个人成长-沟通表达",
         "cover": "https://wfqqreader-1252317822.image.myqcloud.com/cover/288/915288/t6_915288.jpg",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=c6132a505df758c6114713e",
-        "finishReading": 1
+        "finishReading": 1,
+        "updateTime": 1712721276,
+        "readUpdateTime": 1690498672
       },
       {
         "bookId": "3300060305",
@@ -555,7 +677,9 @@
         "category": "心理-心理学应用",
         "cover": "https://cdn.weread.qq.com/weread/cover/88/cpplatform_9iwmvppcbjd1kqabdkbe1e/t6_cpplatform_9iwmvppcbjd1kqabdkbe1e1685513342.jpg",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=b7d32470813ab7e0eg015e3f",
-        "finishReading": 0
+        "finishReading": 0,
+        "updateTime": 1793851107,
+        "readUpdateTime": 1718921744
       },
       {
         "bookId": "3300159706",
@@ -564,7 +688,9 @@
         "category": "社会文化",
         "cover": "https://cdn.weread.qq.com/weread/cover/4/cpplatform_c51jhaugkycsgy414tbhz2/t6_cpplatform_c51jhaugkycsgy414tbhz21755763748.jpg",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=77d32440813aba4e2g01644a",
-        "finishReading": 0
+        "finishReading": 0,
+        "updateTime": 1796011168,
+        "readUpdateTime": 1789696598
       },
       {
         "bookId": "25615385",
@@ -573,7 +699,9 @@
         "category": "心理-积极心理学",
         "cover": "https://wfqqreader-1252317822.image.myqcloud.com/cover/385/25615385/t6_25615385.jpg",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=8b9329607186dc198b9bdab",
-        "finishReading": 1
+        "finishReading": 1,
+        "updateTime": 1795679306,
+        "readUpdateTime": 1783887840
       },
       {
         "bookId": "CB_3fk6rw6rm6gL70z71Y1gZH0A",
@@ -582,7 +710,9 @@
         "category": "轻小说",
         "cover": "https://res.weread.qq.com/wrepub/CB_3vP2GB2DrAzT6vb6wvFxF607_parsecover",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=9f442733643425f33666b36727736726d36674c37307a37315931675a48304199e",
-        "finishReading": 1
+        "finishReading": 1,
+        "updateTime": 1767466801,
+        "readUpdateTime": 1767477467
       },
       {
         "bookId": "CB_7oo6t06rm6gL70z71YFLSCpq",
@@ -591,7 +721,9 @@
         "category": "轻小说",
         "cover": "https://res.weread.qq.com/wrepub/CB_D1Q4Qm4PR2xS6xC6wwGSU699_parsecover",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=6b242ee3643425f376f6f36743036726d36674c37307a373159464c534370712d2",
-        "finishReading": 1
+        "finishReading": 1,
+        "updateTime": 1767466862,
+        "readUpdateTime": 1767482906
       },
       {
         "bookId": "CB_9A66ti6rm6gL70z71Y1pN6C6",
@@ -600,7 +732,9 @@
         "category": "轻小说",
         "cover": "https://res.weread.qq.com/wrepub/CB_GcgF1aEzRGLi6xW6ww7yi1YU_parsecover",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=de242fd3643425f39413636746936726d36674c37307a37315931704e364336480",
-        "finishReading": 1
+        "finishReading": 1,
+        "updateTime": 1767466909,
+        "readUpdateTime": 1767514359
       },
       {
         "bookId": "CB_Alq6uM6rm6gL70z71YFqjDkm",
@@ -609,7 +743,9 @@
         "category": "轻小说",
         "cover": "https://res.weread.qq.com/wrepub/CB_Fiu6CS6C24Fl6z36xE9VJ0Fa_parsecover",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=fbe422f3643425f416c7136754d36726d36674c37307a37315946716a446b6dbea",
-        "finishReading": 1
+        "finishReading": 1,
+        "updateTime": 1767466942,
+        "readUpdateTime": 1784002325
       },
       {
         "bookId": "CB_1Ge5CG5Cx8TS70c71Y6BGCfr",
@@ -618,7 +754,9 @@
         "category": "轻小说",
         "cover": "https://res.weread.qq.com/wrepub/CB_25yFwoFwD2qd6yd6xA23k4Rz_parsecover",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=23242553643425f3147653543473543783854533730633731593642474366724c7",
-        "finishReading": 0
+        "finishReading": 0,
+        "updateTime": 1765953036,
+        "readUpdateTime": 1770842572
       },
       {
         "bookId": "CB_0L45Gc5H48TS70c71Y9EK0Ys",
@@ -627,7 +765,9 @@
         "category": "轻小说",
         "cover": "https://res.weread.qq.com/wrepub/CB_A744Jq4JRDrk70S70jCV473r_parsecover",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=1c042d93643425f304c3435476335483438545337306337315939454b305973565",
-        "finishReading": 0
+        "finishReading": 0,
+        "updateTime": 1765953306,
+        "readUpdateTime": 1765953306
       },
       {
         "bookId": "851633",
@@ -636,7 +776,9 @@
         "category": "科幻小说",
         "cover": "https://cdn.weread.qq.com/weread/cover/50/yuewen_851633/t6_yuewen_8516331708661306.jpg",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=56332f105cfeb1563f0721e",
-        "finishReading": 1
+        "finishReading": 1,
+        "updateTime": 1776758695,
+        "readUpdateTime": 1637585740
       },
       {
         "bookId": "912845",
@@ -645,7 +787,9 @@
         "category": "科幻小说",
         "cover": "https://cdn.weread.qq.com/weread/cover/47/yuewen_912845/t6_yuewen_9128451709179497.jpg",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=f84327f05dedcdf84de79ee",
-        "finishReading": 1
+        "finishReading": 1,
+        "updateTime": 1776758868,
+        "readUpdateTime": 1637598162
       },
       {
         "bookId": "23187009",
@@ -654,7 +798,9 @@
         "category": "科幻小说",
         "cover": "https://wfqqreader-1252317822.image.myqcloud.com/cover/9/23187009/t6_23187009.jpg",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=2d7323607161ce412d776f0",
-        "finishReading": 0
+        "finishReading": 0,
+        "updateTime": 1776759112,
+        "readUpdateTime": 1644449985
       },
       {
         "bookId": "924969",
@@ -663,7 +809,9 @@
         "category": "科幻小说",
         "cover": "https://cdn.weread.qq.com/weread/cover/77/yuewen_924969/t6_yuewen_9249691709179622.jpg",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=0fb320705e1d290fb52dfea",
-        "finishReading": 1
+        "finishReading": 1,
+        "updateTime": 1776758889,
+        "readUpdateTime": 1644791123
       },
       {
         "bookId": "CB_3XWDGMDIk9Aa6uC6t8GfS6ZC",
@@ -672,7 +820,9 @@
         "category": "轻小说",
         "cover": "https://res.weread.qq.com/wrepub/CB_C1PBt9BrUAQP6hB6gp1CQFKR_parsecover",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=2e542ed3643425f33585744474d44496b394161367543367438476653365a43196",
-        "finishReading": 0
+        "finishReading": 0,
+        "updateTime": 1739900714,
+        "readUpdateTime": 1739900714
       },
       {
         "bookId": "CB_3wCDGGDIk9Aa6uC6t8FiBCRb",
@@ -681,7 +831,9 @@
         "category": "轻小说",
         "cover": "https://res.weread.qq.com/wrepub/CB_6KrEezEgF07V6iH6gk6vw2mV_parsecover",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=54742b43643425f33774344474744496b39416136754336743846694243526203e",
-        "finishReading": 0
+        "finishReading": 0,
+        "updateTime": 1751926248,
+        "readUpdateTime": 1770835928
       },
       {
         "bookId": "CB_44QDGEDIk9Aa6uC6t85WhB7q",
@@ -690,7 +842,9 @@
         "category": "轻小说",
         "cover": "https://res.weread.qq.com/wrepub/CB_6bbCfLCg07lG6hC6gc4HE4xn_parsecover",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=12d42023643425f34345144474544496b39416136754336743835576842377196a",
-        "finishReading": 1
+        "finishReading": 1,
+        "updateTime": 1748542997,
+        "readUpdateTime": 1770842600
       },
       {
         "bookId": "CB_04cDGADIk9Aa6uC6t81OgEv1",
@@ -699,7 +853,9 @@
         "category": "轻小说",
         "cover": "https://res.weread.qq.com/wrepub/CB_8BaEiEEfD7Wm6jE6kt5y27XJ_parsecover",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=ec7426f3643425f30346344474144496b394161367543367438314f67457631ecc",
-        "finishReading": 0
+        "finishReading": 0,
+        "updateTime": 1739900702,
+        "readUpdateTime": 1739900702
       },
       {
         "bookId": "CB_3nyDGIDIk9Aa6uC6t89HgGlk",
@@ -708,7 +864,9 @@
         "category": "轻小说",
         "cover": "https://res.weread.qq.com/wrepub/CB_5CuEfEEgF07V6iH6gkCf27wD_parsecover",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=3da427d3643425f336e7944474944496b394161367543367438394867476c6b5ae",
-        "finishReading": 0
+        "finishReading": 0,
+        "updateTime": 1739900710,
+        "readUpdateTime": 1739900710
       },
       {
         "bookId": "CB_4CeDGCDIk9Aa6uC6t829D2Jk",
@@ -717,7 +875,9 @@
         "category": "轻小说",
         "cover": "https://res.weread.qq.com/wrepub/CB_9jF3Gj3Ip9xc6hI6gX2tm0Ak_parsecover",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=86542b93643425f34436544474344496b394161367543367438323944324a6b398",
-        "finishReading": 1
+        "finishReading": 1,
+        "updateTime": 1748498958,
+        "readUpdateTime": 1749788983
       },
       {
         "bookId": "CB_30cDGUDIk9Aa6uC6t8DhhFQy",
@@ -726,7 +886,9 @@
         "category": "轻小说",
         "cover": "https://res.weread.qq.com/wrepub/CB_EYiEgyEgF07V6iH6gk0hkFAk_parsecover",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=c1842ca3643425f33306344475544496b39416136754336743844686846517907f",
-        "finishReading": 0
+        "finishReading": 0,
+        "updateTime": 1739900722,
+        "readUpdateTime": 1739900722
       },
       {
         "bookId": "CB_38qDGSDIk9Aa6uC6t818P1RF",
@@ -735,7 +897,9 @@
         "category": "轻小说",
         "cover": "https://res.weread.qq.com/wrepub/CB_GwuEgWEgF07V6iH6gk8Kg3bD_parsecover",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=c9f42543643425f33387144475344496b3941613675433674383138503152468c9",
-        "finishReading": 0
+        "finishReading": 0,
+        "updateTime": 1739900720,
+        "readUpdateTime": 1739900720
       },
       {
         "bookId": "CB_3fkDGKDIk9Aa6uC6t8ELI1nq",
@@ -744,7 +908,9 @@
         "category": "轻小说",
         "cover": "https://res.weread.qq.com/wrepub/CB_9K26vO6uQB1i6hK6gY5yhAGT_parsecover",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=44942c33643425f33666b44474b44496b394161367543367438454c49316e712f1",
-        "finishReading": 0
+        "finishReading": 0,
+        "updateTime": 1739900712,
+        "readUpdateTime": 1739900712
       },
       {
         "bookId": "CB_3H4DGQDIk9Aa6uC6t8GXK7w2",
@@ -753,7 +919,9 @@
         "category": "轻小说",
         "cover": "https://res.weread.qq.com/wrepub/CB_31DEfnEgF07V6iH6gk9s09AU_parsecover",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=b78427e3643425f33483444475144496b39416136754336743847584b3777326d3",
-        "finishReading": 0
+        "finishReading": 0,
+        "updateTime": 1739900718,
+        "readUpdateTime": 1739900718
       },
       {
         "bookId": "CB_3PIDGODIk9Aa6uC6t81LQ0jp",
@@ -762,7 +930,9 @@
         "category": "轻小说",
         "cover": "https://res.weread.qq.com/wrepub/CB_2srEfhEgF07V6iH6gkDvH52q_parsecover",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=3f542053643425f33504944474f44496b394161367543367438314c51306a7005a",
-        "finishReading": 0
+        "finishReading": 0,
+        "updateTime": 1739900716,
+        "readUpdateTime": 1739900716
       },
       {
         "bookId": "43993718",
@@ -771,7 +941,9 @@
         "category": "文学-外国文学",
         "cover": "https://cdn.weread.qq.com/weread/cover/86/YueWen_43993718/t6_YueWen_43993718.jpg",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=678320b0729f4a7667837f2",
-        "finishReading": 0
+        "finishReading": 0,
+        "updateTime": 1751507865,
+        "readUpdateTime": 1795588537
       },
       {
         "bookId": "912828",
@@ -780,7 +952,9 @@
         "category": "精品小说-社会小说",
         "cover": "https://cdn.weread.qq.com/weread/cover/52/YueWen_912828/t6_YueWen_912828.jpg",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=2bd329b05dedbc2bd49b02c",
-        "finishReading": 0
+        "finishReading": 0,
+        "updateTime": 1760178890,
+        "readUpdateTime": 1796441309
       },
       {
         "bookId": "CB_5Lb3wt3wgFZU77675j14R6p3",
@@ -788,7 +962,9 @@
         "author": "小山广和",
         "cover": "https://res.weread.qq.com/wrepub/CB_5Lb3wt3wgFZU77675j14R6p3_parsecover",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=59642d83643425f354c62337774337767465a5537373637356a313452367033955",
-        "finishReading": 0
+        "finishReading": 0,
+        "updateTime": 1792293730,
+        "readUpdateTime": 1792293781
       },
       {
         "bookId": "29108643",
@@ -797,7 +973,9 @@
         "category": "精品小说-治愈小说",
         "cover": "https://cdn.weread.qq.com/weread/cover/47/YueWen_29108643/t6_YueWen_29108643.jpg",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=7e232bf071bc29a37e28a0a",
-        "finishReading": 0
+        "finishReading": 0,
+        "updateTime": 1714067102,
+        "readUpdateTime": 1796437257
       },
       {
         "bookId": "3300025966",
@@ -806,7 +984,9 @@
         "category": "社会文化-社科",
         "cover": "https://cdn.weread.qq.com/weread/cover/87/cpPlatform_rFmJNVGTqPHBn2Qzr4JDcK/t6_cpPlatform_rFmJNVGTqPHBn2Qzr4JDcK.jpg",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=15f324b0813ab70a4g016168",
-        "finishReading": 0
+        "finishReading": 0,
+        "updateTime": 1762247455,
+        "readUpdateTime": 1789754421
       },
       {
         "bookId": "36212423",
@@ -815,7 +995,9 @@
         "category": "文学",
         "cover": "https://cdn.weread.qq.com/weread/cover/17/YueWen_36212423/t6_YueWen_36212423.jpg",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=ca1322d072288ec7ca1d3e8",
-        "finishReading": 0
+        "finishReading": 0,
+        "updateTime": 1794468594,
+        "readUpdateTime": 1691852604
       },
       {
         "bookId": "31284764",
@@ -824,7 +1006,9 @@
         "category": "文学-经典作品",
         "cover": "https://cdn.weread.qq.com/weread/cover/17/YueWen_31284764/t6_YueWen_31284764.jpg",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=9b932de071dd5e1c9b9ffeb",
-        "finishReading": 0
+        "finishReading": 0,
+        "updateTime": 1784806382,
+        "readUpdateTime": 1775880711
       },
       {
         "bookId": "3300030519",
@@ -833,7 +1017,9 @@
         "category": "文学-经典作品",
         "cover": "https://cdn.weread.qq.com/weread/cover/45/cpPlatform_dZetNqgJKGURfWSfLh7jwv/t6_cpPlatform_dZetNqgJKGURfWSfLh7jwv.jpg",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=c0332960813ab726bg0195c3",
-        "finishReading": 0
+        "finishReading": 0,
+        "updateTime": 1712036415,
+        "readUpdateTime": 1751485265
       },
       {
         "bookId": "23303654",
@@ -842,7 +1028,9 @@
         "category": "文学",
         "cover": "https://cdn.weread.qq.com/weread/cover/44/yuewen_23303654/t6_yuewen_233036541679900838.jpg",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=4c632420716395e64c61fc2",
-        "finishReading": 0
+        "finishReading": 0,
+        "updateTime": 1793330872,
+        "readUpdateTime": 1796758970
       },
       {
         "bookId": "41721974",
@@ -851,7 +1039,9 @@
         "category": "文学",
         "cover": "https://wfqqreader-1252317822.image.myqcloud.com/cover/974/41721974/t6_41721974.jpg",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=e0232ef0727ca076e028f3d",
-        "finishReading": 0
+        "finishReading": 0,
+        "updateTime": 1705051458,
+        "readUpdateTime": 1784212988
       },
       {
         "bookId": "31503084",
@@ -860,7 +1050,9 @@
         "category": "文学",
         "cover": "https://cdn.weread.qq.com/weread/cover/2/YueWen_31503084/t6_YueWen_31503084.jpg",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=01a3207071e0b2ec01abe50",
-        "finishReading": 1
+        "finishReading": 1,
+        "updateTime": 1789017456,
+        "readUpdateTime": 1749928685
       },
       {
         "bookId": "3300020527",
@@ -869,7 +1061,9 @@
         "category": "日本文学",
         "cover": "https://cdn.weread.qq.com/weread/cover/27/3300020527/t6_3300020527.jpg",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=6d132250813ab6e84g017ca5",
-        "finishReading": 1
+        "finishReading": 1,
+        "updateTime": 1760178829,
+        "readUpdateTime": 1785138205
       },
       {
         "bookId": "856134",
@@ -878,7 +1072,9 @@
         "category": "日本文学",
         "cover": "https://wfqqreader-1252317822.image.myqcloud.com/cover/134/856134/t6_856134.jpg",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=e0332d705d1046e03ffcb07",
-        "finishReading": 1
+        "finishReading": 1,
+        "updateTime": 1760176053,
+        "readUpdateTime": 1784573570
       },
       {
         "bookId": "3300043937",
@@ -887,7 +1083,9 @@
         "category": "轻小说",
         "cover": "https://cdn.weread.qq.com/weread/cover/65/cpPlatform_uFwvHJVfnYCroEiPRvn7ZZ/t6_cpPlatform_uFwvHJVfnYCroEiPRvn7ZZ.jpg",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=96632710813ab77a9g017186",
-        "finishReading": 0
+        "finishReading": 0,
+        "updateTime": 1760177963,
+        "readUpdateTime": 1774909956
       },
       {
         "bookId": "40726710",
@@ -896,7 +1094,9 @@
         "category": "心理-心理学应用",
         "cover": "https://cdn.weread.qq.com/weread/cover/63/YueWen_40726710/t6_YueWen_40726710.jpg",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=16832d80726d70b6168b11e",
-        "finishReading": 1
+        "finishReading": 1,
+        "updateTime": 1789017454,
+        "readUpdateTime": 1768351444
       },
       {
         "bookId": "912831",
@@ -905,7 +1105,9 @@
         "category": "文学-散文杂著",
         "cover": "https://cdn.weread.qq.com/weread/cover/12/yuewen_912831/t6_yuewen_9128311790242182.jpg",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=b13328205dedbfb138932e1",
-        "finishReading": 0
+        "finishReading": 0,
+        "updateTime": 1790243084,
+        "readUpdateTime": 1632269775
       },
       {
         "bookId": "935536",
@@ -914,7 +1116,9 @@
         "category": "文学",
         "cover": "https://cdn.weread.qq.com/weread/cover/49/yuewen_935536/t6_yuewen_9355361682243599.jpg",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=8bc329705e46708bcb0c164",
-        "finishReading": 0
+        "finishReading": 0,
+        "updateTime": 1760178951,
+        "readUpdateTime": 1758786248
       },
       {
         "bookId": "749913",
@@ -923,7 +1127,9 @@
         "category": "日本文学",
         "cover": "https://cdn.weread.qq.com/weread/cover/3/YueWen_749913/t6_YueWen_749913.jpg",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=be9322205b7159be9721704",
-        "finishReading": 1
+        "finishReading": 1,
+        "updateTime": 1789017454,
+        "readUpdateTime": 1767877823
       },
       {
         "bookId": "814146",
@@ -932,7 +1138,9 @@
         "category": "文学",
         "cover": "https://cdn.weread.qq.com/weread/cover/16/yuewen_814146/t6_yuewen_8141461689328417.jpg",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=04832c405c6c4204842b439",
-        "finishReading": 1
+        "finishReading": 1,
+        "updateTime": 1733927159,
+        "readUpdateTime": 1768351485
       },
       {
         "bookId": "34354648",
@@ -941,7 +1149,9 @@
         "category": "社会文化-文化",
         "cover": "https://cdn.weread.qq.com/weread/cover/85/YueWen_34354648/t6_YueWen_34354648.jpg",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=61d32510720c35d861d1f10",
-        "finishReading": 0
+        "finishReading": 0,
+        "updateTime": 1776758632,
+        "readUpdateTime": 1788458849
       },
       {
         "bookId": "26001269",
@@ -950,7 +1160,9 @@
         "category": "文学",
         "cover": "https://cdn.weread.qq.com/weread/cover/84/YueWen_26001269/t6_YueWen_26001269.jpg",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=9dc321b0718cbf759dc79a5",
-        "finishReading": 0
+        "finishReading": 0,
+        "updateTime": 1793330880,
+        "readUpdateTime": 1796437332
       },
       {
         "bookId": "130326",
@@ -959,7 +1171,9 @@
         "category": "文学-世界名著",
         "cover": "https://cdn.weread.qq.com/weread/cover/61/YueWen_130326/t6_YueWen_130326.jpg",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=52532f6051fd1652574961c",
-        "finishReading": 0
+        "finishReading": 0,
+        "updateTime": 1668615076,
+        "readUpdateTime": 1736938863
       },
       {
         "bookId": "3300020529",
@@ -968,7 +1182,9 @@
         "category": "日本文学",
         "cover": "https://cdn.weread.qq.com/weread/cover/29/3300020529/t6_3300020529.jpg",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=f7932970813ab6e84g019b96",
-        "finishReading": 1
+        "finishReading": 1,
+        "updateTime": 1760178472,
+        "readUpdateTime": 1690502082
       },
       {
         "bookId": "3300003473",
@@ -977,7 +1193,9 @@
         "category": "日本文学",
         "cover": "https://cdn.weread.qq.com/weread/cover/8/cpPlatform_3300003473/t6_cpPlatform_3300003473.jpg",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=d3d326f0813ab67dbg0130fe",
-        "finishReading": 0
+        "finishReading": 0,
+        "updateTime": 1795766476,
+        "readUpdateTime": 1774026732
       },
       {
         "bookId": "25731054",
@@ -986,7 +1204,9 @@
         "category": "社会文化-社科",
         "cover": "https://cdn.weread.qq.com/weread/cover/61/YueWen_25731054/t6_YueWen_25731054.jpg",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=62a32c7071889fee62ad6ac",
-        "finishReading": 1
+        "finishReading": 1,
+        "updateTime": 1708525653,
+        "readUpdateTime": 1784002172
       },
       {
         "bookId": "33810074",
@@ -995,7 +1215,9 @@
         "category": "文学",
         "cover": "https://wfqqreader-1252317822.image.myqcloud.com/cover/74/33810074/t6_33810074.jpg",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=94632d107203e69a9468b60",
-        "finishReading": 0
+        "finishReading": 0,
+        "updateTime": 1715364301,
+        "readUpdateTime": 1775881183
       },
       {
         "bookId": "CB_5Xw1YC1Yk0kI6sA6t84yTAD5",
@@ -1003,7 +1225,9 @@
         "author": "五百田達成",
         "cover": "https://res.weread.qq.com/wrepub/CB_7i95mP5ls7m66i26gpB778JD_parsecover",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=1b442693643425f35587731594331596b306b49367341367438347954414435262",
-        "finishReading": 0
+        "finishReading": 0,
+        "updateTime": 1732162696,
+        "readUpdateTime": 1732126708
       },
       {
         "bookId": "848113",
@@ -1012,7 +1236,9 @@
         "category": "文学-散文杂著",
         "cover": "https://cdn.weread.qq.com/weread/cover/11/YueWen_848113/t6_YueWen_848113.jpg",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=51532f705cf0f15156c624c",
-        "finishReading": 0
+        "finishReading": 0,
+        "updateTime": 1693406531,
+        "readUpdateTime": 1651848134
       },
       {
         "bookId": "834464",
@@ -1021,7 +1247,9 @@
         "category": "文学",
         "cover": "https://cdn.weread.qq.com/weread/cover/1/yuewen_834464/t6_yuewen_8344641758521403.jpg",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=33332bf05cbba0333b1efb4",
-        "finishReading": 0
+        "finishReading": 0,
+        "updateTime": 1760178071,
+        "readUpdateTime": 1786958322
       },
       {
         "bookId": "40509935",
@@ -1030,7 +1258,9 @@
         "category": "文学",
         "cover": "https://wfqqreader-1252317822.image.myqcloud.com/cover/935/40509935/t6_40509935.jpg",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=a7a32ed0726a21efa7a6a3b",
-        "finishReading": 1
+        "finishReading": 1,
+        "updateTime": 1753951441,
+        "readUpdateTime": 1787580584
       },
       {
         "bookId": "674044",
@@ -1039,7 +1269,9 @@
         "category": "文学-散文杂著",
         "cover": "https://wfqqreader-1252317822.image.myqcloud.com/cover/44/674044/t6_674044.jpg",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=43f327705a48fc43feb9160",
-        "finishReading": 0
+        "finishReading": 0,
+        "updateTime": 1734076571,
+        "readUpdateTime": 1778474355
       },
       {
         "bookId": "758896",
@@ -1048,7 +1280,9 @@
         "category": "文学",
         "cover": "https://cdn.weread.qq.com/weread/cover/11/yuewen_758896/t6_yuewen_7588961733370729.jpg",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=c2832b205b9470c287b864c",
-        "finishReading": 0
+        "finishReading": 0,
+        "updateTime": 1760176240,
+        "readUpdateTime": 1691841422
       },
       {
         "bookId": "823535",
@@ -1057,7 +1291,9 @@
         "category": "社会文化",
         "cover": "https://cdn.weread.qq.com/weread/cover/22/YueWen_823535/t6_YueWen_823535.jpg",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=8d4328f05c90ef8d48685a7",
-        "finishReading": 0
+        "finishReading": 0,
+        "updateTime": 1776758781,
+        "readUpdateTime": 1694335786
       },
       {
         "bookId": "33617655",
@@ -1066,7 +1302,9 @@
         "category": "文学",
         "cover": "https://cdn.weread.qq.com/weread/cover/74/YueWen_33617655/t6_YueWen_33617655.jpg",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=89a329607200f6f789ade38",
-        "finishReading": 0
+        "finishReading": 0,
+        "updateTime": 1716286569,
+        "readUpdateTime": 1737994147
       },
       {
         "bookId": "912324",
@@ -1075,7 +1313,9 @@
         "category": "文学",
         "cover": "https://wfqqreader-1252317822.image.myqcloud.com/cover/324/912324/t6_912324.jpg",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=886326405debc4886a87a2f",
-        "finishReading": 1
+        "finishReading": 1,
+        "updateTime": 1705052271,
+        "readUpdateTime": 1707185526
       },
       {
         "bookId": "846508",
@@ -1084,7 +1324,9 @@
         "category": "文学-文学鉴赏",
         "cover": "https://cdn.weread.qq.com/weread/cover/47/YueWen_846508/t6_YueWen_846508.jpg",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=d66326105ceaacd66de76db",
-        "finishReading": 0
+        "finishReading": 0,
+        "updateTime": 1760175934,
+        "readUpdateTime": 1788111524
       },
       {
         "bookId": "33820337",
@@ -1093,7 +1335,9 @@
         "category": "文学",
         "cover": "https://wfqqreader-1252317822.image.myqcloud.com/cover/337/33820337/t6_33820337.jpg",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=4703208072040eb14709836",
-        "finishReading": 0
+        "finishReading": 0,
+        "updateTime": 1795690709,
+        "readUpdateTime": 1779249381
       },
       {
         "bookId": "22946457",
@@ -1102,7 +1346,9 @@
         "category": "文学",
         "cover": "https://wfqqreader-1252317822.image.myqcloud.com/cover/457/22946457/t6_22946457.jpg",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=54c32520715e229954c8b8a",
-        "finishReading": 1
+        "finishReading": 1,
+        "updateTime": 1785313012,
+        "readUpdateTime": 1733868844
       },
       {
         "bookId": "27423355",
@@ -1111,7 +1357,9 @@
         "category": "科幻小说",
         "cover": "https://cdn.weread.qq.com/weread/cover/43/yuewen_27423355/t6_yuewen_274233551713267903.jpg",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=ac132cd071a2727bac1b359",
-        "finishReading": 0
+        "finishReading": 0,
+        "updateTime": 1785139969,
+        "readUpdateTime": 1784573885
       },
       {
         "bookId": "25912957",
@@ -1120,7 +1368,9 @@
         "category": "日本文学",
         "cover": "https://cdn.weread.qq.com/weread/cover/8/yuewen_25912957/t6_yuewen_259129571677497999.jpg",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=e8232520718b667de82c10d",
-        "finishReading": 0
+        "finishReading": 0,
+        "updateTime": 1764316601,
+        "readUpdateTime": 1767643456
       },
       {
         "bookId": "3300080032",
@@ -1129,7 +1379,9 @@
         "category": "文学",
         "cover": "https://cdn.weread.qq.com/weread/cover/25/cpplatform_mbkgybhs53dhftcpuxds71/t6_cpplatform_mbkgybhs53dhftcpuxds711701336503.jpg",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=823322f0813ab85c3g01267b",
-        "finishReading": 1
+        "finishReading": 1,
+        "updateTime": 1760177907,
+        "readUpdateTime": 1726189083
       },
       {
         "bookId": "853116",
@@ -1138,7 +1390,9 @@
         "category": "文学",
         "cover": "https://cdn.weread.qq.com/weread/cover/32/YueWen_853116/t6_YueWen_853116.jpg",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=57e324b05d047c57ebe463e",
-        "finishReading": 1
+        "finishReading": 1,
+        "updateTime": 1789467578,
+        "readUpdateTime": 1579569220
       },
       {
         "bookId": "27689981",
@@ -1147,7 +1401,9 @@
         "category": "日本文学",
         "cover": "https://cdn.weread.qq.com/weread/cover/72/YueWen_27689981/t6_YueWen_27689981.jpg",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=9ca32de071a683fd9ca365d",
-        "finishReading": 0
+        "finishReading": 0,
+        "updateTime": 1716296051,
+        "readUpdateTime": 1737750062
       },
       {
         "bookId": "34631923",
@@ -1156,7 +1412,9 @@
         "category": "文学",
         "cover": "https://cdn.weread.qq.com/weread/cover/19/yuewen_34631923/t6_yuewen_346319231678861063.jpg",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=7be320f0721070f37bee265",
-        "finishReading": 0
+        "finishReading": 0,
+        "updateTime": 1758873642,
+        "readUpdateTime": 1779920715
       },
       {
         "bookId": "34109111",
@@ -1165,7 +1423,9 @@
         "category": "精品小说-治愈小说",
         "cover": "https://wfqqreader-1252317822.image.myqcloud.com/cover/111/34109111/t6_34109111.jpg",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=6a632db0720876b76a66ff3",
-        "finishReading": 0
+        "finishReading": 0,
+        "updateTime": 1703165988,
+        "readUpdateTime": 1796441233
       },
       {
         "bookId": "834083",
@@ -1174,7 +1434,9 @@
         "category": "奇幻文学",
         "cover": "https://cdn.weread.qq.com/weread/cover/18/yuewen_834083/t6_yuewen_8340831704787204.jpg",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=88a322005cba2388ae991a5",
-        "finishReading": 0
+        "finishReading": 0,
+        "updateTime": 1756455799,
+        "readUpdateTime": 1710821574
       },
       {
         "bookId": "24264351",
@@ -1183,7 +1445,9 @@
         "category": "文学-文学鉴赏",
         "cover": "https://cdn.weread.qq.com/weread/cover/77/yuewen_24264351/t6_yuewen_242643511675308600.jpg",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=04d328b071723e9f04d2f44",
-        "finishReading": 0
+        "finishReading": 0,
+        "updateTime": 1714117729,
+        "readUpdateTime": 1708172767
       },
       {
         "bookId": "31808219",
@@ -1192,7 +1456,9 @@
         "category": "文学",
         "cover": "https://cdn.weread.qq.com/weread/cover/28/YueWen_31808219/t6_YueWen_31808219.jpg",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=c653236071e55adbc6552fe",
-        "finishReading": 0
+        "finishReading": 0,
+        "updateTime": 1793161103,
+        "readUpdateTime": 1718923793
       },
       {
         "bookId": "3300193947",
@@ -1201,7 +1467,9 @@
         "category": "文学-语言文字",
         "cover": "https://cdn.weread.qq.com/weread/cover/26/cpplatform_1sihztdys5mvqdsaviwubl/t6_cpplatform_1sihztdys5mvqdsaviwubl1769653383.jpg",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=82332980813abb242g017d6d",
-        "finishReading": 0
+        "finishReading": 0,
+        "updateTime": 1789017458,
+        "readUpdateTime": 1776200564
       },
       {
         "bookId": "912325",
@@ -1210,7 +1478,9 @@
         "category": "文学",
         "cover": "https://cdn.weread.qq.com/weread/cover/44/YueWen_912325/t6_YueWen_912325.jpg",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=7bd329e05debc57bdc79852",
-        "finishReading": 1
+        "finishReading": 1,
+        "updateTime": 1717057715,
+        "readUpdateTime": 1788095456
       },
       {
         "bookId": "40401040",
@@ -1219,16 +1489,20 @@
         "category": "文学",
         "cover": "https://cdn.weread.qq.com/weread/cover/71/YueWen_40401040/t6_YueWen_40401040.jpg",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=4b232610726878904b220c8",
-        "finishReading": 0
+        "finishReading": 0,
+        "updateTime": 1796292153,
+        "readUpdateTime": 1796758868
       },
       {
         "bookId": "33820335",
         "title": "喧哗与骚动（人文社外国文学名著经典·网格本）",
-        "author": "威廉·福克纳",
+        "author": "[美]威廉·福克纳",
         "category": "文学",
         "cover": "https://cdn.weread.qq.com/weread/cover/87/YueWen_33820335/t6_YueWen_33820335.jpg",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=66f3293072040eaf66fa576",
-        "finishReading": 0
+        "finishReading": 0,
+        "updateTime": 1796701252,
+        "readUpdateTime": 1783890018
       },
       {
         "bookId": "927220",
@@ -1237,7 +1511,9 @@
         "category": "日本文学",
         "cover": "https://wfqqreader-1252317822.image.myqcloud.com/cover/220/927220/t6_927220.jpg",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=43c323205e25f443c9d4868",
-        "finishReading": 0
+        "finishReading": 0,
+        "updateTime": 1693404174,
+        "readUpdateTime": 1796434670
       },
       {
         "bookId": "3300076917",
@@ -1246,7 +1522,9 @@
         "category": "文学",
         "cover": "https://cdn.weread.qq.com/weread/cover/71/cpplatform_8rvczjhmmo1e5fqwuxhfl6/t6_cpplatform_8rvczjhmmo1e5fqwuxhfl61699263077.jpg",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=f7332740813ab848bg0176f8",
-        "finishReading": 1
+        "finishReading": 1,
+        "updateTime": 1773717787,
+        "readUpdateTime": 1792357293
       },
       {
         "bookId": "703157",
@@ -1255,7 +1533,9 @@
         "category": "文学",
         "cover": "https://cdn.weread.qq.com/weread/cover/13/YueWen_703157/t6_YueWen_703157.jpg",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=9ef32b805abab59ef601a6c",
-        "finishReading": 0
+        "finishReading": 0,
+        "updateTime": 1760520442,
+        "readUpdateTime": 1785100626
       },
       {
         "bookId": "26014469",
@@ -1264,7 +1544,9 @@
         "category": "文学",
         "cover": "https://cdn.weread.qq.com/weread/cover/0/YueWen_26014469/t6_YueWen_26014469.jpg",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=92a325c0718cf30592a93e3",
-        "finishReading": 0
+        "finishReading": 0,
+        "updateTime": 1705052243,
+        "readUpdateTime": 1781677018
       },
       {
         "bookId": "25164805",
@@ -1273,7 +1555,9 @@
         "category": "科幻小说",
         "cover": "https://cdn.weread.qq.com/weread/cover/9/YueWen_25164805/t6_YueWen_25164805.jpg",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=5b932070717ffc055b9d02e",
-        "finishReading": 0
+        "finishReading": 0,
+        "updateTime": 1776759023,
+        "readUpdateTime": 1787163964
       },
       {
         "bookId": "906850",
@@ -1282,7 +1566,9 @@
         "category": "哲学宗教-西方哲学",
         "cover": "https://cdn.weread.qq.com/weread/cover/80/YueWen_906850/t6_YueWen_906850.jpg",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=22c32a305dd66222c91ebc5",
-        "finishReading": 0
+        "finishReading": 0,
+        "updateTime": 1760176011,
+        "readUpdateTime": 1786645672
       },
       {
         "bookId": "3300041003",
@@ -1291,7 +1577,9 @@
         "category": "文学-外国文学",
         "cover": "https://cdn.weread.qq.com/weread/cover/72/cpPlatform_kHqxfrzyrfoS15P5kXGuTB/t6_cpPlatform_kHqxfrzyrfoS15P5kXGuTB.jpg",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=96b321c0813ab7684g013865",
-        "finishReading": 0
+        "finishReading": 0,
+        "updateTime": 1760172585,
+        "readUpdateTime": 1795955880
       },
       {
         "bookId": "35990194",
@@ -1300,7 +1588,9 @@
         "category": "文学-散文杂著",
         "cover": "https://cdn.weread.qq.com/weread/cover/10/YueWen_35990194/t6_YueWen_35990194.jpg",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=e7332a1072252ab2e732536",
-        "finishReading": 1
+        "finishReading": 1,
+        "updateTime": 1721319311,
+        "readUpdateTime": 1727247259
       },
       {
         "bookId": "3300217994",
@@ -1309,7 +1599,9 @@
         "category": "文学",
         "cover": "https://cdn.weread.qq.com/weread/cover/43/cpplatform_dvff3mvmxmwof2yyadxkm7/t6_cpplatform_dvff3mvmxmwof2yyadxkm71786524299.jpg",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=71c32060813abbba7g014ff4",
-        "finishReading": 0
+        "finishReading": 0,
+        "updateTime": 1791945982,
+        "readUpdateTime": 1784598022
       },
       {
         "bookId": "567379",
@@ -1318,7 +1610,9 @@
         "category": "奇幻文学",
         "cover": "https://cdn.weread.qq.com/weread/cover/67/YueWen_567379/t6_YueWen_567379.jpg",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=1e5323c058a8531e55ae435",
-        "finishReading": 0
+        "finishReading": 0,
+        "updateTime": 1796611504,
+        "readUpdateTime": 1792163095
       },
       {
         "bookId": "24953413",
@@ -1327,7 +1621,9 @@
         "category": "文学",
         "cover": "https://cdn.weread.qq.com/weread/cover/41/YueWen_24953413/t6_YueWen_24953413.jpg",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=46732c30717cc24546709f1",
-        "finishReading": 0
+        "finishReading": 0,
+        "updateTime": 1760175916,
+        "readUpdateTime": 1786645826
       },
       {
         "bookId": "23303610",
@@ -1336,7 +1632,9 @@
         "category": "文学",
         "cover": "https://cdn.weread.qq.com/weread/cover/44/YueWen_23303610/t6_YueWen_23303610.jpg",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=caf32960716395bacafbb80",
-        "finishReading": 1
+        "finishReading": 1,
+        "updateTime": 1719498871,
+        "readUpdateTime": 1788855222
       },
       {
         "bookId": "3300076233",
@@ -1345,7 +1643,9 @@
         "category": "文学-经典作品",
         "cover": "https://cdn.weread.qq.com/weread/cover/31/cpplatform_taejwstak71lz3jncuijgq/t6_cpplatform_taejwstak71lz3jncuijgq1698828114.jpg",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=e39320b0813ab8447g0133f8",
-        "finishReading": 0
+        "finishReading": 0,
+        "updateTime": 1789466983,
+        "readUpdateTime": 1737882070
       },
       {
         "bookId": "CB_0ry6fC6fNC9j75v75j79d9p9",
@@ -1354,7 +1654,9 @@
         "category": "文学",
         "cover": "https://res.weread.qq.com/wrepub/CB_D8N7o37qyF8Q74o75B7mF4yl_parsecover",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=00d42263643425f30727936664336664e43396a37357637356a373964397039054",
-        "finishReading": 1
+        "finishReading": 1,
+        "updateTime": 1787520018,
+        "readUpdateTime": 1788202259
       },
       {
         "bookId": "26713355",
@@ -1363,7 +1665,9 @@
         "category": "文学-散文杂著",
         "cover": "https://cdn.weread.qq.com/weread/cover/22/YueWen_26713355/t6_YueWen_26713355.jpg",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=8b832b5071979d0b8b86c0d",
-        "finishReading": 1
+        "finishReading": 1,
+        "updateTime": 1760178056,
+        "readUpdateTime": 1691801407
       },
       {
         "bookId": "34631845",
@@ -1372,7 +1676,9 @@
         "category": "文学-古典文学",
         "cover": "https://cdn.weread.qq.com/weread/cover/22/yuewen_34631845/t6_yuewen_346318451676961764.jpg",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=64032210721070a5640294f",
-        "finishReading": 0
+        "finishReading": 0,
+        "updateTime": 1785317696,
+        "readUpdateTime": 1725996089
       },
       {
         "bookId": "812443",
@@ -1381,7 +1687,9 @@
         "category": "文学",
         "cover": "https://cdn.weread.qq.com/weread/cover/78/YueWen_812443/t6_YueWen_812443.jpg",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=47532ac05c659b47554a825",
-        "finishReading": 0
+        "finishReading": 0,
+        "updateTime": 1781746549,
+        "readUpdateTime": 1775172103
       },
       {
         "bookId": "23303626",
@@ -1390,7 +1698,9 @@
         "category": "日本文学",
         "cover": "https://cdn.weread.qq.com/weread/cover/81/YueWen_23303626/t6_YueWen_23303626.jpg",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=8cd32dc0716395ca8cd8f86",
-        "finishReading": 0
+        "finishReading": 0,
+        "updateTime": 1795169529,
+        "readUpdateTime": 1766708502
       },
       {
         "bookId": "26435427",
@@ -1399,7 +1709,9 @@
         "category": "文学",
         "cover": "https://cdn.weread.qq.com/weread/cover/79/yuewen_26435427/t6_yuewen_264354271701758059.jpg",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=c2f320f071935f63c2f1313",
-        "finishReading": 1
+        "finishReading": 1,
+        "updateTime": 1776759067,
+        "readUpdateTime": 1772302294
       },
       {
         "bookId": "40527660",
@@ -1408,7 +1720,9 @@
         "category": "文学",
         "cover": "https://cdn.weread.qq.com/weread/cover/26/YueWen_40527660/t6_YueWen_40527660.jpg",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=613325e0726a672c613c2fe",
-        "finishReading": 0
+        "finishReading": 0,
+        "updateTime": 1792749749,
+        "readUpdateTime": 1752186565
       },
       {
         "bookId": "853107",
@@ -1417,7 +1731,9 @@
         "category": "文学",
         "cover": "https://wfqqreader-1252317822.image.myqcloud.com/cover/107/853107/t6_853107.jpg",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=98d327d05d047398d8a6b97",
-        "finishReading": 1
+        "finishReading": 1,
+        "updateTime": 1760175985,
+        "readUpdateTime": 1784625962
       },
       {
         "bookId": "3300024943",
@@ -1426,7 +1742,9 @@
         "category": "文学",
         "cover": "https://cdn.weread.qq.com/weread/cover/43/3300024943/t6_3300024943.jpg",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=3de32670813ab703eg013597",
-        "finishReading": 0
+        "finishReading": 0,
+        "updateTime": 1760174409,
+        "readUpdateTime": 1784221177
       },
       {
         "bookId": "23364876",
@@ -1435,7 +1753,9 @@
         "category": "文学",
         "cover": "https://cdn.weread.qq.com/weread/cover/27/YueWen_23364876/t6_YueWen_23364876.jpg",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=d3a32f707164850cd3a812d",
-        "finishReading": 1
+        "finishReading": 1,
+        "updateTime": 1760180186,
+        "readUpdateTime": 1775109947
       },
       {
         "bookId": "3300177470",
@@ -1444,7 +1764,9 @@
         "category": "日本文学",
         "cover": "https://cdn.weread.qq.com/weread/cover/43/cpplatform_7dabcbnctilnwhatqfedcv/t6_cpplatform_7dabcbnctilnwhatqfedcv1763118066.jpg",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=1ce32770813ababd3g01045c",
-        "finishReading": 0
+        "finishReading": 0,
+        "updateTime": 1794884453,
+        "readUpdateTime": 1784073637
       },
       {
         "bookId": "3300185522",
@@ -1453,7 +1775,9 @@
         "category": "文学-语言文字",
         "cover": "https://cdn.weread.qq.com/weread/cover/24/cpplatform_g7shxcn28gc4wqph2n111h/t6_cpplatform_g7shxcn28gc4wqph2n111h1765509989.jpg",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=1e732750813abaef8g01232b",
-        "finishReading": 0
+        "finishReading": 0,
+        "updateTime": 1765511013,
+        "readUpdateTime": 1777100840
       },
       {
         "bookId": "907758",
@@ -1462,7 +1786,9 @@
         "category": "个人成长",
         "cover": "https://cdn.weread.qq.com/weread/cover/18/YueWen_907758/t6_YueWen_907758.jpg",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=bd1326605dd9eebd18b21f1",
-        "finishReading": 0
+        "finishReading": 0,
+        "updateTime": 1760170331,
+        "readUpdateTime": 1789480261
       },
       {
         "bookId": "25658203",
@@ -1471,7 +1797,9 @@
         "category": "文学",
         "cover": "https://wfqqreader-1252317822.image.myqcloud.com/cover/203/25658203/t6_25658203.jpg",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=0b6326007187835b0b64f3f",
-        "finishReading": 0
+        "finishReading": 0,
+        "updateTime": 1776760236,
+        "readUpdateTime": 1784213012
       },
       {
         "bookId": "CB_0bW7ra7rTGV86yg6xRF839ez",
@@ -1479,7 +1807,9 @@
         "author": "列奥纳多达芬奇",
         "cover": "https://res.weread.qq.com/wrepub/CB_0bW7ra7rTGV86yg6xRF839ez_parsecover",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=99c42813643425f30625737726137725447563836796736785246383339657a07b",
-        "finishReading": 0
+        "finishReading": 0,
+        "updateTime": 1758098978,
+        "readUpdateTime": 1758101863
       },
       {
         "bookId": "33810356",
@@ -1488,7 +1818,9 @@
         "category": "文学",
         "cover": "https://cdn.weread.qq.com/weread/cover/1/yuewen_33810356/t6_yuewen_338103561689835422.jpg",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=3a332f307203e7b43a34b29",
-        "finishReading": 0
+        "finishReading": 0,
+        "updateTime": 1760172381,
+        "readUpdateTime": 1727577273
       },
       {
         "bookId": "3300066685",
@@ -1497,7 +1829,9 @@
         "category": "文学",
         "cover": "https://cdn.weread.qq.com/weread/cover/95/cpplatform_j53osdxtvobpwwb6c3hdfs/t6_cpplatform_j53osdxtvobpwwb6c3hdfs1691399232.jpg",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=d5532b20813ab808cg0158bc",
-        "finishReading": 0
+        "finishReading": 0,
+        "updateTime": 1794385616,
+        "readUpdateTime": 1789476151
       },
       {
         "bookId": "3300046683",
@@ -1506,7 +1840,9 @@
         "category": "文学-外国文学",
         "cover": "https://cdn.weread.qq.com/weread/cover/72/cpplatform_nrwvhdtjvixfzjf2lgp8q5/t6_cpplatform_nrwvhdtjvixfzjf2lgp8q51674010247.jpg",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=e8732d70813ab78bcg013ecf",
-        "finishReading": 0
+        "finishReading": 1,
+        "updateTime": 1760178366,
+        "readUpdateTime": 1796434568
       },
       {
         "bookId": "3300024284",
@@ -1514,7 +1850,9 @@
         "category": "政治军事-政治",
         "cover": "https://cdn.weread.qq.com/weread/cover/84/3300024284/t6_3300024284.jpg",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=2bb32ff0813ab6ffcg014315",
-        "finishReading": 0
+        "finishReading": 0,
+        "updateTime": 1760603963,
+        "readUpdateTime": 1784658569
       },
       {
         "bookId": "22486117",
@@ -1523,7 +1861,9 @@
         "category": "文学-经典作品",
         "cover": "https://wfqqreader-1252317822.image.myqcloud.com/cover/117/22486117/t6_22486117.jpg",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=7003210071571c65700f67e",
-        "finishReading": 1
+        "finishReading": 1,
+        "updateTime": 1708525641,
+        "readUpdateTime": 1690498604
       },
       {
         "bookId": "26551031",
@@ -1532,7 +1872,9 @@
         "category": "文学",
         "cover": "https://cdn.weread.qq.com/weread/cover/53/YueWen_26551031/t6_YueWen_26551031.jpg",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=d3f327a0719522f7d3f7635",
-        "finishReading": 0
+        "finishReading": 0,
+        "updateTime": 1793259432,
+        "readUpdateTime": 1781679774
       },
       {
         "bookId": "34054444",
@@ -1541,7 +1883,9 @@
         "category": "轻小说",
         "cover": "https://cdn.weread.qq.com/weread/cover/98/YueWen_34054444/t6_YueWen_34054444.jpg",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=42232d607207a12c422c45b",
-        "finishReading": 0
+        "finishReading": 0,
+        "updateTime": 1760177978,
+        "readUpdateTime": 1784131520
       },
       {
         "bookId": "848673",
@@ -1550,7 +1894,9 @@
         "category": "个人成长-励志成长",
         "cover": "https://cdn.weread.qq.com/weread/cover/2/YueWen_848673/t6_YueWen_848673.jpg",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=5b932bd05cf3215b92b7cd5",
-        "finishReading": 0
+        "finishReading": 0,
+        "updateTime": 1790670071,
+        "readUpdateTime": 1769982912
       },
       {
         "bookId": "3300053214",
@@ -1559,16 +1905,20 @@
         "category": "日本文学",
         "cover": "https://cdn.weread.qq.com/weread/cover/58/cpplatform_a5njcwfpnft1sqfphpo5tb/t6_cpplatform_a5njcwfpnft1sqfphpo5tb1679464085.jpg",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=679325a0813ab7b49g014cc2",
-        "finishReading": 1
+        "finishReading": 1,
+        "updateTime": 1712033491,
+        "readUpdateTime": 1792356208
       },
       {
         "bookId": "23303612",
         "title": "瓦尔登湖",
-        "author": "梭罗",
+        "author": "[美]梭罗",
         "category": "文学-散文杂著",
         "cover": "https://wfqqreader-1252317822.image.myqcloud.com/cover/612/23303612/t6_23303612.jpg",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=f4632a00716395bcf46ca37",
-        "finishReading": 0
+        "finishReading": 0,
+        "updateTime": 1796004358,
+        "readUpdateTime": 1784216335
       },
       {
         "bookId": "857863",
@@ -1577,7 +1927,9 @@
         "category": "文学",
         "cover": "https://cdn.weread.qq.com/weread/cover/11/yuewen_857863/t6_yuewen_8578631681827306.jpg",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=03b326005d170703ba15f85",
-        "finishReading": 0
+        "finishReading": 0,
+        "updateTime": 1796714830,
+        "readUpdateTime": 1766691009
       },
       {
         "bookId": "3300144986",
@@ -1586,7 +1938,9 @@
         "category": "社会文化-法律",
         "cover": "https://cdn.weread.qq.com/weread/cover/30/cpplatform_9ptfx64xbmib8k3wnnct66/t6_cpplatform_9ptfx64xbmib8k3wnnct661747710498.jpg",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=70132e70813ab9f22g016f9c",
-        "finishReading": 0
+        "finishReading": 0,
+        "updateTime": 1760180412,
+        "readUpdateTime": 1790520693
       },
       {
         "bookId": "23692279",
@@ -1595,7 +1949,9 @@
         "category": "社会文化-社科",
         "cover": "https://wfqqreader-1252317822.image.myqcloud.com/cover/279/23692279/t6_23692279.jpg",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=72032810716983f7720aa36",
-        "finishReading": 0
+        "finishReading": 0,
+        "updateTime": 1760166782,
+        "readUpdateTime": 1618455841
       },
       {
         "bookId": "841394",
@@ -1604,7 +1960,9 @@
         "category": "日本文学",
         "cover": "https://cdn.weread.qq.com/weread/cover/45/YueWen_841394/t6_YueWen_841394.jpg",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=74e320805cd6b274e23e575",
-        "finishReading": 0
+        "finishReading": 0,
+        "updateTime": 1668641006,
+        "readUpdateTime": 1786647517
       },
       {
         "bookId": "3300133103",
@@ -1613,7 +1971,9 @@
         "category": "日本文学",
         "cover": "https://cdn.weread.qq.com/weread/cover/51/cpplatform_sx36yubrumvbzytuuosb4c/t6_cpplatform_sx36yubrumvbzytuuosb4c1739244348.jpg",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=81032380813ab9a7eg013d23",
-        "finishReading": 0
+        "finishReading": 0,
+        "updateTime": 1760178706,
+        "readUpdateTime": 1768128539
       },
       {
         "bookId": "CB_Cyb3S93PmAEO76K75j8PoA6d",
@@ -1622,7 +1982,9 @@
         "category": "轻小说",
         "cover": "https://res.weread.qq.com/wrepub/CB_Cyb3S93PmAEO76K75j8PoA6d_parsecover",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=daa425b3643425f43796233533933506d41454f37364b37356a38506f4136647f6",
-        "finishReading": 0
+        "finishReading": 0,
+        "updateTime": 1789146100,
+        "readUpdateTime": 1796758753
       },
       {
         "bookId": "CB_CqNAJTAJX9Aa6uC6t80uCG1s",
@@ -1631,7 +1993,9 @@
         "category": "轻小说",
         "cover": "https://res.weread.qq.com/wrepub/CB_9WgBeoBfcGzQ6jY6ks4yh5PJ_parsecover",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=79642483643425f43714e414a54414a58394161367543367438307543473173222",
-        "finishReading": 1
+        "finishReading": 1,
+        "updateTime": 1744237100,
+        "readUpdateTime": 1744339456
       },
       {
         "bookId": "CB_EAdAJ9AJX9Aa6uC6t8H1O0Ke",
@@ -1640,7 +2004,9 @@
         "category": "轻小说",
         "cover": "https://res.weread.qq.com/wrepub/CB_2uIBdCBbVGzQ6jY6ksFXb6ab_parsecover",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=cc442363643425f454164414a39414a5839416136754336743848314f304b65a12",
-        "finishReading": 0
+        "finishReading": 0,
+        "updateTime": 1767601951,
+        "readUpdateTime": 1767602988
       },
       {
         "bookId": "CB_DNHAJLAJX9Aa6uC6t8GTY9gI",
@@ -1649,7 +2015,9 @@
         "category": "轻小说",
         "cover": "https://res.weread.qq.com/wrepub/CB_8Fy3jC3fb8mN6iN6gt0MR20p_parsecover",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=aba42193643425f444e48414a4c414a58394161367543367438475459396749965",
-        "finishReading": 1
+        "finishReading": 1,
+        "updateTime": 1739889367,
+        "readUpdateTime": 1741039167
       },
       {
         "bookId": "CB_D6pAJPAJX9Aa6uC6t80CZ7tD",
@@ -1658,7 +2026,9 @@
         "category": "轻小说",
         "cover": "https://res.weread.qq.com/wrepub/CB_83VBeTBbVGzQ6jY6ksFmdFVh_parsecover",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=d4442043643425f443670414a50414a5839416136754336743830435a377444f8c",
-        "finishReading": 1
+        "finishReading": 1,
+        "updateTime": 1744428884,
+        "readUpdateTime": 1744428890
       },
       {
         "bookId": "CB_DVVAJJAJX9Aa6uC6t8FZvFM2",
@@ -1667,7 +2037,9 @@
         "category": "轻小说",
         "cover": "https://res.weread.qq.com/wrepub/CB_77TBeFBbVGzQ6jY6ksBsEGQk_parsecover",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=d0c42123643425f445656414a4a414a58394161367543367438465a76464d32e4b",
-        "finishReading": 1
+        "finishReading": 1,
+        "updateTime": 1739889365,
+        "readUpdateTime": 1740516061
       },
       {
         "bookId": "CB_GqBAJXAJX9Aa6uC6t88CpGqq",
@@ -1676,7 +2048,9 @@
         "category": "轻小说",
         "cover": "https://res.weread.qq.com/wrepub/CB_43t5OT5PNABL6id6gw9cl9vY_parsecover",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=30642743643425f477142414a58414a58394161367543367438384370477171467",
-        "finishReading": 0
+        "finishReading": 0,
+        "updateTime": 1745185800,
+        "readUpdateTime": 1770835939
       },
       {
         "bookId": "CB_EIrAJ7AJX9Aa6uC6t89SBAX3",
@@ -1685,7 +2059,9 @@
         "category": "轻小说",
         "cover": "https://res.weread.qq.com/wrepub/CB_2EqBd2BbVGzQ6jY6ksFXX5wM_parsecover",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=eae42c23643425f454972414a37414a58394161367543367438395342415833a20",
-        "finishReading": 0
+        "finishReading": 0,
+        "updateTime": 1767602485,
+        "readUpdateTime": 1767604229
       },
       {
         "bookId": "CB_CybAJRAJX9Aa6uC6t8D0V6T1",
@@ -1694,7 +2070,9 @@
         "category": "轻小说",
         "cover": "https://res.weread.qq.com/wrepub/CB_8n7BefBfcGzQ6jY6ks05D3QD_parsecover",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=e8b428a3643425f437962414a52414a58394161367543367438443056365431361",
-        "finishReading": 1
+        "finishReading": 1,
+        "updateTime": 1745127940,
+        "readUpdateTime": 1743687440
       },
       {
         "bookId": "CB_DuBAJDAJX9Aa6uC6t8EAZ9DE",
@@ -1703,7 +2081,9 @@
         "category": "轻小说",
         "cover": "https://res.weread.qq.com/wrepub/CB_4ypBdjBbVGzQ6jY6ks0C5AbE_parsecover",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=06c42743643425f447542414a44414a5839416136754336743845415a3944452d2",
-        "finishReading": 1
+        "finishReading": 1,
+        "updateTime": 1739889359,
+        "readUpdateTime": 1739890910
       },
       {
         "bookId": "CB_DlxAJFAJX9Aa6uC6t84KN6wF",
@@ -1712,7 +2092,9 @@
         "category": "轻小说",
         "cover": "https://res.weread.qq.com/wrepub/CB_42nBdVBbVGzQ6jY6ksGmtES2_parsecover",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=0e742d93643425f446c78414a46414a58394161367543367438344b4e367746015",
-        "finishReading": 1
+        "finishReading": 1,
+        "updateTime": 1739889361,
+        "readUpdateTime": 1740042117
       },
       {
         "bookId": "CB_GyPAJVAJX9Aa6uC6t84idEkl",
@@ -1721,7 +2103,9 @@
         "category": "轻小说",
         "cover": "https://res.weread.qq.com/wrepub/CB_AzsBfABfcGzQ6jY6ks7h29OC_parsecover",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=85b42ef3643425f477950414a56414a58394161367543367438346964456b6cae5",
-        "finishReading": 1
+        "finishReading": 1,
+        "updateTime": 1745113918,
+        "readUpdateTime": 1745185790
       },
       {
         "bookId": "CB_GhxAJZAJX9Aa6uC6t89Rv5D5",
@@ -1730,7 +2114,9 @@
         "category": "轻小说",
         "cover": "https://res.weread.qq.com/wrepub/CB_AKQBf0BfcGzQ6jY6ksFBo7YV_parsecover",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=17242c43643425f476878414a5a414a58394161367543367438395276354435309",
-        "finishReading": 1
+        "finishReading": 1,
+        "updateTime": 1744339468,
+        "readUpdateTime": 1745096007
       },
       {
         "bookId": "CB_E2PAJBAJX9Aa6uC6t80Gj2HP",
@@ -1739,7 +2125,9 @@
         "category": "轻小说",
         "cover": "https://res.weread.qq.com/wrepub/CB_3i2BdOBbVGzQ6jY6ksDqgBAV_parsecover",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=ca742153643425f453250414a42414a5839416136754336743830476a324850153",
-        "finishReading": 0
+        "finishReading": 0,
+        "updateTime": 1739889357,
+        "readUpdateTime": 1739889357
       },
       {
         "bookId": "CB_ER5AJ5AJX9Aa6uC6t810QFw1",
@@ -1748,7 +2136,9 @@
         "category": "轻小说",
         "cover": "https://res.weread.qq.com/wrepub/CB_1ZOBcsBbVGzQ6jY6ksFcL09S_parsecover",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=4eb425e3643425f455235414a35414a58394161367543367438313051467731d56",
-        "finishReading": 0
+        "finishReading": 0,
+        "updateTime": 1739889351,
+        "readUpdateTime": 1739889351
       },
       {
         "bookId": "CB_DF3AJNAJX9Aa6uC6t888WACX",
@@ -1757,7 +2147,9 @@
         "category": "轻小说",
         "cover": "https://res.weread.qq.com/wrepub/CB_6S1Be5BbVGzQ6jY6ksAsiABW_parsecover",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=f3242e73643425f444633414a4e414a58394161367543367438383857414358276",
-        "finishReading": 1
+        "finishReading": 1,
+        "updateTime": 1739889369,
+        "readUpdateTime": 1743212890
       },
       {
         "bookId": "CB_DdjAJHAJX9Aa6uC6t83InFKz",
@@ -1766,7 +2158,9 @@
         "category": "轻小说",
         "cover": "https://res.weread.qq.com/wrepub/CB_5mZBdvBbVGzQ6jY6ks7MoAFL_parsecover",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=831423f3643425f44646a414a48414a5839416136754336743833496e464b7a53d",
-        "finishReading": 1
+        "finishReading": 1,
+        "updateTime": 1739889363,
+        "readUpdateTime": 1740214302
       },
       {
         "bookId": "CB_EZJAJ3AJX9Aa6uC6t8Ec66rM",
@@ -1775,7 +2169,9 @@
         "category": "轻小说",
         "cover": "https://res.weread.qq.com/wrepub/CB_0hXBchBbVGzQ6jY6ks38H4W7_parsecover",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=b6a426f3643425f455a4a414a33414a5839416136754336743845633636724d3cc",
-        "finishReading": 0
+        "finishReading": 0,
+        "updateTime": 1739889349,
+        "readUpdateTime": 1739889349
       },
       {
         "bookId": "CB_7DnH0lH14GR16yh6xR4oE7ra",
@@ -1784,7 +2180,9 @@
         "category": "轻小说",
         "cover": "https://res.weread.qq.com/wrepub/CB_6jyB4MB435IN6xb6xQEGX7wK_parsecover",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=6e142383643425f37446e48306c483134475231367968367852346f45377261546",
-        "finishReading": 0
+        "finishReading": 0,
+        "updateTime": 1758199672,
+        "readUpdateTime": 1784403960
       },
       {
         "bookId": "CB_8pX8pX8r7FyE6qY6p1Ds7Fan",
@@ -1793,7 +2191,9 @@
         "category": "轻小说",
         "cover": "https://res.weread.qq.com/wrepub/CB_0gdATbAT2BTW6oU6p2BLdAXP_parsecover",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=4e8421f3643425f38705838705838723746794536715936703144733746616e9d4",
-        "finishReading": 1
+        "finishReading": 1,
+        "updateTime": 1725072539,
+        "readUpdateTime": 1727087136
       },
       {
         "bookId": "CB_Fub6aX6X5EuQ6qo6p1EOa271",
@@ -1802,7 +2202,9 @@
         "category": "轻小说",
         "cover": "https://res.weread.qq.com/wrepub/CB_75OGoEGqIEEX6qD6pA2pnE3s_parsecover",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=62c42ee3643425f46756236615836583545755136716f367031454f61323731dde",
-        "finishReading": 1
+        "finishReading": 1,
+        "updateTime": 1726112497,
+        "readUpdateTime": 1727085770
       },
       {
         "bookId": "CB_9MR8pP8r7FyE6qY6p14P63kM",
@@ -1811,7 +2213,9 @@
         "category": "轻小说",
         "cover": "https://res.weread.qq.com/wrepub/CB_6Jf1v91tz3tt6pZ6pA5KE36i_parsecover",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=23a42bc3643425f394d52387050387237467945367159367031345036336b4d1b2",
-        "finishReading": 1
+        "finishReading": 1,
+        "updateTime": 1725072531,
+        "readUpdateTime": 1727084894
       },
       {
         "bookId": "CB_95z8pT8r7FyE6qY6p1ACT4hE",
@@ -1820,7 +2224,9 @@
         "category": "轻小说",
         "cover": "https://res.weread.qq.com/wrepub/CB_2gzAU5AT2BTW6oU6p280sEiH_parsecover",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=d6f42513643425f39357a3870543872374679453671593670314143543468459f3",
-        "finishReading": 1
+        "finishReading": 1,
+        "updateTime": 1725072535,
+        "readUpdateTime": 1727084977
       },
       {
         "bookId": "CB_FyiE2yE1rEm86qm6p13QZ4yU",
@@ -1829,7 +2235,9 @@
         "category": "轻小说",
         "cover": "https://res.weread.qq.com/wrepub/CB_GGe3gG3gI6J46q66oV1KNAcf_parsecover",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=1e7426c3643425f467969453279453172456d3836716d36703133515a347955584",
-        "finishReading": 1
+        "finishReading": 1,
+        "updateTime": 1726010103,
+        "readUpdateTime": 1726092879
       },
       {
         "bookId": "CB_8hJ8pZ8r7FyE6qY6p19wJ5jI",
@@ -1838,7 +2246,9 @@
         "category": "轻小说",
         "cover": "https://res.weread.qq.com/wrepub/CB_8GbASrAT2BTW6oU6p2BRTEHM_parsecover",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=a5e42213643425f38684a38705a38723746794536715936703139774a356a49ac8",
-        "finishReading": 1
+        "finishReading": 1,
+        "updateTime": 1725072541,
+        "readUpdateTime": 1727084923
       },
       {
         "bookId": "CB_8Hb8od8r7FyE6qY6p1B2t7hJ",
@@ -1847,7 +2257,9 @@
         "category": "轻小说",
         "cover": "https://res.weread.qq.com/wrepub/CB_6cw1Ic1HF1Ir6pZ6oy5ft9Ek_parsecover",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=a1942f13643425f384862386f6438723746794536715936703142327437684ab97",
-        "finishReading": 1
+        "finishReading": 1,
+        "updateTime": 1725072483,
+        "readUpdateTime": 1725753752
       },
       {
         "bookId": "CB_8xl8pV8r7FyE6qY6p1FuF1VE",
@@ -1856,7 +2268,9 @@
         "category": "轻小说",
         "cover": "https://res.weread.qq.com/wrepub/CB_1wqATMAT2BTW6oU6p25MqGou_parsecover",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=a7a42323643425f38786c387056387237467945367159367031467546315645fbc",
-        "finishReading": 1
+        "finishReading": 1,
+        "updateTime": 1725072537,
+        "readUpdateTime": 1725829213
       }
     ]
   },
@@ -1991,7 +2405,7 @@
     },
     "912828": {
       "progress": 0,
-      "readingTime": 37,
+      "readingTime": 103,
       "recordReadingTime": 0
     },
     "912831": {
@@ -2019,7 +2433,7 @@
     },
     "927220": {
       "progress": 0,
-      "readingTime": 1129,
+      "readingTime": 1138,
       "recordReadingTime": 0
     },
     "935536": {
@@ -2062,7 +2476,7 @@
     },
     "23303654": {
       "progress": 1,
-      "readingTime": 573,
+      "readingTime": 2445,
       "recordReadingTime": 0
     },
     "23364876": {
@@ -2115,7 +2529,7 @@
     },
     "26001269": {
       "progress": 0,
-      "readingTime": 0,
+      "readingTime": 1,
       "recordReadingTime": 0
     },
     "26014469": {
@@ -2152,7 +2566,7 @@
     },
     "29108643": {
       "progress": 0,
-      "readingTime": 73,
+      "readingTime": 89,
       "recordReadingTime": 0
     },
     "31284764": {
@@ -2249,7 +2663,7 @@
     },
     "34109111": {
       "progress": 0,
-      "readingTime": 30,
+      "readingTime": 37,
       "recordReadingTime": 0
     },
     "34354648": {
@@ -2325,7 +2739,7 @@
     },
     "40401040": {
       "progress": 0,
-      "readingTime": 153,
+      "readingTime": 157,
       "recordReadingTime": 0
     },
     "40504328": {
@@ -2414,9 +2828,10 @@
       "recordReadingTime": 0
     },
     "3300046683": {
-      "progress": 0,
-      "readingTime": 4,
-      "recordReadingTime": 0
+      "progress": 100,
+      "readingTime": 2573,
+      "recordReadingTime": 0,
+      "finishTime": 1796434529
     },
     "3300053214": {
       "progress": 94,
@@ -2812,8 +3227,8 @@
       "recordReadingTime": 0
     },
     "CB_Cyb3S93PmAEO76K75j8PoA6d": {
-      "progress": 20,
-      "readingTime": 1705,
+      "progress": 33,
+      "readingTime": 2869,
       "recordReadingTime": 0
     },
     "CB_CqNAJTAJX9Aa6uC6t80uCG1s": {
@@ -2967,21 +3382,6 @@
     }
   },
   "readTimesByDay": {
-    "1780934400": 2,
-    "1781625600": 6158,
-    "1781712000": 11311,
-    "1781798400": 2909,
-    "1781884800": 276,
-    "1781971200": 735,
-    "1782057600": 1641,
-    "1782144000": 19309,
-    "1782230400": 5640,
-    "1782316800": 1120,
-    "1782403200": 659,
-    "1782489600": 9212,
-    "1782576000": 2014,
-    "1782662400": 901,
-    "1782748800": 95,
     "1782835200": 145,
     "1782921600": 1975,
     "1783008000": 2652,
@@ -3120,9 +3520,84 @@
     "1795622400": 3306,
     "1795708800": 5275,
     "1795795200": 3339,
-    "1795881600": 124
+    "1795881600": 124,
+    "1795968000": 800,
+    "1796054400": 209,
+    "1796140800": 147,
+    "1796227200": 62,
+    "1796313600": 496,
+    "1796400000": 2606,
+    "1796486400": 210,
+    "1796572800": 196,
+    "1796659200": 836,
+    "1796745600": 146
   },
   "highlights": [
+    {
+      "bookmarkId": "23303654_57_7526-7591",
+      "bookId": "23303654",
+      "chapterTitle": "第一部",
+      "markText": "每位前来请安的人，为了顾全礼貌，都不露出匆忙的样子，但却怀着履行了沉重的义务之后的轻松之感离开老太婆，整个晚上再也不到她跟前去了。",
+      "createTime": 1796528255,
+      "book": {
+        "bookId": "23303654",
+        "title": "战争与和平（全集）",
+        "author": "[俄]列夫·托尔斯泰",
+        "cover": "https://cdn.weread.qq.com/weread/cover/44/yuewen_23303654/t6_yuewen_233036541679900838.jpg"
+      }
+    },
+    {
+      "bookmarkId": "23303654_55_2835-2871",
+      "bookId": "23303654",
+      "chapterTitle": "前言",
+      "markText": "他理解战争的胜利是靠人民群众的力量，却认为群众是盲目的、“蜂群式”的力量",
+      "createTime": 1773457360,
+      "book": {
+        "bookId": "23303654",
+        "title": "战争与和平（全集）",
+        "author": "[俄]列夫·托尔斯泰",
+        "cover": "https://cdn.weread.qq.com/weread/cover/44/yuewen_23303654/t6_yuewen_233036541679900838.jpg"
+      }
+    },
+    {
+      "bookmarkId": "23303654_55_1934-2066",
+      "bookId": "23303654",
+      "chapterTitle": "前言",
+      "markText": "“人同河一样。天下的水都是一样的，可是每条河有时窄，流得急；有时宽，流得平稳；有时混浊，有时澄清；有时凉，有时暖。人也是一样，人人身上都有人类品性的根苗。不过，有时这种品性流露出来，有时那种品性流露出来罢了。人往往变得不像他自己了，其实，他仍然是他原来的那个人。”",
+      "createTime": 1773457280,
+      "book": {
+        "bookId": "23303654",
+        "title": "战争与和平（全集）",
+        "author": "[俄]列夫·托尔斯泰",
+        "cover": "https://cdn.weread.qq.com/weread/cover/44/yuewen_23303654/t6_yuewen_233036541679900838.jpg"
+      }
+    },
+    {
+      "bookmarkId": "3300046683_9_2522-2551",
+      "bookId": "3300046683",
+      "chapterTitle": "第七章",
+      "markText": "船舱的煤油灯灭了。堆积在船上的生鱼和潮水的海腥味愈加浓重。",
+      "createTime": 1796434513,
+      "book": {
+        "bookId": "3300046683",
+        "title": "伊豆的舞女",
+        "author": "川端康成",
+        "cover": "https://cdn.weread.qq.com/weread/cover/72/cpplatform_nrwvhdtjvixfzjf2lgp8q5/t6_cpplatform_nrwvhdtjvixfzjf2lgp8q51674010247.jpg"
+      }
+    },
+    {
+      "bookmarkId": "3300046683_4_4081-4097",
+      "bookId": "3300046683",
+      "chapterTitle": "第二章",
+      "markText": "被雨水冲洗过的秋夜，清澈而明亮。",
+      "createTime": 1796122902,
+      "book": {
+        "bookId": "3300046683",
+        "title": "伊豆的舞女",
+        "author": "川端康成",
+        "cover": "https://cdn.weread.qq.com/weread/cover/72/cpplatform_nrwvhdtjvixfzjf2lgp8q5/t6_cpplatform_nrwvhdtjvixfzjf2lgp8q51674010247.jpg"
+      }
+    },
     {
       "bookmarkId": "35523640_32_8851-8933",
       "bookId": "35523640",
@@ -10115,32 +10590,6 @@
         "title": "空之境界（套装共4册，全集+未来福音）",
         "author": "奈须蘑菇",
         "cover": "https://cdn.weread.qq.com/weread/cover/44/YueWen_33515555/t6_YueWen_33515555.jpg"
-      }
-    },
-    {
-      "bookmarkId": "23303654_55_2835-2871",
-      "bookId": "23303654",
-      "chapterTitle": "前言",
-      "markText": "他理解战争的胜利是靠人民群众的力量，却认为群众是盲目的、“蜂群式”的力量",
-      "createTime": 1773457360,
-      "book": {
-        "bookId": "23303654",
-        "title": "战争与和平（全集）",
-        "author": "[俄]列夫·托尔斯泰",
-        "cover": "https://cdn.weread.qq.com/weread/cover/44/yuewen_23303654/t6_yuewen_233036541679900838.jpg"
-      }
-    },
-    {
-      "bookmarkId": "23303654_55_1934-2066",
-      "bookId": "23303654",
-      "chapterTitle": "前言",
-      "markText": "“人同河一样。天下的水都是一样的，可是每条河有时窄，流得急；有时宽，流得平稳；有时混浊，有时澄清；有时凉，有时暖。人也是一样，人人身上都有人类品性的根苗。不过，有时这种品性流露出来，有时那种品性流露出来罢了。人往往变得不像他自己了，其实，他仍然是他原来的那个人。”",
-      "createTime": 1773457280,
-      "book": {
-        "bookId": "23303654",
-        "title": "战争与和平（全集）",
-        "author": "[俄]列夫·托尔斯泰",
-        "cover": "https://cdn.weread.qq.com/weread/cover/44/yuewen_23303654/t6_yuewen_233036541679900838.jpg"
       }
     },
     {
