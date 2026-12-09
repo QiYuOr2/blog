@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T03:15:08.014Z",
+  "updatedAt": "2026-12-09T00:24:53.637Z",
   "username": "qiyuor2",
   "subjectType": 2,
   "types": {
@@ -2410,7 +2410,7 @@
             "id": 418548,
             "name": "盒中之海",
             "name_cn": "盒中之海",
-            "score": 6.1,
+            "score": 6,
             "images": {
               "small": "https://lain.bgm.tv/r/200/pic/cover/l/8c/a2/418548_GY5kC.jpg"
             }
@@ -4317,7 +4317,7 @@
       ]
     },
     "3": {
-      "total": 33,
+      "total": 32,
       "items": [
         {
           "updated_at": "2026-12-06T20:55:43+08:00",
@@ -4378,7 +4378,7 @@
             "id": 646154,
             "name": "世界最強の魔女、始めました",
             "name_cn": "世界最强的魔女，就此开始",
-            "score": 6.5,
+            "score": 6.4,
             "images": {
               "small": "https://lain.bgm.tv/r/200/pic/cover/l/89/fc/646154_uQi81.jpg"
             }
@@ -4407,19 +4407,6 @@
             "score": 5.6,
             "images": {
               "small": "https://lain.bgm.tv/r/200/pic/cover/l/b6/e8/590553_Xz5PO.jpg"
-            }
-          }
-        },
-        {
-          "updated_at": "2026-10-16T00:08:49+08:00",
-          "type": 3,
-          "subject": {
-            "id": 622288,
-            "name": "FX戦士くるみちゃん",
-            "name_cn": "FX战士久留美",
-            "score": 6.8,
-            "images": {
-              "small": "https://lain.bgm.tv/r/200/pic/cover/l/d3/99/622288_nmbC3.jpg"
             }
           }
         },
@@ -4795,8 +4782,21 @@
       ]
     },
     "5": {
-      "total": 22,
+      "total": 23,
       "items": [
+        {
+          "updated_at": "2026-12-08T12:45:22+08:00",
+          "type": 5,
+          "subject": {
+            "id": 622288,
+            "name": "FX戦士くるみちゃん",
+            "name_cn": "FX战士久留美",
+            "score": 6.8,
+            "images": {
+              "small": "https://lain.bgm.tv/r/200/pic/cover/l/d3/99/622288_nmbC3.jpg"
+            }
+          }
+        },
         {
           "updated_at": "2026-09-21T21:51:40+08:00",
           "type": 5,
