@@ -73,3 +73,11 @@
 - `generate-summaries` 用 gray-matter 回写会规范化 frontmatter：`date`/`pubDate` 加引号、`tags` 由行内数组变列表、长 `description` 折叠成 `>-` 块。值不变，但提交前要看一眼 diff。
 - 交互部分用 Vue 组件（`comments.vue`、`post-list.vue`、`toc.vue`、memo/weread 卡片等）；静态页面/布局用 Astro。
 - 新样式统一使用 UnoCSS，项目不再依赖 Less。
+
+## 协作与交付
+
+- 一次只做当前任务；发现范围外的问题只记录，不顺手修改或重构。
+- 沿用现有 pnpm / Astro / Vue / UnoCSS 工具链，不私自引入新构建工具或额外 hook 框架。
+- 外部输入只在入口校验一次；计算与数据解析尽量保持纯函数并与 I/O 隔离；单元测试禁止真实出网，不碰真实数据文件。
+- 界面改动以实际渲染结果验收，不写像素/坐标单测；密钥与 Token 绝不提交仓库或写入日志。
+- 完成后简短交代：改了什么、实际跑了哪些验证（如 `pnpm typecheck` / `pnpm test` / `pnpm build`，未验证项明确标出）；确有风险或遗留问题再提，无则省略。
