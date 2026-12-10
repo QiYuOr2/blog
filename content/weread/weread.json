@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-08T20:04:27.501Z",
+  "updatedAt": "2026-12-10T04:26:46.130Z",
   "modes": {
     "weekly": {},
     "monthly": {},
     "annually": {},
     "overall": {
-      "totalReadTime": 1735474
+      "totalReadTime": 1736195
     }
   },
   "shelf": {
@@ -1606,12 +1606,12 @@
       {
         "bookId": "567379",
         "title": "魔戒三部曲",
-        "author": "J.R.R.托尔金",
+        "author": "[英]J.R.R.托尔金",
         "category": "奇幻文学",
         "cover": "https://cdn.weread.qq.com/weread/cover/67/YueWen_567379/t6_YueWen_567379.jpg",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=1e5323c058a8531e55ae435",
         "finishReading": 0,
-        "updateTime": 1796611504,
+        "updateTime": 1796786544,
         "readUpdateTime": 1792163095
       },
       {
@@ -3530,7 +3530,8 @@
     "1796486400": 210,
     "1796572800": 196,
     "1796659200": 836,
-    "1796745600": 146
+    "1796745600": 153,
+    "1796832000": 714
   },
   "highlights": [
     {
