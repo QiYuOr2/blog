@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T04:46:44.063Z",
+  "updatedAt": "2026-12-11T06:51:37.415Z",
   "username": "qiyuor2",
   "subjectType": 2,
   "types": {
@@ -1359,7 +1359,7 @@
             "name_cn": "剧场版 鬼灭之刃 无限城篇 第一章 猗窝座再袭",
             "score": 7.4,
             "images": {
-              "small": "https://lain.bgm.tv/r/200/pic/cover/l/f6/0b/501958_2a194.jpg"
+              "small": "https://lain.bgm.tv/r/200/pic/cover/l/f6/0b/501958_VZs4W.jpg"
             }
           }
         },
@@ -4320,6 +4320,19 @@
       "total": 32,
       "items": [
         {
+          "updated_at": "2026-12-10T23:44:10+08:00",
+          "type": 3,
+          "subject": {
+            "id": 688838,
+            "name": "Fate/Grand Order 藤丸立香はわからない Season4",
+            "name_cn": "Fate/Grand Order 藤丸立香想不明白 第4季",
+            "score": 6.1,
+            "images": {
+              "small": "https://lain.bgm.tv/r/200/pic/cover/l/c7/ab/688838_jAPXY.jpg"
+            }
+          }
+        },
+        {
           "updated_at": "2026-12-06T20:55:43+08:00",
           "type": 3,
           "subject": {
@@ -4420,19 +4433,6 @@
             "score": 7.2,
             "images": {
               "small": "https://lain.bgm.tv/r/200/pic/cover/l/0c/cf/570583_d3QZD.jpg"
-            }
-          }
-        },
-        {
-          "updated_at": "2026-09-24T00:06:07+08:00",
-          "type": 3,
-          "subject": {
-            "id": 688838,
-            "name": "Fate/Grand Order 藤丸立香はわからない Season4",
-            "name_cn": "Fate/Grand Order 藤丸立香想不明白 第4季",
-            "score": 6.1,
-            "images": {
-              "small": "https://lain.bgm.tv/r/200/pic/cover/l/c7/ab/688838_jAPXY.jpg"
             }
           }
         },
@@ -4791,7 +4791,7 @@
             "id": 622288,
             "name": "FX戦士くるみちゃん",
             "name_cn": "FX战士久留美",
-            "score": 6.7,
+            "score": 6.8,
             "images": {
               "small": "https://lain.bgm.tv/r/200/pic/cover/l/d3/99/622288_nmbC3.jpg"
             }
@@ -4895,7 +4895,7 @@
             "id": 508958,
             "name": "ワンダンス",
             "name_cn": "绝妙舞步",
-            "score": 6.1,
+            "score": 6.2,
             "images": {
               "small": "https://lain.bgm.tv/r/200/pic/cover/l/d1/3c/508958_gMfH8.jpg"
             }
