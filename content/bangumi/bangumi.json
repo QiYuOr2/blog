@@ -1,11 +1,24 @@
 {
-  "updatedAt": "2026-12-12T06:49:50.214Z",
+  "updatedAt": "2026-12-13T05:25:55.694Z",
   "username": "qiyuor2",
   "subjectType": 2,
   "types": {
     "1": {
-      "total": 59,
+      "total": 60,
       "items": [
+        {
+          "updated_at": "2026-12-13T11:56:12+08:00",
+          "type": 1,
+          "subject": {
+            "id": 738711,
+            "name": "ふつうの軽音部",
+            "name_cn": "普通轻音社",
+            "score": 0,
+            "images": {
+              "small": "https://lain.bgm.tv/r/200/pic/cover/l/4e/66/738711_pT87I.jpg"
+            }
+          }
+        },
         {
           "updated_at": "2026-11-28T11:17:21+08:00",
           "type": 1,
@@ -1591,7 +1604,7 @@
             "id": 255530,
             "name": "劇場版 Fate/Grand Order -神聖円卓領域キャメロット- 後編 Paladin; Agateram",
             "name_cn": "剧场版 Fate/Grand Order 神圣圆桌领域卡美洛 后篇 圣骑士银之臂",
-            "score": 6.5,
+            "score": 6.6,
             "images": {
               "small": "https://lain.bgm.tv/r/200/pic/cover/l/89/37/255530_UOV8k.jpg"
             }
@@ -2280,7 +2293,7 @@
             "id": 338672,
             "name": "らぶみー「楓と鈴」THE ANIMATION",
             "name_cn": "爱我「枫与铃」THE ANIMATION",
-            "score": 7.1,
+            "score": 7,
             "images": {
               "small": "https://lain.bgm.tv/r/200/pic/cover/l/02/69/338672_Sxq9e.jpg"
             }
@@ -4391,7 +4404,7 @@
             "id": 646154,
             "name": "世界最強の魔女、始めました",
             "name_cn": "世界最强的魔女，就此开始",
-            "score": 6.4,
+            "score": 6.5,
             "images": {
               "small": "https://lain.bgm.tv/r/200/pic/cover/l/89/fc/646154_uQi81.jpg"
             }
