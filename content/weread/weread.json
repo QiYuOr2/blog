@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-13T05:19:59.055Z",
+  "updatedAt": "2026-12-15T10:56:49.013Z",
   "modes": {
     "weekly": {},
     "monthly": {},
     "annually": {},
     "overall": {
-      "totalReadTime": 1736579
+      "totalReadTime": 1743879
     }
   },
   "shelf": {
@@ -1167,12 +1167,12 @@
       {
         "bookId": "130326",
         "title": "傲慢与偏见",
-        "author": "简·奥斯汀",
+        "author": "[英]简·奥斯汀",
         "category": "文学-世界名著",
         "cover": "https://cdn.weread.qq.com/weread/cover/61/YueWen_130326/t6_YueWen_130326.jpg",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=52532f6051fd1652574961c",
         "finishReading": 0,
-        "updateTime": 1668615076,
+        "updateTime": 1797326527,
         "readUpdateTime": 1736938863
       },
       {
@@ -3532,11 +3532,324 @@
     "1796659200": 836,
     "1796745600": 153,
     "1796832000": 716,
-    "1796918400": 0,
     "1797004800": 136,
-    "1797091200": 246
+    "1797091200": 246,
+    "1797177600": 863,
+    "1797264000": 6437
   },
   "highlights": [
+    {
+      "bookmarkId": "567379_97_22024-22096",
+      "bookId": "567379",
+      "chapterTitle": "第十一章 暗夜白刃",
+      "markText": "在他头顶，是繁星满布的墨黑天空。突然间，一片淡淡的亮光染上了他背后风云顶的山头。渐盈的月亮正慢慢爬到遮蔽他们的山岗之上，山顶上空的繁星黯然失色。",
+      "createTime": 1797266666,
+      "book": {
+        "bookId": "567379",
+        "title": "魔戒三部曲",
+        "author": "[英]J.R.R.托尔金",
+        "cover": "https://cdn.weread.qq.com/weread/cover/67/YueWen_567379/t6_YueWen_567379.jpg"
+      }
+    },
+    {
+      "bookmarkId": "567379_97_13922-13944",
+      "bookId": "567379",
+      "chapterTitle": "第十一章 暗夜白刃",
+      "markText": "人们能走到旅途终点就很开心，管他时间是长是短",
+      "createTime": 1797264280,
+      "book": {
+        "bookId": "567379",
+        "title": "魔戒三部曲",
+        "author": "[英]J.R.R.托尔金",
+        "cover": "https://cdn.weread.qq.com/weread/cover/67/YueWen_567379/t6_YueWen_567379.jpg"
+      }
+    },
+    {
+      "bookmarkId": "567379_97_9577-9618",
+      "bookId": "567379",
+      "chapterTitle": "第十一章 暗夜白刃",
+      "markText": "霍比特人想起了远方的袋底洞，想起了落日的柔和余晖透过那讨人喜欢的窗户照进屋子的情景",
+      "createTime": 1792155784,
+      "book": {
+        "bookId": "567379",
+        "title": "魔戒三部曲",
+        "author": "[英]J.R.R.托尔金",
+        "cover": "https://cdn.weread.qq.com/weread/cover/67/YueWen_567379/t6_YueWen_567379.jpg"
+      }
+    },
+    {
+      "bookmarkId": "567379_94_15807-15842",
+      "bookId": "567379",
+      "chapterTitle": "第八章 古冢迷雾",
+      "markText": "现在他们急急赶去，惟愿找到一处炉火，和一扇能把自己和黑夜隔离开来的门。",
+      "createTime": 1791554915,
+      "book": {
+        "bookId": "567379",
+        "title": "魔戒三部曲",
+        "author": "[英]J.R.R.托尔金",
+        "cover": "https://cdn.weread.qq.com/weread/cover/67/YueWen_567379/t6_YueWen_567379.jpg"
+      }
+    },
+    {
+      "bookmarkId": "567379_94_14865-14891",
+      "bookId": "567379",
+      "chapterTitle": "第八章 古冢迷雾",
+      "markText": "要胆大，更要心细！保持心情快乐，骑着马去会会命运！”",
+      "createTime": 1791554232,
+      "book": {
+        "bookId": "567379",
+        "title": "魔戒三部曲",
+        "author": "[英]J.R.R.托尔金",
+        "cover": "https://cdn.weread.qq.com/weread/cover/67/YueWen_567379/t6_YueWen_567379.jpg"
+      }
+    },
+    {
+      "bookmarkId": "567379_94_14416-14485",
+      "bookId": "567379",
+      "chapterTitle": "第八章 古冢迷雾",
+      "markText": "在这聚拢的苍茫暮色里，他们想家了。深深的寂寞和失落感笼罩着他们。他们默立着，不愿意作最后的道别，并且好一会儿才意识到汤姆在祝他们一路顺风，",
+      "createTime": 1791554219,
+      "book": {
+        "bookId": "567379",
+        "title": "魔戒三部曲",
+        "author": "[英]J.R.R.托尔金",
+        "cover": "https://cdn.weread.qq.com/weread/cover/67/YueWen_567379/t6_YueWen_567379.jpg"
+      }
+    },
+    {
+      "bookmarkId": "567379_94_6654-6680",
+      "bookId": "567379",
+      "chapterTitle": "第八章 古冢迷雾",
+      "markText": "黑夜在奚落它被剥夺的早晨，寒冷在诅咒它所渴望的温暖。",
+      "createTime": 1791546875,
+      "book": {
+        "bookId": "567379",
+        "title": "魔戒三部曲",
+        "author": "[英]J.R.R.托尔金",
+        "cover": "https://cdn.weread.qq.com/weread/cover/67/YueWen_567379/t6_YueWen_567379.jpg"
+      }
+    },
+    {
+      "bookmarkId": "567379_94_624-693",
+      "bookId": "567379",
+      "chapterTitle": "第八章 古冢迷雾",
+      "markText": "当他清醒过来，这景象也消失了；但闻汤姆在吹口哨，热闹得像满树鸟儿在叫。太阳已经斜斜照下山岗，照入敞开的窗子。窗外，万物青绿，闪着淡淡金光。",
+      "createTime": 1791111649,
+      "book": {
+        "bookId": "567379",
+        "title": "魔戒三部曲",
+        "author": "[英]J.R.R.托尔金",
+        "cover": "https://cdn.weread.qq.com/weread/cover/67/YueWen_567379/t6_YueWen_567379.jpg"
+      }
+    },
+    {
+      "bookmarkId": "567379_94_527-595",
+      "bookId": "567379",
+      "chapterTitle": "第八章 古冢迷雾",
+      "markText": "那歌像是从灰色雨帘后透出的微光，变得越来越亮，逐渐将水幕彻底化作银亮的琉璃，直到最后雨帘卷起，太阳骤升，一片遥远的青翠原野在他面前展开。",
+      "createTime": 1791111637,
+      "book": {
+        "bookId": "567379",
+        "title": "魔戒三部曲",
+        "author": "[英]J.R.R.托尔金",
+        "cover": "https://cdn.weread.qq.com/weread/cover/67/YueWen_567379/t6_YueWen_567379.jpg"
+      }
+    },
+    {
+      "bookmarkId": "567379_93_9398-9432",
+      "bookId": "567379",
+      "chapterTitle": "第七章 汤姆·邦巴迪尔之家",
+      "markText": "风止息，云消散，白昼退却，黑暗自东西两方涌起，全天洒满了璀璨的星光。",
+      "createTime": 1791098436,
+      "book": {
+        "bookId": "567379",
+        "title": "魔戒三部曲",
+        "author": "[英]J.R.R.托尔金",
+        "cover": "https://cdn.weread.qq.com/weread/cover/67/YueWen_567379/t6_YueWen_567379.jpg"
+      }
+    },
+    {
+      "bookmarkId": "567379_93_6749-6846",
+      "bookId": "567379",
+      "chapterTitle": "第七章 汤姆·邦巴迪尔之家",
+      "markText": "往下望入了一潭迷雾。老林子隐藏在浓雾中。从上方望下去，好似俯瞰着一片云铺的斜屋顶。远处有道山谷或凹壑，浓雾在那里碎散成许多羽丝，滚滚如浪，那是柳条河的河谷。河从左边山岗流下，消失在白色的雾霭里。",
+      "createTime": 1790970470,
+      "book": {
+        "bookId": "567379",
+        "title": "魔戒三部曲",
+        "author": "[英]J.R.R.托尔金",
+        "cover": "https://cdn.weread.qq.com/weread/cover/67/YueWen_567379/t6_YueWen_567379.jpg"
+      }
+    },
+    {
+      "bookmarkId": "567379_93_6616-6666",
+      "bookId": "567379",
+      "chapterTitle": "第七章 汤姆·邦巴迪尔之家",
+      "markText": "这是个苍茫的早晨，东边那一片长条云朵正像一绺绺边上沾了一圈红泥的脏羊毛，云后深处透着微弱的金色光芒。",
+      "createTime": 1790970450,
+      "book": {
+        "bookId": "567379",
+        "title": "魔戒三部曲",
+        "author": "[英]J.R.R.托尔金",
+        "cover": "https://cdn.weread.qq.com/weread/cover/67/YueWen_567379/t6_YueWen_567379.jpg"
+      }
+    },
+    {
+      "bookmarkId": "567379_92_8828-8953",
+      "bookId": "567379",
+      "chapterTitle": "第六章 老林子",
+      "markText": "树摇摆着，吱嘎作响，他们背后那些巨大的裂缝也张得更大，接纳了他们。他们抬头看着灰色和黄色的树叶，它们背着光轻摇浅唱。他们闭上了眼睛，接着，他们觉得自己似乎听见了说话的声音，词句凉爽宜人，提到了河水和睡眠。他们顺从了咒语，在这棵巨大的灰柳树下沉沉睡去。",
+      "createTime": 1790620268,
+      "book": {
+        "bookId": "567379",
+        "title": "魔戒三部曲",
+        "author": "[英]J.R.R.托尔金",
+        "cover": "https://cdn.weread.qq.com/weread/cover/67/YueWen_567379/t6_YueWen_567379.jpg"
+      }
+    },
+    {
+      "bookmarkId": "567379_92_8241-8281",
+      "bookId": "567379",
+      "chapterTitle": "第六章 老林子",
+      "markText": "睡意似乎从地底爬出来，攀上他们的腿，又从空中轻柔地落下，落在他们的头上和眼皮上。",
+      "createTime": 1790620125,
+      "book": {
+        "bookId": "567379",
+        "title": "魔戒三部曲",
+        "author": "[英]J.R.R.托尔金",
+        "cover": "https://cdn.weread.qq.com/weread/cover/67/YueWen_567379/t6_YueWen_567379.jpg"
+      }
+    },
+    {
+      "bookmarkId": "567379_90_14274-14285",
+      "bookId": "567379",
+      "chapterTitle": "第四章 蘑菇捷径",
+      "markText": "不过，结尾好就一切都好",
+      "createTime": 1790198756,
+      "book": {
+        "bookId": "567379",
+        "title": "魔戒三部曲",
+        "author": "[英]J.R.R.托尔金",
+        "cover": "https://cdn.weread.qq.com/weread/cover/67/YueWen_567379/t6_YueWen_567379.jpg"
+      }
+    },
+    {
+      "bookmarkId": "567379_89_23925-23956",
+      "bookId": "567379",
+      "chapterTitle": "第三章 三人为伴",
+      "markText": "你还没告诉我有关你自己的一切，这样我又怎能作出比你更好的选择？",
+      "createTime": 1789747495,
+      "book": {
+        "bookId": "567379",
+        "title": "魔戒三部曲",
+        "author": "[英]J.R.R.托尔金",
+        "cover": "https://cdn.weread.qq.com/weread/cover/67/YueWen_567379/t6_YueWen_567379.jpg"
+      }
+    },
+    {
+      "bookmarkId": "567379_89_23879-23897",
+      "bookId": "567379",
+      "chapterTitle": "第三章 三人为伴",
+      "markText": "即便是智者之间，建议也是件危险的礼物",
+      "createTime": 1789747473,
+      "book": {
+        "bookId": "567379",
+        "title": "魔戒三部曲",
+        "author": "[英]J.R.R.托尔金",
+        "cover": "https://cdn.weread.qq.com/weread/cover/67/YueWen_567379/t6_YueWen_567379.jpg"
+      }
+    },
+    {
+      "bookmarkId": "567379_89_23191-23233",
+      "bookId": "567379",
+      "chapterTitle": "第三章 三人为伴",
+      "markText": "你们周围乃是广阔的世界，你们可以把自己圈在夏尔之内，却不能把世界永远隔在夏尔之外。”",
+      "createTime": 1789747339,
+      "book": {
+        "bookId": "567379",
+        "title": "魔戒三部曲",
+        "author": "[英]J.R.R.托尔金",
+        "cover": "https://cdn.weread.qq.com/weread/cover/67/YueWen_567379/t6_YueWen_567379.jpg"
+      }
+    },
+    {
+      "bookmarkId": "567379_89_15513-15558",
+      "bookId": "567379",
+      "chapterTitle": "第三章 三人为伴",
+      "markText": "家园已在身后，\n世界尽在眼前，",
+      "createTime": 1789685730,
+      "book": {
+        "bookId": "567379",
+        "title": "魔戒三部曲",
+        "author": "[英]J.R.R.托尔金",
+        "cover": "https://cdn.weread.qq.com/weread/cover/67/YueWen_567379/t6_YueWen_567379.jpg"
+      }
+    },
+    {
+      "bookmarkId": "567379_88_24561-24637",
+      "bookId": "567379",
+      "chapterTitle": "第二章 往昔阴影",
+      "markText": "“你可以肯定的是，这并不是因为你拥有什么他人没有的优点长处，至少力量和智慧方面都没有。但是你被选中了，因此，你必须运用你所拥有的全部体力、心志和才智。”",
+      "createTime": 1789583979,
+      "book": {
+        "bookId": "567379",
+        "title": "魔戒三部曲",
+        "author": "[英]J.R.R.托尔金",
+        "cover": "https://cdn.weread.qq.com/weread/cover/67/YueWen_567379/t6_YueWen_567379.jpg"
+      }
+    },
+    {
+      "bookmarkId": "567379_88_22583-22663",
+      "bookId": "567379",
+      "chapterTitle": "第二章 往昔阴影",
+      "markText": "该死！我敢说他的确是。可是，许多活着的人都该死，一些死了的人却该活，你能把命还给他们吗？若是不能，就别急着断人生死吧。即便是极有智慧的人，也不能洞悉万物的结局。",
+      "createTime": 1789583088,
+      "book": {
+        "bookId": "567379",
+        "title": "魔戒三部曲",
+        "author": "[英]J.R.R.托尔金",
+        "cover": "https://cdn.weread.qq.com/weread/cover/67/YueWen_567379/t6_YueWen_567379.jpg"
+      }
+    },
+    {
+      "bookmarkId": "567379_88_16693-16766",
+      "bookId": "567379",
+      "chapterTitle": "第二章 往昔阴影",
+      "markText": "大山底下所有‘巨大的秘密’，结果竟然只不过是空空如也的黑夜：再没有可探索的东西，也没有值得做的事，只是鬼鬼祟祟地吃着糟糕的食物，怨恨地回忆着过去。",
+      "createTime": 1789581509,
+      "book": {
+        "bookId": "567379",
+        "title": "魔戒三部曲",
+        "author": "[英]J.R.R.托尔金",
+        "cover": "https://cdn.weread.qq.com/weread/cover/67/YueWen_567379/t6_YueWen_567379.jpg"
+      }
+    },
+    {
+      "bookmarkId": "567379_88_12070-12117",
+      "bookId": "567379",
+      "chapterTitle": "第二章 往昔阴影",
+      "markText": "天下适逢其会的苍生都作此想，但这由不得他们做主。我们必须决定的，只是对面临的时代作出何种应对。",
+      "createTime": 1789579519,
+      "book": {
+        "bookId": "567379",
+        "title": "魔戒三部曲",
+        "author": "[英]J.R.R.托尔金",
+        "cover": "https://cdn.weread.qq.com/weread/cover/67/YueWen_567379/t6_YueWen_567379.jpg"
+      }
+    },
+    {
+      "bookmarkId": "567379_83_3131-3164",
+      "bookId": "567379",
+      "chapterTitle": "英国第二版前言",
+      "markText": "事实上，一个人必须亲自身处战争阴影之下，才能完全体会它的沉重压迫。",
+      "createTime": 1789482444,
+      "book": {
+        "bookId": "567379",
+        "title": "魔戒三部曲",
+        "author": "[英]J.R.R.托尔金",
+        "cover": "https://cdn.weread.qq.com/weread/cover/67/YueWen_567379/t6_YueWen_567379.jpg"
+      }
+    },
     {
       "bookmarkId": "23303654_57_7526-7591",
       "bookId": "23303654",
@@ -4835,292 +5148,6 @@
         "title": "雪国",
         "author": "川端康成",
         "cover": "https://cdn.weread.qq.com/weread/cover/58/cpplatform_a5njcwfpnft1sqfphpo5tb/t6_cpplatform_a5njcwfpnft1sqfphpo5tb1679464085.jpg"
-      }
-    },
-    {
-      "bookmarkId": "567379_97_9577-9618",
-      "bookId": "567379",
-      "chapterTitle": "第十一章 暗夜白刃",
-      "markText": "霍比特人想起了远方的袋底洞，想起了落日的柔和余晖透过那讨人喜欢的窗户照进屋子的情景",
-      "createTime": 1792155784,
-      "book": {
-        "bookId": "567379",
-        "title": "魔戒三部曲",
-        "author": "J.R.R.托尔金",
-        "cover": "https://cdn.weread.qq.com/weread/cover/67/YueWen_567379/t6_YueWen_567379.jpg"
-      }
-    },
-    {
-      "bookmarkId": "567379_94_15807-15842",
-      "bookId": "567379",
-      "chapterTitle": "第八章 古冢迷雾",
-      "markText": "现在他们急急赶去，惟愿找到一处炉火，和一扇能把自己和黑夜隔离开来的门。",
-      "createTime": 1791554915,
-      "book": {
-        "bookId": "567379",
-        "title": "魔戒三部曲",
-        "author": "J.R.R.托尔金",
-        "cover": "https://cdn.weread.qq.com/weread/cover/67/YueWen_567379/t6_YueWen_567379.jpg"
-      }
-    },
-    {
-      "bookmarkId": "567379_94_14865-14891",
-      "bookId": "567379",
-      "chapterTitle": "第八章 古冢迷雾",
-      "markText": "要胆大，更要心细！保持心情快乐，骑着马去会会命运！”",
-      "createTime": 1791554232,
-      "book": {
-        "bookId": "567379",
-        "title": "魔戒三部曲",
-        "author": "J.R.R.托尔金",
-        "cover": "https://cdn.weread.qq.com/weread/cover/67/YueWen_567379/t6_YueWen_567379.jpg"
-      }
-    },
-    {
-      "bookmarkId": "567379_94_14416-14485",
-      "bookId": "567379",
-      "chapterTitle": "第八章 古冢迷雾",
-      "markText": "在这聚拢的苍茫暮色里，他们想家了。深深的寂寞和失落感笼罩着他们。他们默立着，不愿意作最后的道别，并且好一会儿才意识到汤姆在祝他们一路顺风，",
-      "createTime": 1791554219,
-      "book": {
-        "bookId": "567379",
-        "title": "魔戒三部曲",
-        "author": "J.R.R.托尔金",
-        "cover": "https://cdn.weread.qq.com/weread/cover/67/YueWen_567379/t6_YueWen_567379.jpg"
-      }
-    },
-    {
-      "bookmarkId": "567379_94_6654-6680",
-      "bookId": "567379",
-      "chapterTitle": "第八章 古冢迷雾",
-      "markText": "黑夜在奚落它被剥夺的早晨，寒冷在诅咒它所渴望的温暖。",
-      "createTime": 1791546875,
-      "book": {
-        "bookId": "567379",
-        "title": "魔戒三部曲",
-        "author": "J.R.R.托尔金",
-        "cover": "https://cdn.weread.qq.com/weread/cover/67/YueWen_567379/t6_YueWen_567379.jpg"
-      }
-    },
-    {
-      "bookmarkId": "567379_94_624-693",
-      "bookId": "567379",
-      "chapterTitle": "第八章 古冢迷雾",
-      "markText": "当他清醒过来，这景象也消失了；但闻汤姆在吹口哨，热闹得像满树鸟儿在叫。太阳已经斜斜照下山岗，照入敞开的窗子。窗外，万物青绿，闪着淡淡金光。",
-      "createTime": 1791111649,
-      "book": {
-        "bookId": "567379",
-        "title": "魔戒三部曲",
-        "author": "J.R.R.托尔金",
-        "cover": "https://cdn.weread.qq.com/weread/cover/67/YueWen_567379/t6_YueWen_567379.jpg"
-      }
-    },
-    {
-      "bookmarkId": "567379_94_527-595",
-      "bookId": "567379",
-      "chapterTitle": "第八章 古冢迷雾",
-      "markText": "那歌像是从灰色雨帘后透出的微光，变得越来越亮，逐渐将水幕彻底化作银亮的琉璃，直到最后雨帘卷起，太阳骤升，一片遥远的青翠原野在他面前展开。",
-      "createTime": 1791111637,
-      "book": {
-        "bookId": "567379",
-        "title": "魔戒三部曲",
-        "author": "J.R.R.托尔金",
-        "cover": "https://cdn.weread.qq.com/weread/cover/67/YueWen_567379/t6_YueWen_567379.jpg"
-      }
-    },
-    {
-      "bookmarkId": "567379_93_9398-9432",
-      "bookId": "567379",
-      "chapterTitle": "第七章 汤姆·邦巴迪尔之家",
-      "markText": "风止息，云消散，白昼退却，黑暗自东西两方涌起，全天洒满了璀璨的星光。",
-      "createTime": 1791098436,
-      "book": {
-        "bookId": "567379",
-        "title": "魔戒三部曲",
-        "author": "J.R.R.托尔金",
-        "cover": "https://cdn.weread.qq.com/weread/cover/67/YueWen_567379/t6_YueWen_567379.jpg"
-      }
-    },
-    {
-      "bookmarkId": "567379_93_6749-6846",
-      "bookId": "567379",
-      "chapterTitle": "第七章 汤姆·邦巴迪尔之家",
-      "markText": "往下望入了一潭迷雾。老林子隐藏在浓雾中。从上方望下去，好似俯瞰着一片云铺的斜屋顶。远处有道山谷或凹壑，浓雾在那里碎散成许多羽丝，滚滚如浪，那是柳条河的河谷。河从左边山岗流下，消失在白色的雾霭里。",
-      "createTime": 1790970470,
-      "book": {
-        "bookId": "567379",
-        "title": "魔戒三部曲",
-        "author": "J.R.R.托尔金",
-        "cover": "https://cdn.weread.qq.com/weread/cover/67/YueWen_567379/t6_YueWen_567379.jpg"
-      }
-    },
-    {
-      "bookmarkId": "567379_93_6616-6666",
-      "bookId": "567379",
-      "chapterTitle": "第七章 汤姆·邦巴迪尔之家",
-      "markText": "这是个苍茫的早晨，东边那一片长条云朵正像一绺绺边上沾了一圈红泥的脏羊毛，云后深处透着微弱的金色光芒。",
-      "createTime": 1790970450,
-      "book": {
-        "bookId": "567379",
-        "title": "魔戒三部曲",
-        "author": "J.R.R.托尔金",
-        "cover": "https://cdn.weread.qq.com/weread/cover/67/YueWen_567379/t6_YueWen_567379.jpg"
-      }
-    },
-    {
-      "bookmarkId": "567379_92_8828-8953",
-      "bookId": "567379",
-      "chapterTitle": "第六章 老林子",
-      "markText": "树摇摆着，吱嘎作响，他们背后那些巨大的裂缝也张得更大，接纳了他们。他们抬头看着灰色和黄色的树叶，它们背着光轻摇浅唱。他们闭上了眼睛，接着，他们觉得自己似乎听见了说话的声音，词句凉爽宜人，提到了河水和睡眠。他们顺从了咒语，在这棵巨大的灰柳树下沉沉睡去。",
-      "createTime": 1790620268,
-      "book": {
-        "bookId": "567379",
-        "title": "魔戒三部曲",
-        "author": "J.R.R.托尔金",
-        "cover": "https://cdn.weread.qq.com/weread/cover/67/YueWen_567379/t6_YueWen_567379.jpg"
-      }
-    },
-    {
-      "bookmarkId": "567379_92_8241-8281",
-      "bookId": "567379",
-      "chapterTitle": "第六章 老林子",
-      "markText": "睡意似乎从地底爬出来，攀上他们的腿，又从空中轻柔地落下，落在他们的头上和眼皮上。",
-      "createTime": 1790620125,
-      "book": {
-        "bookId": "567379",
-        "title": "魔戒三部曲",
-        "author": "J.R.R.托尔金",
-        "cover": "https://cdn.weread.qq.com/weread/cover/67/YueWen_567379/t6_YueWen_567379.jpg"
-      }
-    },
-    {
-      "bookmarkId": "567379_90_14274-14285",
-      "bookId": "567379",
-      "chapterTitle": "第四章 蘑菇捷径",
-      "markText": "不过，结尾好就一切都好",
-      "createTime": 1790198756,
-      "book": {
-        "bookId": "567379",
-        "title": "魔戒三部曲",
-        "author": "J.R.R.托尔金",
-        "cover": "https://cdn.weread.qq.com/weread/cover/67/YueWen_567379/t6_YueWen_567379.jpg"
-      }
-    },
-    {
-      "bookmarkId": "567379_89_23925-23956",
-      "bookId": "567379",
-      "chapterTitle": "第三章 三人为伴",
-      "markText": "你还没告诉我有关你自己的一切，这样我又怎能作出比你更好的选择？",
-      "createTime": 1789747495,
-      "book": {
-        "bookId": "567379",
-        "title": "魔戒三部曲",
-        "author": "J.R.R.托尔金",
-        "cover": "https://cdn.weread.qq.com/weread/cover/67/YueWen_567379/t6_YueWen_567379.jpg"
-      }
-    },
-    {
-      "bookmarkId": "567379_89_23879-23897",
-      "bookId": "567379",
-      "chapterTitle": "第三章 三人为伴",
-      "markText": "即便是智者之间，建议也是件危险的礼物",
-      "createTime": 1789747473,
-      "book": {
-        "bookId": "567379",
-        "title": "魔戒三部曲",
-        "author": "J.R.R.托尔金",
-        "cover": "https://cdn.weread.qq.com/weread/cover/67/YueWen_567379/t6_YueWen_567379.jpg"
-      }
-    },
-    {
-      "bookmarkId": "567379_89_23191-23233",
-      "bookId": "567379",
-      "chapterTitle": "第三章 三人为伴",
-      "markText": "你们周围乃是广阔的世界，你们可以把自己圈在夏尔之内，却不能把世界永远隔在夏尔之外。”",
-      "createTime": 1789747339,
-      "book": {
-        "bookId": "567379",
-        "title": "魔戒三部曲",
-        "author": "J.R.R.托尔金",
-        "cover": "https://cdn.weread.qq.com/weread/cover/67/YueWen_567379/t6_YueWen_567379.jpg"
-      }
-    },
-    {
-      "bookmarkId": "567379_89_15513-15558",
-      "bookId": "567379",
-      "chapterTitle": "第三章 三人为伴",
-      "markText": "家园已在身后，\n世界尽在眼前，",
-      "createTime": 1789685730,
-      "book": {
-        "bookId": "567379",
-        "title": "魔戒三部曲",
-        "author": "J.R.R.托尔金",
-        "cover": "https://cdn.weread.qq.com/weread/cover/67/YueWen_567379/t6_YueWen_567379.jpg"
-      }
-    },
-    {
-      "bookmarkId": "567379_88_24561-24637",
-      "bookId": "567379",
-      "chapterTitle": "第二章 往昔阴影",
-      "markText": "“你可以肯定的是，这并不是因为你拥有什么他人没有的优点长处，至少力量和智慧方面都没有。但是你被选中了，因此，你必须运用你所拥有的全部体力、心志和才智。”",
-      "createTime": 1789583979,
-      "book": {
-        "bookId": "567379",
-        "title": "魔戒三部曲",
-        "author": "J.R.R.托尔金",
-        "cover": "https://cdn.weread.qq.com/weread/cover/67/YueWen_567379/t6_YueWen_567379.jpg"
-      }
-    },
-    {
-      "bookmarkId": "567379_88_22583-22663",
-      "bookId": "567379",
-      "chapterTitle": "第二章 往昔阴影",
-      "markText": "该死！我敢说他的确是。可是，许多活着的人都该死，一些死了的人却该活，你能把命还给他们吗？若是不能，就别急着断人生死吧。即便是极有智慧的人，也不能洞悉万物的结局。",
-      "createTime": 1789583088,
-      "book": {
-        "bookId": "567379",
-        "title": "魔戒三部曲",
-        "author": "J.R.R.托尔金",
-        "cover": "https://cdn.weread.qq.com/weread/cover/67/YueWen_567379/t6_YueWen_567379.jpg"
-      }
-    },
-    {
-      "bookmarkId": "567379_88_16693-16766",
-      "bookId": "567379",
-      "chapterTitle": "第二章 往昔阴影",
-      "markText": "大山底下所有‘巨大的秘密’，结果竟然只不过是空空如也的黑夜：再没有可探索的东西，也没有值得做的事，只是鬼鬼祟祟地吃着糟糕的食物，怨恨地回忆着过去。",
-      "createTime": 1789581509,
-      "book": {
-        "bookId": "567379",
-        "title": "魔戒三部曲",
-        "author": "J.R.R.托尔金",
-        "cover": "https://cdn.weread.qq.com/weread/cover/67/YueWen_567379/t6_YueWen_567379.jpg"
-      }
-    },
-    {
-      "bookmarkId": "567379_88_12070-12117",
-      "bookId": "567379",
-      "chapterTitle": "第二章 往昔阴影",
-      "markText": "天下适逢其会的苍生都作此想，但这由不得他们做主。我们必须决定的，只是对面临的时代作出何种应对。",
-      "createTime": 1789579519,
-      "book": {
-        "bookId": "567379",
-        "title": "魔戒三部曲",
-        "author": "J.R.R.托尔金",
-        "cover": "https://cdn.weread.qq.com/weread/cover/67/YueWen_567379/t6_YueWen_567379.jpg"
-      }
-    },
-    {
-      "bookmarkId": "567379_83_3131-3164",
-      "bookId": "567379",
-      "chapterTitle": "英国第二版前言",
-      "markText": "事实上，一个人必须亲自身处战争阴影之下，才能完全体会它的沉重压迫。",
-      "createTime": 1789482444,
-      "book": {
-        "bookId": "567379",
-        "title": "魔戒三部曲",
-        "author": "J.R.R.托尔金",
-        "cover": "https://cdn.weread.qq.com/weread/cover/67/YueWen_567379/t6_YueWen_567379.jpg"
       }
     },
     {
