@@ -1,11 +1,24 @@
 {
-  "updatedAt": "2026-12-16T21:58:33.856Z",
+  "updatedAt": "2026-12-17T18:44:51.940Z",
   "username": "qiyuor2",
   "subjectType": 2,
   "types": {
     "1": {
-      "total": 60,
+      "total": 61,
       "items": [
+        {
+          "updated_at": "2026-12-17T14:10:14+08:00",
+          "type": 1,
+          "subject": {
+            "id": 739776,
+            "name": "窓",
+            "name_cn": "窗",
+            "score": 0,
+            "images": {
+              "small": "https://lain.bgm.tv/r/200/pic/cover/l/df/e8/739776_EG935.jpg"
+            }
+          }
+        },
         {
           "updated_at": "2026-12-13T11:56:12+08:00",
           "type": 1,
@@ -366,7 +379,7 @@
             "name_cn": "BanG Dream! MyGO!!!!! // Ave Mujica",
             "score": 2.4,
             "images": {
-              "small": "https://lain.bgm.tv/r/200/pic/cover/l/45/55/548133_Ngbnm.jpg"
+              "small": "https://lain.bgm.tv/r/200/pic/cover/l/45/55/548133_XFdPC.jpg"
             }
           }
         },
@@ -4404,7 +4417,7 @@
             "id": 646154,
             "name": "世界最強の魔女、始めました",
             "name_cn": "世界最强的魔女，就此开始",
-            "score": 6.5,
+            "score": 6.4,
             "images": {
               "small": "https://lain.bgm.tv/r/200/pic/cover/l/89/fc/646154_uQi81.jpg"
             }
@@ -4430,7 +4443,7 @@
             "id": 590553,
             "name": "てつりょー！meet with 鉄道むすめ",
             "name_cn": "铁旅！meet with 铁道少女",
-            "score": 5.6,
+            "score": 5.5,
             "images": {
               "small": "https://lain.bgm.tv/r/200/pic/cover/l/b6/e8/590553_Xz5PO.jpg"
             }
@@ -4908,7 +4921,7 @@
             "id": 508958,
             "name": "ワンダンス",
             "name_cn": "绝妙舞步",
-            "score": 6.1,
+            "score": 6.2,
             "images": {
               "small": "https://lain.bgm.tv/r/200/pic/cover/l/d1/3c/508958_gMfH8.jpg"
             }
