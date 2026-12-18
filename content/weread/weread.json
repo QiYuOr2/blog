@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-17T18:34:51.811Z",
+  "updatedAt": "2026-12-18T18:17:18.613Z",
   "modes": {
     "weekly": {},
     "monthly": {},
     "annually": {},
     "overall": {
-      "totalReadTime": 1748331
+      "totalReadTime": 1749476
     }
   },
   "shelf": {
@@ -1259,7 +1259,7 @@
         "cover": "https://wfqqreader-1252317822.image.myqcloud.com/cover/935/40509935/t6_40509935.jpg",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=a7a32ed0726a21efa7a6a3b",
         "finishReading": 1,
-        "updateTime": 1753951441,
+        "updateTime": 1797590105,
         "readUpdateTime": 1787580584
       },
       {
@@ -1358,7 +1358,7 @@
         "cover": "https://cdn.weread.qq.com/weread/cover/43/yuewen_27423355/t6_yuewen_274233551713267903.jpg",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=ac132cd071a2727bac1b359",
         "finishReading": 0,
-        "updateTime": 1785139969,
+        "updateTime": 1797588767,
         "readUpdateTime": 1784573885
       },
       {
@@ -1677,7 +1677,7 @@
         "cover": "https://cdn.weread.qq.com/weread/cover/22/yuewen_34631845/t6_yuewen_346318451676961764.jpg",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=64032210721070a5640294f",
         "finishReading": 0,
-        "updateTime": 1785317696,
+        "updateTime": 1797587340,
         "readUpdateTime": 1725996089
       },
       {
@@ -3537,7 +3537,9 @@
     "1797177600": 863,
     "1797264000": 6437,
     "1797350400": 1959,
-    "1797436800": 2493
+    "1797436800": 2493,
+    "1797523200": 155,
+    "1797609600": 990
   },
   "highlights": [
     {
