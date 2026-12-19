@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-18T18:17:18.613Z",
+  "updatedAt": "2026-12-19T17:47:39.411Z",
   "modes": {
     "weekly": {},
     "monthly": {},
     "annually": {},
     "overall": {
-      "totalReadTime": 1749476
+      "totalReadTime": 1754331
     }
   },
   "shelf": {
@@ -3539,9 +3539,49 @@
     "1797350400": 1959,
     "1797436800": 2493,
     "1797523200": 155,
-    "1797609600": 990
+    "1797609600": 5720,
+    "1797696000": 125
   },
   "highlights": [
+    {
+      "bookmarkId": "567379_102_12290-12321",
+      "bookId": "567379",
+      "chapterTitle": "第三章 魔戒南去",
+      "markText": "刺骨寒风从东边的山脉刮来，似乎没有任何衣物能够抵御它摸索的手指",
+      "createTime": 1797649065,
+      "book": {
+        "bookId": "567379",
+        "title": "魔戒三部曲",
+        "author": "[英]J.R.R.托尔金",
+        "cover": "https://cdn.weread.qq.com/weread/cover/67/YueWen_567379/t6_YueWen_567379.jpg"
+      }
+    },
+    {
+      "bookmarkId": "567379_102_11454-11472",
+      "bookId": "567379",
+      "chapterTitle": "第三章 魔戒南去",
+      "markText": "别让不曾见识夜色之人发誓去摸黑行路。",
+      "createTime": 1797648921,
+      "book": {
+        "bookId": "567379",
+        "title": "魔戒三部曲",
+        "author": "[英]J.R.R.托尔金",
+        "cover": "https://cdn.weread.qq.com/weread/cover/67/YueWen_567379/t6_YueWen_567379.jpg"
+      }
+    },
+    {
+      "bookmarkId": "567379_101_36437-36454",
+      "bookId": "567379",
+      "chapterTitle": "第二章 埃尔隆德的会议",
+      "markText": "只有笃定无疑地预见结局的人才会绝望",
+      "createTime": 1797619037,
+      "book": {
+        "bookId": "567379",
+        "title": "魔戒三部曲",
+        "author": "[英]J.R.R.托尔金",
+        "cover": "https://cdn.weread.qq.com/weread/cover/67/YueWen_567379/t6_YueWen_567379.jpg"
+      }
+    },
     {
       "bookmarkId": "567379_97_22024-22096",
       "bookId": "567379",
