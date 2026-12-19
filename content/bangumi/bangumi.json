@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T18:29:46.379Z",
+  "updatedAt": "2026-12-19T17:58:08.538Z",
   "username": "qiyuor2",
   "subjectType": 2,
   "types": {
@@ -26,9 +26,9 @@
             "id": 738711,
             "name": "ふつうの軽音部",
             "name_cn": "普通轻音社",
-            "score": 0,
+            "score": 5,
             "images": {
-              "small": "https://lain.bgm.tv/r/200/pic/cover/l/4e/66/738711_3nLu1.jpg"
+              "small": "https://lain.bgm.tv/r/200/pic/cover/l/4e/66/738711_oO55M.jpg"
             }
           }
         },
@@ -377,9 +377,9 @@
             "id": 548133,
             "name": "BanG Dream! MyGO!!!!! // Ave Mujica",
             "name_cn": "BanG Dream! MyGO!!!!! // Ave Mujica",
-            "score": 2.4,
+            "score": 2.2,
             "images": {
-              "small": "https://lain.bgm.tv/r/200/pic/cover/l/45/55/548133_XFdPC.jpg"
+              "small": "https://lain.bgm.tv/r/200/pic/cover/l/45/55/548133_12TbM.jpg"
             }
           }
         },
@@ -481,7 +481,7 @@
             "id": 262898,
             "name": "映画 ゆるキャン△",
             "name_cn": "电影 摇曳露营△",
-            "score": 7.3,
+            "score": 7.2,
             "images": {
               "small": "https://lain.bgm.tv/r/200/pic/cover/l/40/19/262898_NSwWq.jpg"
             }
@@ -802,8 +802,21 @@
       ]
     },
     "2": {
-      "total": 272,
+      "total": 273,
       "items": [
+        {
+          "updated_at": "2026-12-19T17:35:39+08:00",
+          "type": 2,
+          "subject": {
+            "id": 568244,
+            "name": "薬屋のひとりごと 第3期",
+            "name_cn": "药屋少女的呢喃 第三季",
+            "score": 7.1,
+            "images": {
+              "small": "https://lain.bgm.tv/r/200/pic/cover/l/55/e2/568244_e64dA.jpg"
+            }
+          }
+        },
         {
           "updated_at": "2026-12-03T18:28:49+08:00",
           "type": 2,
@@ -2072,7 +2085,7 @@
             "id": 339326,
             "name": "異世界おじさん",
             "name_cn": "异世界舅舅",
-            "score": 7.7,
+            "score": 7.6,
             "images": {
               "small": "https://lain.bgm.tv/r/200/pic/cover/l/1a/75/339326_v466V.jpg"
             }
@@ -3047,7 +3060,7 @@
             "id": 10380,
             "name": "STEINS;GATE",
             "name_cn": "命运石之门",
-            "score": 8.9,
+            "score": 8.8,
             "images": {
               "small": "https://lain.bgm.tv/r/200/pic/cover/l/a9/79/10380_YwP4R.jpg"
             }
@@ -3151,7 +3164,7 @@
             "id": 234349,
             "name": "衛宮さんちの今日のごはん",
             "name_cn": "卫宫家今天的饭",
-            "score": 7.4,
+            "score": 7.5,
             "images": {
               "small": "https://lain.bgm.tv/r/200/pic/cover/l/bb/27/234349_7G58b.jpg"
             }
@@ -3788,7 +3801,7 @@
             "id": 347887,
             "name": "からかい上手の高木さん③",
             "name_cn": "擅长捉弄的高木同学 第三季",
-            "score": 8.1,
+            "score": 8,
             "images": {
               "small": "https://lain.bgm.tv/r/200/pic/cover/l/2d/ad/347887_j0DFj.jpg"
             }
@@ -4343,23 +4356,10 @@
       ]
     },
     "3": {
-      "total": 32,
+      "total": 31,
       "items": [
         {
-          "updated_at": "2026-12-14T23:56:05+08:00",
-          "type": 3,
-          "subject": {
-            "id": 568244,
-            "name": "薬屋のひとりごと 第3期",
-            "name_cn": "药屋少女的呢喃 第三季",
-            "score": 7.2,
-            "images": {
-              "small": "https://lain.bgm.tv/r/200/pic/cover/l/55/e2/568244_e64dA.jpg"
-            }
-          }
-        },
-        {
-          "updated_at": "2026-12-14T00:21:49+08:00",
+          "updated_at": "2026-12-19T18:14:27+08:00",
           "type": 3,
           "subject": {
             "id": 537738,
@@ -4391,7 +4391,7 @@
             "id": 688838,
             "name": "Fate/Grand Order 藤丸立香はわからない Season4",
             "name_cn": "Fate/Grand Order 藤丸立香想不明白 第4季",
-            "score": 6.2,
+            "score": 6.3,
             "images": {
               "small": "https://lain.bgm.tv/r/200/pic/cover/l/c7/ab/688838_jAPXY.jpg"
             }
@@ -4443,7 +4443,7 @@
             "id": 590553,
             "name": "てつりょー！meet with 鉄道むすめ",
             "name_cn": "铁旅！meet with 铁道少女",
-            "score": 5.6,
+            "score": 5.5,
             "images": {
               "small": "https://lain.bgm.tv/r/200/pic/cover/l/b6/e8/590553_Xz5PO.jpg"
             }
