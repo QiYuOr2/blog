@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T17:58:08.538Z",
+  "updatedAt": "2026-12-20T18:01:35.813Z",
   "username": "qiyuor2",
   "subjectType": 2,
   "types": {
@@ -377,9 +377,9 @@
             "id": 548133,
             "name": "BanG Dream! MyGO!!!!! // Ave Mujica",
             "name_cn": "BanG Dream! MyGO!!!!! // Ave Mujica",
-            "score": 2.2,
+            "score": 2.5,
             "images": {
-              "small": "https://lain.bgm.tv/r/200/pic/cover/l/45/55/548133_12TbM.jpg"
+              "small": "https://lain.bgm.tv/r/200/pic/cover/l/45/55/548133_LG86E.jpg"
             }
           }
         },
@@ -811,7 +811,7 @@
             "id": 568244,
             "name": "薬屋のひとりごと 第3期",
             "name_cn": "药屋少女的呢喃 第三季",
-            "score": 7.1,
+            "score": 7,
             "images": {
               "small": "https://lain.bgm.tv/r/200/pic/cover/l/55/e2/568244_e64dA.jpg"
             }
@@ -2334,7 +2334,7 @@
             "name_cn": "胆大党",
             "score": 7.5,
             "images": {
-              "small": "https://lain.bgm.tv/r/200/pic/cover/l/44/7d/467461_dz6Wd.jpg"
+              "small": "https://lain.bgm.tv/r/200/pic/cover/l/44/7d/467461_HHw4K.jpg"
             }
           }
         },
@@ -3060,7 +3060,7 @@
             "id": 10380,
             "name": "STEINS;GATE",
             "name_cn": "命运石之门",
-            "score": 8.8,
+            "score": 8.9,
             "images": {
               "small": "https://lain.bgm.tv/r/200/pic/cover/l/a9/79/10380_YwP4R.jpg"
             }
@@ -4359,6 +4359,19 @@
       "total": 31,
       "items": [
         {
+          "updated_at": "2026-12-20T22:56:41+08:00",
+          "type": 3,
+          "subject": {
+            "id": 554779,
+            "name": "生徒会にも穴はある！",
+            "name_cn": "学生会也有洞！",
+            "score": 7.9,
+            "images": {
+              "small": "https://lain.bgm.tv/r/200/pic/cover/l/17/c7/554779_oPitO.jpg"
+            }
+          }
+        },
+        {
           "updated_at": "2026-12-19T18:14:27+08:00",
           "type": 3,
           "subject": {
@@ -4368,19 +4381,6 @@
             "score": 6.9,
             "images": {
               "small": "https://lain.bgm.tv/r/200/pic/cover/l/1c/9b/537738_6rr67.jpg"
-            }
-          }
-        },
-        {
-          "updated_at": "2026-12-13T23:23:36+08:00",
-          "type": 3,
-          "subject": {
-            "id": 554779,
-            "name": "生徒会にも穴はある！",
-            "name_cn": "学生会也有洞！",
-            "score": 7.9,
-            "images": {
-              "small": "https://lain.bgm.tv/r/200/pic/cover/l/17/c7/554779_oPitO.jpg"
             }
           }
         },
@@ -4404,7 +4404,7 @@
             "id": 418229,
             "name": "魔法少女育成計画 restart",
             "name_cn": "魔法少女育成计划 restart",
-            "score": 6.1,
+            "score": 6,
             "images": {
               "small": "https://lain.bgm.tv/r/200/pic/cover/l/52/fe/418229_gcFij.jpg"
             }
@@ -4921,7 +4921,7 @@
             "id": 508958,
             "name": "ワンダンス",
             "name_cn": "绝妙舞步",
-            "score": 6.2,
+            "score": 6.1,
             "images": {
               "small": "https://lain.bgm.tv/r/200/pic/cover/l/d1/3c/508958_gMfH8.jpg"
             }
