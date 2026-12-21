@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-20T17:53:29.893Z",
+  "updatedAt": "2026-12-21T21:47:30.395Z",
   "modes": {
     "weekly": {},
     "monthly": {},
     "annually": {},
     "overall": {
-      "totalReadTime": 1755596
+      "totalReadTime": 1759942
     }
   },
   "shelf": {
@@ -1068,12 +1068,12 @@
       {
         "bookId": "856134",
         "title": "我是猫（经典译林）",
-        "author": "夏目漱石",
+        "author": "[日]夏目漱石",
         "category": "日本文学",
         "cover": "https://wfqqreader-1252317822.image.myqcloud.com/cover/134/856134/t6_856134.jpg",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=e0332d705d1046e03ffcb07",
         "finishReading": 1,
-        "updateTime": 1760176053,
+        "updateTime": 1797834823,
         "readUpdateTime": 1784573570
       },
       {
@@ -1507,12 +1507,12 @@
       {
         "bookId": "927220",
         "title": "心",
-        "author": "夏目漱石",
+        "author": "[日]夏目漱石",
         "category": "日本文学",
         "cover": "https://wfqqreader-1252317822.image.myqcloud.com/cover/220/927220/t6_927220.jpg",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=43c323205e25f443c9d4868",
         "finishReading": 0,
-        "updateTime": 1693404174,
+        "updateTime": 1797834826,
         "readUpdateTime": 1796434670
       },
       {
@@ -1956,12 +1956,12 @@
       {
         "bookId": "841394",
         "title": "心",
-        "author": "夏目漱石",
+        "author": "[日]夏目漱石",
         "category": "日本文学",
         "cover": "https://cdn.weread.qq.com/weread/cover/45/YueWen_841394/t6_YueWen_841394.jpg",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=74e320805cd6b274e23e575",
         "finishReading": 0,
-        "updateTime": 1668641006,
+        "updateTime": 1797834821,
         "readUpdateTime": 1786647517
       },
       {
@@ -3540,7 +3540,9 @@
     "1797436800": 2493,
     "1797523200": 155,
     "1797609600": 5720,
-    "1797696000": 1390
+    "1797696000": 1390,
+    "1797782400": 3654,
+    "1797868800": 692
   },
   "highlights": [
     {
