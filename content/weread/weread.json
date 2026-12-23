@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-22T19:59:02.019Z",
+  "updatedAt": "2026-12-23T19:40:25.080Z",
   "modes": {
     "weekly": {},
     "monthly": {},
     "annually": {},
     "overall": {
-      "totalReadTime": 1760005
+      "totalReadTime": 1767152
     }
   },
   "shelf": {
@@ -933,6 +933,17 @@
         "finishReading": 0,
         "updateTime": 1739900716,
         "readUpdateTime": 1739900716
+      },
+      {
+        "bookId": "3300132125",
+        "title": "苏美尔文明（方尖碑）",
+        "author": "拱玉书",
+        "category": "历史-世界史",
+        "cover": "https://cdn.weread.qq.com/weread/cover/98/cpplatform_j8bbs4fqb79wqn9xjnqbyz/t6_cpplatform_j8bbs4fqb79wqn9xjnqbyz1737618441.jpg",
+        "deepLink": "https://weread.qq.com/book-detail?type=1&v=d5632df0813ab9a1cg015b8c",
+        "finishReading": 0,
+        "updateTime": 1760175956,
+        "readUpdateTime": 1798051479
       },
       {
         "bookId": "43993718",
@@ -2871,6 +2882,11 @@
       "recordReadingTime": 0,
       "finishTime": 1726188987
     },
+    "3300132125": {
+      "progress": 5,
+      "readingTime": 5222,
+      "recordReadingTime": 0
+    },
     "3300133103": {
       "progress": 0,
       "readingTime": 2,
@@ -3542,9 +3558,37 @@
     "1797609600": 5720,
     "1797696000": 1390,
     "1797782400": 3654,
-    "1797868800": 755
+    "1797868800": 755,
+    "1797955200": 4955,
+    "1798041600": 2192
   },
   "highlights": [
+    {
+      "bookmarkId": "567379_105_20326-20392",
+      "bookId": "567379",
+      "chapterTitle": "第六章 洛丝罗瑞恩",
+      "markText": "这世界的确充满了危险，其中也有不少黑暗之处。但是，也仍有许多美丽的事物，尽管如今在所有的地方，爱都交织着悲伤，但或许还是爱占了上风。",
+      "createTime": 1798006129,
+      "book": {
+        "bookId": "567379",
+        "title": "魔戒三部曲",
+        "author": "[英]J.R.R.托尔金",
+        "cover": "https://cdn.weread.qq.com/weread/cover/67/YueWen_567379/t6_YueWen_567379.jpg"
+      }
+    },
+    {
+      "bookmarkId": "567379_105_16756-16774",
+      "bookId": "567379",
+      "chapterTitle": "第六章 洛丝罗瑞恩",
+      "markText": "淡蓝色的天空在摇曳的树枝间窥视他们。",
+      "createTime": 1798005815,
+      "book": {
+        "bookId": "567379",
+        "title": "魔戒三部曲",
+        "author": "[英]J.R.R.托尔金",
+        "cover": "https://cdn.weread.qq.com/weread/cover/67/YueWen_567379/t6_YueWen_567379.jpg"
+      }
+    },
     {
       "bookmarkId": "567379_102_12290-12321",
       "bookId": "567379",
