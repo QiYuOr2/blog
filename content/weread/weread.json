@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-23T19:40:25.080Z",
+  "updatedAt": "2026-12-24T19:38:05.593Z",
   "modes": {
     "weekly": {},
     "monthly": {},
     "annually": {},
     "overall": {
-      "totalReadTime": 1767152
+      "totalReadTime": 1771001
     }
   },
   "shelf": {
@@ -953,7 +953,7 @@
         "cover": "https://cdn.weread.qq.com/weread/cover/86/YueWen_43993718/t6_YueWen_43993718.jpg",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=678320b0729f4a7667837f2",
         "finishReading": 0,
-        "updateTime": 1751507865,
+        "updateTime": 1798100309,
         "readUpdateTime": 1795588537
       },
       {
@@ -1086,6 +1086,16 @@
         "finishReading": 1,
         "updateTime": 1797834823,
         "readUpdateTime": 1784573570
+      },
+      {
+        "bookId": "CB_6xLH0pH1418u78W79q68X7yO",
+        "title": "十个词汇里的中国",
+        "author": "余华",
+        "cover": "https://res.weread.qq.com/wrepub/CB_GlTGxrGvoESi78W79q4a7Byd_parsecover",
+        "deepLink": "https://weread.qq.com/book-detail?type=1&v=3e342073643425f36784c48307048313431387537385737397136385837794fd87",
+        "finishReading": 0,
+        "updateTime": 1798111095,
+        "readUpdateTime": 1798124360
       },
       {
         "bookId": "3300043937",
@@ -1847,12 +1857,12 @@
       {
         "bookId": "3300046683",
         "title": "伊豆的舞女",
-        "author": "川端康成",
+        "author": "[日]川端康成",
         "category": "文学-外国文学",
         "cover": "https://cdn.weread.qq.com/weread/cover/72/cpplatform_nrwvhdtjvixfzjf2lgp8q5/t6_cpplatform_nrwvhdtjvixfzjf2lgp8q51674010247.jpg",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=e8732d70813ab78bcg013ecf",
         "finishReading": 1,
-        "updateTime": 1760178366,
+        "updateTime": 1798104840,
         "readUpdateTime": 1796434568
       },
       {
@@ -1912,12 +1922,12 @@
       {
         "bookId": "3300053214",
         "title": "雪国",
-        "author": "川端康成",
+        "author": "[日]川端康成",
         "category": "日本文学",
         "cover": "https://cdn.weread.qq.com/weread/cover/58/cpplatform_a5njcwfpnft1sqfphpo5tb/t6_cpplatform_a5njcwfpnft1sqfphpo5tb1679464085.jpg",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=679325a0813ab7b49g014cc2",
         "finishReading": 1,
-        "updateTime": 1712033491,
+        "updateTime": 1798104858,
         "readUpdateTime": 1792356208
       },
       {
@@ -3226,6 +3236,11 @@
       "readingTime": 14,
       "recordReadingTime": 0
     },
+    "CB_6xLH0pH1418u78W79q68X7yO": {
+      "progress": 12,
+      "readingTime": 3069,
+      "recordReadingTime": 0
+    },
     "CB_5Xw1YC1Yk0kI6sA6t84yTAD5": {
       "progress": 1,
       "readingTime": 14,
@@ -3560,9 +3575,22 @@
     "1797782400": 3654,
     "1797868800": 755,
     "1797955200": 4955,
-    "1798041600": 2192
+    "1798041600": 6041
   },
   "highlights": [
+    {
+      "bookmarkId": "3300132125_5_22139-22154",
+      "bookId": "3300132125",
+      "chapterTitle": "第一章 西方古代经典与《圣经·旧约》",
+      "markText": "而文学震撼实际上是一种文学享受",
+      "createTime": 1798093365,
+      "book": {
+        "bookId": "3300132125",
+        "title": "苏美尔文明（方尖碑）",
+        "author": "拱玉书",
+        "cover": "https://cdn.weread.qq.com/weread/cover/98/cpplatform_j8bbs4fqb79wqn9xjnqbyz/t6_cpplatform_j8bbs4fqb79wqn9xjnqbyz1737618441.jpg"
+      }
+    },
     {
       "bookmarkId": "567379_105_20326-20392",
       "bookId": "567379",
