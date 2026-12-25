@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-24T19:38:05.593Z",
+  "updatedAt": "2026-12-25T19:24:57.594Z",
   "modes": {
     "weekly": {},
     "monthly": {},
     "annually": {},
     "overall": {
-      "totalReadTime": 1771001
+      "totalReadTime": 1772999
     }
   },
   "shelf": {
@@ -933,6 +933,27 @@
         "finishReading": 0,
         "updateTime": 1739900716,
         "readUpdateTime": 1739900716
+      },
+      {
+        "bookId": "CB_Apx9N79O11HC78Y79q9km3Tl",
+        "title": "十个词汇里的中国_校对版",
+        "author": "余华",
+        "cover": "https://res.weread.qq.com/wrepub/CB_Apx9N79O11HC78Y79q9km3Tl_parsecover",
+        "deepLink": "https://weread.qq.com/book-detail?type=1&v=9ed42903643425f417078394e37394f31314843373859373971396b6d33546c7db",
+        "finishReading": 0,
+        "updateTime": 1798212801,
+        "readUpdateTime": 1798213818
+      },
+      {
+        "bookId": "23303606",
+        "title": "茶花女",
+        "author": "[法]小仲马",
+        "category": "文学-外国文学",
+        "cover": "https://cdn.weread.qq.com/weread/cover/19/YueWen_23303606/t6_YueWen_23303606.jpg",
+        "deepLink": "https://weread.qq.com/book-detail?type=1&v=06332f20716395b6063fa3e",
+        "finishReading": 0,
+        "updateTime": 1708527001,
+        "readUpdateTime": 1798189783
       },
       {
         "bookId": "3300132125",
@@ -2479,6 +2500,11 @@
       "readingTime": 5644,
       "recordReadingTime": 0
     },
+    "23303606": {
+      "progress": 0,
+      "readingTime": 0,
+      "recordReadingTime": 0
+    },
     "23303610": {
       "progress": 94,
       "readingTime": 43963,
@@ -3231,6 +3257,11 @@
       "readingTime": 0,
       "recordReadingTime": 0
     },
+    "CB_Apx9N79O11HC78Y79q9km3Tl": {
+      "progress": 26,
+      "readingTime": 565,
+      "recordReadingTime": 0
+    },
     "CB_5Lb3wt3wgFZU77675j14R6p3": {
       "progress": 0,
       "readingTime": 14,
@@ -3575,7 +3606,8 @@
     "1797782400": 3654,
     "1797868800": 755,
     "1797955200": 4955,
-    "1798041600": 6041
+    "1798041600": 6041,
+    "1798128000": 1998
   },
   "highlights": [
     {
