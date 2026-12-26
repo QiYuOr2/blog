@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-25T19:29:29.707Z",
+  "updatedAt": "2026-12-26T18:30:32.867Z",
   "username": "qiyuor2",
   "subjectType": 2,
   "types": {
     "1": {
-      "total": 61,
+      "total": 60,
       "items": [
         {
           "updated_at": "2026-12-17T14:10:14+08:00",
@@ -33,19 +33,6 @@
           }
         },
         {
-          "updated_at": "2026-11-28T11:17:21+08:00",
-          "type": 1,
-          "subject": {
-            "id": 661692,
-            "name": "フールナイト",
-            "name_cn": "愚者之夜",
-            "score": 7,
-            "images": {
-              "small": "https://lain.bgm.tv/r/200/pic/cover/l/98/2b/661692_pb2g9.jpg"
-            }
-          }
-        },
-        {
           "updated_at": "2026-11-25T09:58:56+08:00",
           "type": 1,
           "subject": {
@@ -65,7 +52,7 @@
             "id": 705345,
             "name": "ふつつかな悪女ではございますが ～雛宮蝶鼠とりかえ伝～ 第2クール",
             "name_cn": "恶女不才，请多关照 ～雏宫蝶鼠换身传～ 第2部分",
-            "score": 7.8,
+            "score": 7.6,
             "images": {
               "small": "https://lain.bgm.tv/r/200/pic/cover/l/79/ee/705345_9cxoW.jpg"
             }
@@ -78,7 +65,7 @@
             "id": 470667,
             "name": "THE ONE PIECE",
             "name_cn": "航海王",
-            "score": 8,
+            "score": 7.8,
             "images": {
               "small": "https://lain.bgm.tv/r/200/pic/cover/l/77/40/470667_8gq0J.jpg"
             }
@@ -377,7 +364,7 @@
             "id": 548133,
             "name": "BanG Dream! MyGO!!!!! // Ave Mujica",
             "name_cn": "BanG Dream! MyGO!!!!! // Ave Mujica",
-            "score": 2.6,
+            "score": 2.7,
             "images": {
               "small": "https://lain.bgm.tv/r/200/pic/cover/l/45/55/548133_LG86E.jpg"
             }
@@ -416,9 +403,9 @@
             "id": 537743,
             "name": "とある科学の超電磁砲F",
             "name_cn": "某科学的超电磁炮F",
-            "score": 9.6,
+            "score": 9,
             "images": {
-              "small": "https://lain.bgm.tv/r/200/pic/cover/l/c0/94/537743_yYZxV.jpg"
+              "small": "https://lain.bgm.tv/r/200/pic/cover/l/c0/94/537743_EqQvB.jpg"
             }
           }
         },
@@ -546,7 +533,7 @@
             "id": 362551,
             "name": "魔法使いの夜",
             "name_cn": "魔法使之夜",
-            "score": 7.4,
+            "score": 7.3,
             "images": {
               "small": "https://lain.bgm.tv/r/200/pic/cover/l/6d/5b/362551_wH4G8.jpg"
             }
@@ -802,8 +789,47 @@
       ]
     },
     "2": {
-      "total": 273,
+      "total": 276,
       "items": [
+        {
+          "updated_at": "2026-12-27T01:50:30+08:00",
+          "type": 2,
+          "subject": {
+            "id": 554779,
+            "name": "生徒会にも穴はある！",
+            "name_cn": "学生会也有洞！",
+            "score": 7.9,
+            "images": {
+              "small": "https://lain.bgm.tv/r/200/pic/cover/l/17/c7/554779_oPitO.jpg"
+            }
+          }
+        },
+        {
+          "updated_at": "2026-12-26T16:34:26+08:00",
+          "type": 2,
+          "subject": {
+            "id": 646154,
+            "name": "世界最強の魔女、始めました",
+            "name_cn": "世界最强的魔女，就此开始",
+            "score": 6.4,
+            "images": {
+              "small": "https://lain.bgm.tv/r/200/pic/cover/l/89/fc/646154_uQi81.jpg"
+            }
+          }
+        },
+        {
+          "updated_at": "2026-12-26T14:51:23+08:00",
+          "type": 2,
+          "subject": {
+            "id": 537738,
+            "name": "とある暗部の少女共棲",
+            "name_cn": "某暗部的少女共栖",
+            "score": 6.7,
+            "images": {
+              "small": "https://lain.bgm.tv/r/200/pic/cover/l/1c/9b/537738_6rr67.jpg"
+            }
+          }
+        },
         {
           "updated_at": "2026-12-19T17:35:39+08:00",
           "type": 2,
@@ -928,7 +954,7 @@
             "id": 565472,
             "name": "Fate/Grand Order 藤丸立香はわからない Season3",
             "name_cn": "Fate/Grand Order 藤丸立香想不明白 第3季",
-            "score": 6.7,
+            "score": 6.8,
             "images": {
               "small": "https://lain.bgm.tv/r/200/pic/cover/l/b9/28/565472_K04pH.jpg"
             }
@@ -4356,8 +4382,21 @@
       ]
     },
     "3": {
-      "total": 31,
+      "total": 29,
       "items": [
+        {
+          "updated_at": "2026-12-26T23:22:38+08:00",
+          "type": 3,
+          "subject": {
+            "id": 661692,
+            "name": "フールナイト",
+            "name_cn": "愚者之夜",
+            "score": 7,
+            "images": {
+              "small": "https://lain.bgm.tv/r/200/pic/cover/l/98/2b/661692_pb2g9.jpg"
+            }
+          }
+        },
         {
           "updated_at": "2026-12-22T15:48:21+08:00",
           "type": 3,
@@ -4368,45 +4407,6 @@
             "score": 6.3,
             "images": {
               "small": "https://lain.bgm.tv/r/200/pic/cover/l/c7/ab/688838_jAPXY.jpg"
-            }
-          }
-        },
-        {
-          "updated_at": "2026-12-22T15:31:56+08:00",
-          "type": 3,
-          "subject": {
-            "id": 646154,
-            "name": "世界最強の魔女、始めました",
-            "name_cn": "世界最强的魔女，就此开始",
-            "score": 6.5,
-            "images": {
-              "small": "https://lain.bgm.tv/r/200/pic/cover/l/89/fc/646154_uQi81.jpg"
-            }
-          }
-        },
-        {
-          "updated_at": "2026-12-20T22:56:41+08:00",
-          "type": 3,
-          "subject": {
-            "id": 554779,
-            "name": "生徒会にも穴はある！",
-            "name_cn": "学生会也有洞！",
-            "score": 7.9,
-            "images": {
-              "small": "https://lain.bgm.tv/r/200/pic/cover/l/17/c7/554779_oPitO.jpg"
-            }
-          }
-        },
-        {
-          "updated_at": "2026-12-19T18:14:27+08:00",
-          "type": 3,
-          "subject": {
-            "id": 537738,
-            "name": "とある暗部の少女共棲",
-            "name_cn": "某暗部的少女共栖",
-            "score": 6.8,
-            "images": {
-              "small": "https://lain.bgm.tv/r/200/pic/cover/l/1c/9b/537738_6rr67.jpg"
             }
           }
         },
@@ -4625,7 +4625,7 @@
             "id": 518090,
             "name": "九龍ジェネリックロマンス",
             "name_cn": "九龙大众浪漫",
-            "score": 6.1,
+            "score": 6.2,
             "images": {
               "small": "https://lain.bgm.tv/r/200/pic/cover/l/3e/a1/518090_lCsju.jpg"
             }
@@ -4817,7 +4817,7 @@
             "id": 622288,
             "name": "FX戦士くるみちゃん",
             "name_cn": "FX战士久留美",
-            "score": 6.6,
+            "score": 6.5,
             "images": {
               "small": "https://lain.bgm.tv/r/200/pic/cover/l/d3/99/622288_nmbC3.jpg"
             }
