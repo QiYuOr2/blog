@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-27T18:32:50.980Z",
+  "updatedAt": "2026-12-28T23:28:48.816Z",
   "modes": {
     "weekly": {},
     "monthly": {},
     "annually": {},
     "overall": {
-      "totalReadTime": 1775845
+      "totalReadTime": 1779064
     }
   },
   "shelf": {
@@ -1227,6 +1227,17 @@
         "finishReading": 1,
         "updateTime": 1760178472,
         "readUpdateTime": 1690502082
+      },
+      {
+        "bookId": "3300199381",
+        "title": "斜阳",
+        "author": "[日]太宰治",
+        "category": "文学-外国文学",
+        "cover": "https://cdn.weread.qq.com/weread/cover/3/cpplatform_6yizigjslvalsfd6ppavmc/t6_cpplatform_6yizigjslvalsfd6ppavmc1774501087.jpg",
+        "deepLink": "https://weread.qq.com/book-detail?type=1&v=ea232390813abb462g0119cd",
+        "finishReading": 0,
+        "updateTime": 1796800816,
+        "readUpdateTime": 1798478251
       },
       {
         "bookId": "3300003473",
@@ -2953,6 +2964,11 @@
       "readingTime": 0,
       "recordReadingTime": 0
     },
+    "3300199381": {
+      "progress": 0,
+      "readingTime": 0,
+      "recordReadingTime": 0
+    },
     "3300217994": {
       "progress": 0,
       "readingTime": 4,
@@ -3609,20 +3625,35 @@
     "1798041600": 6041,
     "1798128000": 1998,
     "1798214400": 2079,
-    "1798300800": 767
+    "1798300800": 767,
+    "1798387200": 2284,
+    "1798473600": 935
   },
   "highlights": [
     {
-      "bookmarkId": "3300132125_5_22139-22154",
-      "bookId": "3300132125",
-      "chapterTitle": "第一章 西方古代经典与《圣经·旧约》",
-      "markText": "而文学震撼实际上是一种文学享受",
-      "createTime": 1798093365,
+      "bookmarkId": "567379_105_22327-22576",
+      "bookId": "567379",
+      "chapterTitle": "第六章 洛丝罗瑞恩",
+      "markText": "他感觉自己像是步入一扇落地长窗，俯瞰着一个早已消失的世界。有道光笼罩着它，他自己的语言对此难以名状。他看见的一切都线条优美、恰如其分，那些形状鲜明得仿佛它们是事先构思好，并在他解下布条睁眼的瞬间绘成，却又古老得仿佛自古存续至今。他眼中所见尽是他原本熟知的颜色，金黄、雪白、蔚蓝、翠绿，但它们是那样鲜艳、耀眼，他仿佛这一刻才第一次看见这些颜色，并为它们取下崭新又美妙的名称。在这里，没有人会在冬天时哀悼已逝的夏天或春天。大地所生长的一切，没有瑕疵，没有疾病，没有畸形。在罗瑞恩的大地上，万物纯净无瑕。",
+      "createTime": 1798479452,
       "book": {
-        "bookId": "3300132125",
-        "title": "苏美尔文明（方尖碑）",
-        "author": "拱玉书",
-        "cover": "https://cdn.weread.qq.com/weread/cover/98/cpplatform_j8bbs4fqb79wqn9xjnqbyz/t6_cpplatform_j8bbs4fqb79wqn9xjnqbyz1737618441.jpg"
+        "bookId": "567379",
+        "title": "魔戒三部曲",
+        "author": "[英]J.R.R.托尔金",
+        "cover": "https://cdn.weread.qq.com/weread/cover/67/YueWen_567379/t6_YueWen_567379.jpg"
+      }
+    },
+    {
+      "bookmarkId": "567379_105_21107-21136",
+      "bookId": "567379",
+      "chapterTitle": "第六章 洛丝罗瑞恩",
+      "markText": "直到感觉凉爽的黄昏来临，听见夜风的先驱在众多树叶间沙沙低语",
+      "createTime": 1798479253,
+      "book": {
+        "bookId": "567379",
+        "title": "魔戒三部曲",
+        "author": "[英]J.R.R.托尔金",
+        "cover": "https://cdn.weread.qq.com/weread/cover/67/YueWen_567379/t6_YueWen_567379.jpg"
       }
     },
     {
@@ -4000,6 +4031,19 @@
         "title": "魔戒三部曲",
         "author": "[英]J.R.R.托尔金",
         "cover": "https://cdn.weread.qq.com/weread/cover/67/YueWen_567379/t6_YueWen_567379.jpg"
+      }
+    },
+    {
+      "bookmarkId": "3300132125_5_22139-22154",
+      "bookId": "3300132125",
+      "chapterTitle": "第一章 西方古代经典与《圣经·旧约》",
+      "markText": "而文学震撼实际上是一种文学享受",
+      "createTime": 1798093365,
+      "book": {
+        "bookId": "3300132125",
+        "title": "苏美尔文明（方尖碑）",
+        "author": "拱玉书",
+        "cover": "https://cdn.weread.qq.com/weread/cover/98/cpplatform_j8bbs4fqb79wqn9xjnqbyz/t6_cpplatform_j8bbs4fqb79wqn9xjnqbyz1737618441.jpg"
       }
     },
     {
