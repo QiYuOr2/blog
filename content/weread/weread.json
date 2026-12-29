@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-28T23:28:48.816Z",
+  "updatedAt": "2026-12-29T20:55:15.568Z",
   "modes": {
     "weekly": {},
     "monthly": {},
     "annually": {},
     "overall": {
-      "totalReadTime": 1779064
+      "totalReadTime": 1780067
     }
   },
   "shelf": {
@@ -1664,8 +1664,8 @@
         "cover": "https://cdn.weread.qq.com/weread/cover/67/YueWen_567379/t6_YueWen_567379.jpg",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=1e5323c058a8531e55ae435",
         "finishReading": 0,
-        "updateTime": 1796786544,
-        "readUpdateTime": 1792163095
+        "updateTime": 1798526978,
+        "readUpdateTime": 1798577123
       },
       {
         "bookId": "24953413",
@@ -1846,12 +1846,12 @@
       {
         "bookId": "25658203",
         "title": "少年维特的烦恼",
-        "author": "歌德",
+        "author": "[德]歌德",
         "category": "文学",
         "cover": "https://wfqqreader-1252317822.image.myqcloud.com/cover/203/25658203/t6_25658203.jpg",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=0b6326007187835b0b64f3f",
         "finishReading": 0,
-        "updateTime": 1776760236,
+        "updateTime": 1798549614,
         "readUpdateTime": 1784213012
       },
       {
@@ -2334,8 +2334,8 @@
       "recordReadingTime": 0
     },
     "567379": {
-      "progress": 16,
-      "readingTime": 35299,
+      "progress": 31,
+      "readingTime": 62166,
       "recordReadingTime": 0
     },
     "674044": {
@@ -3627,9 +3627,23 @@
     "1798214400": 2079,
     "1798300800": 767,
     "1798387200": 2284,
-    "1798473600": 935
+    "1798473600": 935,
+    "1798560000": 1003
   },
   "highlights": [
+    {
+      "bookmarkId": "567379_106_7026-7106",
+      "bookId": "567379",
+      "chapterTitle": "第七章 加拉德瑞尔的水镜",
+      "markText": "他们生活在那里的时候，阳光灿烂，晴空万里，只偶尔落阵细雨，雨后万物都清新又洁净。风很凉爽又柔和，仿佛早春一般，但他们却又感觉到周遭有种冬天那深沉又意味深长的宁静",
+      "createTime": 1798577049,
+      "book": {
+        "bookId": "567379",
+        "title": "魔戒三部曲",
+        "author": "[英]J.R.R.托尔金",
+        "cover": "https://cdn.weread.qq.com/weread/cover/67/YueWen_567379/t6_YueWen_567379.jpg"
+      }
+    },
     {
       "bookmarkId": "567379_105_22327-22576",
       "bookId": "567379",
