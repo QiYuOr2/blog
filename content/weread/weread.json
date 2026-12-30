@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-29T20:55:15.568Z",
+  "updatedAt": "2026-12-30T20:23:26.392Z",
   "modes": {
     "weekly": {},
     "monthly": {},
     "annually": {},
     "overall": {
-      "totalReadTime": 1780067
+      "totalReadTime": 1782652
     }
   },
   "shelf": {
@@ -1450,12 +1450,12 @@
       {
         "bookId": "27689981",
         "title": "女生徒（果麦经典）",
-        "author": "太宰治",
+        "author": "[日]太宰治",
         "category": "日本文学",
         "cover": "https://cdn.weread.qq.com/weread/cover/72/YueWen_27689981/t6_YueWen_27689981.jpg",
         "deepLink": "https://weread.qq.com/book-detail?type=1&v=9ca32de071a683fd9ca365d",
         "finishReading": 0,
-        "updateTime": 1716296051,
+        "updateTime": 1798596681,
         "readUpdateTime": 1737750062
       },
       {
@@ -3628,9 +3628,23 @@
     "1798300800": 767,
     "1798387200": 2284,
     "1798473600": 935,
-    "1798560000": 1003
+    "1798560000": 2502,
+    "1798646400": 1086
   },
   "highlights": [
+    {
+      "bookmarkId": "567379_107_9167-9191",
+      "bookId": "567379",
+      "chapterTitle": "第八章 告别罗瑞恩",
+      "markText": "老太婆记得的故事，常常可能是智者曾经必须了解的。",
+      "createTime": 1798650562,
+      "book": {
+        "bookId": "567379",
+        "title": "魔戒三部曲",
+        "author": "[英]J.R.R.托尔金",
+        "cover": "https://cdn.weread.qq.com/weread/cover/67/YueWen_567379/t6_YueWen_567379.jpg"
+      }
+    },
     {
       "bookmarkId": "567379_106_7026-7106",
       "bookId": "567379",
