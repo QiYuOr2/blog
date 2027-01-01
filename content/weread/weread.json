@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-31T20:38:56.157Z",
+  "updatedAt": "2027-01-01T20:58:10.685Z",
   "modes": {
     "weekly": {},
     "monthly": {},
     "annually": {},
     "overall": {
-      "totalReadTime": 1783960
+      "totalReadTime": 1792060
     }
   },
   "shelf": {
@@ -3598,9 +3598,63 @@
     "1798387200": 2284,
     "1798473600": 935,
     "1798560000": 2502,
-    "1798646400": 2394
+    "1798646400": 2394,
+    "1798732800": 7016,
+    "1798819200": 1084
   },
   "highlights": [
+    {
+      "bookmarkId": "3300132125_17_15774-15796",
+      "bookId": "3300132125",
+      "chapterTitle": "埃利都—最早的苏美尔城市",
+      "markText": "苏美尔人的文明传播观：乌鲁克文明来源于埃利都",
+      "createTime": 1798816736,
+      "book": {
+        "bookId": "3300132125",
+        "title": "苏美尔文明（方尖碑）",
+        "author": "拱玉书",
+        "cover": "https://cdn.weread.qq.com/weread/cover/98/cpplatform_j8bbs4fqb79wqn9xjnqbyz/t6_cpplatform_j8bbs4fqb79wqn9xjnqbyz1737618441.jpg"
+      }
+    },
+    {
+      "bookmarkId": "3300132125_18_3629-3652",
+      "bookId": "3300132125",
+      "chapterTitle": "乌鲁克—吉尔伽美什统治的城邦",
+      "markText": "从历史文献中看不到吉尔伽美什有什么可歌可泣之处",
+      "createTime": 1798816692,
+      "book": {
+        "bookId": "3300132125",
+        "title": "苏美尔文明（方尖碑）",
+        "author": "拱玉书",
+        "cover": "https://cdn.weread.qq.com/weread/cover/98/cpplatform_j8bbs4fqb79wqn9xjnqbyz/t6_cpplatform_j8bbs4fqb79wqn9xjnqbyz1737618441.jpg"
+      }
+    },
+    {
+      "bookmarkId": "3300132125_18_6232-6237",
+      "bookId": "3300132125",
+      "chapterTitle": "乌鲁克—吉尔伽美什统治的城邦",
+      "markText": "英雄造字观",
+      "createTime": 1798816676,
+      "book": {
+        "bookId": "3300132125",
+        "title": "苏美尔文明（方尖碑）",
+        "author": "拱玉书",
+        "cover": "https://cdn.weread.qq.com/weread/cover/98/cpplatform_j8bbs4fqb79wqn9xjnqbyz/t6_cpplatform_j8bbs4fqb79wqn9xjnqbyz1737618441.jpg"
+      }
+    },
+    {
+      "bookmarkId": "3300132125_5_22139-22154",
+      "bookId": "3300132125",
+      "chapterTitle": "第一章 西方古代经典与《圣经·旧约》",
+      "markText": "而文学震撼实际上是一种文学享受",
+      "createTime": 1798093365,
+      "book": {
+        "bookId": "3300132125",
+        "title": "苏美尔文明（方尖碑）",
+        "author": "拱玉书",
+        "cover": "https://cdn.weread.qq.com/weread/cover/98/cpplatform_j8bbs4fqb79wqn9xjnqbyz/t6_cpplatform_j8bbs4fqb79wqn9xjnqbyz1737618441.jpg"
+      }
+    },
     {
       "bookmarkId": "567379_107_9167-9191",
       "bookId": "567379",
@@ -4028,19 +4082,6 @@
         "title": "魔戒三部曲",
         "author": "[英]J.R.R.托尔金",
         "cover": "https://cdn.weread.qq.com/weread/cover/67/YueWen_567379/t6_YueWen_567379.jpg"
-      }
-    },
-    {
-      "bookmarkId": "3300132125_5_22139-22154",
-      "bookId": "3300132125",
-      "chapterTitle": "第一章 西方古代经典与《圣经·旧约》",
-      "markText": "而文学震撼实际上是一种文学享受",
-      "createTime": 1798093365,
-      "book": {
-        "bookId": "3300132125",
-        "title": "苏美尔文明（方尖碑）",
-        "author": "拱玉书",
-        "cover": "https://cdn.weread.qq.com/weread/cover/98/cpplatform_j8bbs4fqb79wqn9xjnqbyz/t6_cpplatform_j8bbs4fqb79wqn9xjnqbyz1737618441.jpg"
       }
     },
     {
